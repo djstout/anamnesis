@@ -9,6 +9,47 @@
   },
   "books": [
     {
+      "slug": "process-and-reality",
+      "status": "published",
+      "title": "Process and Reality",
+      "subtitle": "An Essay in Cosmology",
+      "author": "Alfred North Whitehead",
+      "authorSort": "Whitehead, Alfred North",
+      "contributors": "Gifford Lectures, 1927–28 — first edition (1929)",
+      "year": 1929,
+      "originalEdition": "First Edition (New York: The Macmillan Company, October 1929)",
+      "category": "Esoteric & Philosophy",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "cover": "covers/process-and-reality.jpg",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1929, so in the public domain in the United States since January 1, 2025. Alfred North Whitehead died in 1947, so it is also in the public domain in the UK, the EU, Canada, Australia and other countries where copyright lasts for the author's life plus 70 years.",
+      "summary": "Whitehead's Gifford Lectures and the fullest statement of his philosophy of organism: a world made not of enduring substances but of momentary occasions of experience, each becoming by prehending those before it—tried against Descartes, Locke, Hume and Kant, and carried through to a theory of extension and to God and the world.",
+      "why": "Rebuilt from the 1929 first edition, whose page numbers the literature cited for fifty years, rather than the copyrighted 1978 corrected edition. Free copies were only raw OCR of scans; this edition restores the italics that mark Whitehead's terms, the Abstracts, the notes, the diagrams and both indexes.",
+      "highlights": [
+        "The five Parts, each opening with its Abstract of the chapters, section by section",
+        "All 112 notes linked bidirectionally as pop-ups, numbered through each chapter as printed",
+        "The Index of Proper Names and the Index of Terms, with all 2,724 page numbers linked",
+        "Diagrams I and II from the scan, described for screen readers, and Whitehead's Corrigenda as printed",
+        "Italics recovered from the slant of every word on the scan and checked by eye, and 1929 page anchors"
+      ],
+      "accuracy": "No paid OCR: the text was settled from eight free readings of the scan (the Internet Archive's OCR of seven copies from the same plates, plus Apple Vision), with every doubtful place checked on the scan. Obvious misprints corrected and listed in book-errors.md; nothing taken from the 1978 corrected edition.",
+      "epub": {
+        "url": "https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub",
+        "size": "1.0 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf",
+        "size": "1.7 MB",
+        "pages": 547
+      },
+      "archiveUrl": "https://archive.org/details/process-and-reality-1929-readers-edition",
+      "githubUrl": "https://github.com/djstout/process-and-reality",
+      "originalScanUrl": "https://archive.org/details/processrealityes00whit_1",
+      "originalScanLabel": "Princeton Theological Seminary 1929 Scan (Archive.org)"
+    },
+    {
       "slug": "mysticism",
       "status": "published",
       "title": "Mysticism",

@@ -20,6 +20,7 @@ INDEX_HTML = ROOT / "index.html"
 COVERS_DIR = ROOT / "covers"
 
 LOCAL_COVER_SOURCES = {
+    "process-and-reality.jpg": Path.home() / "Projects/Readers Editions/Whitehead - Process and Reality (1929)/artwork/cover.jpg",
     "mysticism.jpg": Path.home() / "Projects/Readers Editions/Underhill - Mysticism (1930)/artwork/cover.jpg",
     "cosmic-consciousness.jpg": Path.home() / "Projects/Readers Editions/Bucke - Cosmic Consciousness (1905)/artwork/cover.jpg",
     "the-hidden-life-in-freemasonry.jpg": Path.home() / "Projects/Readers Editions/Leadbeater - The Hidden Life in Freemasonry (1926)/artwork/cover.jpg",
