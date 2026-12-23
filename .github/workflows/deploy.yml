@@ -1,4 +1,4 @@
-name: Deploy Stout Library to GitHub Pages
+name: Deploy Anamnesis to GitHub Pages
 
 on:
   push:

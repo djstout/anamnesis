@@ -1,6 +1,6 @@
-# Stout Library
+# Anamnesis
 
-A fast, zero-dependency static website for GitHub Pages showcasing **Stout Library** — a collection of public-domain Reader's Editions prepared by Daniel Stout II.
+A fast, zero-dependency static website for GitHub Pages showcasing **Anamnesis** — a collection of public-domain Reader's Editions prepared by Daniel Stout II.
 
 ## Features
 
