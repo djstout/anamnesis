@@ -305,7 +305,7 @@ def build_html(data: dict) -> str:
             <div class="principle">
               <span class="principle-num">01</span>
               <h3>Scan-Verified Proofreading</h3>
-              <p>Every word is cross-checked across multiple independent OCR engines and human transcriptions until automated worklists reach zero. Original book spellings stay intact.</p>
+              <p>Every page is read several times over, from the main scan and from other surviving copies of the book, by independent OCR engines; the readings are compared word by word, and every place where they disagree is settled by eye against the scan. Original spellings stay intact, and the few obvious misprints corrected are listed.</p>
             </div>
             <div class="principle">
               <span class="principle-num">02</span>
