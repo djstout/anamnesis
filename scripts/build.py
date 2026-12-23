@@ -211,18 +211,18 @@ def build_html(data: dict) -> str:
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v={asset_ver('styles.css')}">
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#top" class="brand-mark">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-fleuron" aria-hidden="true">&#10086;</span>
         <span>{esc(site["title"])}</span>
       </a>
       <nav class="topbar-nav" aria-label="Primary">
-        <a href="#catalog">Catalog</a>
+        <a href="#catalog">Catalogue</a>
         <a href="#craft">How They're Made</a>
         <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
         <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
@@ -234,14 +234,16 @@ def build_html(data: dict) -> str:
   <main id="top">
     <section class="hero">
       <div class="container">
-        <p class="hero-eyebrow">{esc(site.get("eyebrow", f"Prepared by {site['editor']}"))}</p>
-        <h1>{esc(site["title"])}</h1>
-        <hr class="ornament">
-        <p class="hero-subtitle">{esc(site["subtitle"])}</p>
-        <div class="stats-strip" aria-label="Collection summary">
-          <span><strong>{len(published)}</strong> Published Editions</span>{upcoming_stat}
-          <span><strong>{total_pages:,}</strong> Typeset PDF Pages</span>
-          <span><strong>EPUB 3.4</strong> &amp; <strong>6 × 9″ PDF</strong></span>
+        <div class="title-plate">
+          <p class="hero-eyebrow">{esc(site.get("eyebrow", f"Prepared by {site['editor']}"))}</p>
+          <h1>{esc(site["title"])}</h1>
+          <div class="ornament-divider" aria-hidden="true">&#10086;</div>
+          <p class="hero-subtitle">{esc(site["subtitle"])}</p>
+          <div class="stats-strip" aria-label="Collection summary">
+            <span><strong>{len(published)}</strong> Published Volumes</span>{upcoming_stat}
+            <span><strong>{total_pages:,}</strong> Typeset Pages</span>
+            <span><strong>EPUB 3.4</strong> &amp; <strong>6 × 9″ PDF</strong></span>
+          </div>
         </div>
       </div>
     </section>
@@ -315,8 +317,9 @@ def build_html(data: dict) -> str:
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>{esc(site["title"])}</strong> · Prepared by {esc(site["editor"])} · Public-domain texts freely downloadable.
+      <div class="footer-colophon">
+        <span class="footer-fleuron" aria-hidden="true">&#10086;</span>
+        <span><strong>{esc(site["title"])}</strong> · Prepared by {esc(site["editor"])} · Public-domain editions freely downloadable.</span>
       </div>
       <div class="footer-links">
         <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
