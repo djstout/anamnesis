@@ -203,6 +203,7 @@ def build_html(data: dict) -> str:
   <meta property="og:type" content="website">
   {f'<meta property="og:url" content="{esc(site["url"])}">' if site.get("url") else ""}
   {f'<link rel="canonical" href="{esc(site["url"])}">' if site.get("url") else ""}
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v={asset_ver('favicon.svg')}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -211,7 +212,20 @@ def build_html(data: dict) -> str:
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand-mark">{esc(site["title"])}</a>
+      <a href="#top" class="brand-mark" aria-label="{esc(site['title'])} home">
+        <svg class="brand-emblem" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+          <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
+          <path class="emblem-rays" d="M14.6 7.0 L15.7 8.1 M21.4 7.0 L20.3 8.1" fill="none" stroke-width="1" stroke-linecap="round"/>
+          <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.35" stroke-linejoin="round"/>
+          <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.25" stroke-linecap="round"/>
+          <path class="emblem-rays" d="M7.5 26.0 C11.2 25.1 15.0 25.6 18 27.3 C21.0 25.6 24.8 25.1 28.5 26.0" fill="none" stroke-width="1.05" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-name">Anamnesis</span>
+          <span class="brand-sub">Books</span>
+        </span>
+      </a>
       <nav class="topbar-nav" aria-label="Primary">
         <a href="#catalog">Editions</a>
         <a href="#about">About</a>
@@ -298,7 +312,15 @@ def build_html(data: dict) -> str:
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>{esc(site["title"])} · Prepared by {esc(site["editor"])} · Free public-domain editions</div>
+      <div class="footer-brand">
+        <svg class="footer-emblem" viewBox="0 0 36 36" width="22" height="22" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.4"/>
+          <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
+          <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/>
+          <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span>{esc(site["title"])} · Prepared by {esc(site["editor"])} · Free public-domain editions</span>
+      </div>
       <div class="footer-links">
         <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
         <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
