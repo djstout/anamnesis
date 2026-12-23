@@ -608,6 +608,37 @@ select {
   align-items: flex-start;
 }
 
+.upcoming-cover {
+  position: relative;
+  flex-shrink: 0;
+  width: 96px;
+  aspect-ratio: 2 / 3;
+  border-radius: 3px 6px 6px 3px;
+  overflow: hidden;
+  box-shadow: var(--shadow-book);
+  background: #1c2432;
+}
+
+.upcoming-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(0, 0, 0, 0.14) 3.2%,
+    rgba(255, 255, 255, 0.08) 5.5%,
+    transparent 12%
+  );
+  pointer-events: none;
+}
+
+.upcoming-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .upcoming-placeholder {
   flex-shrink: 0;
   width: 78px;

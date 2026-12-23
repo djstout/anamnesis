@@ -20,6 +20,7 @@ INDEX_HTML = ROOT / "index.html"
 COVERS_DIR = ROOT / "covers"
 
 LOCAL_COVER_SOURCES = {
+    "mysticism.jpg": Path.home() / "Projects/Readers Editions/Underhill - Mysticism (1930)/artwork/cover.jpg",
     "cosmic-consciousness.jpg": Path.home() / "Projects/Readers Editions/Bucke - Cosmic Consciousness (1905)/artwork/cover.jpg",
     "the-hidden-life-in-freemasonry.jpg": Path.home() / "Projects/Readers Editions/Leadbeater - The Hidden Life in Freemasonry (1926)/artwork/cover.jpg",
     "tertium-organum.jpg": Path.home() / "Projects/Readers Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
@@ -138,11 +139,21 @@ def render_upcoming_card(book: dict) -> str:
             f'<a href="{esc(book["originalScanUrl"])}" target="_blank" rel="noopener">'
             f'{esc(book.get("originalScanLabel", "Original Scan"))} ↗</a>'
         )
+    if book.get("cover"):
+        thumb_html = (
+            f'<div class="upcoming-cover">'
+            f'<img src="{esc(book["cover"])}" alt="Cover of {esc(book["title"])} ({esc(book["year"])} Reader\'s Edition)" width="600" height="900" loading="lazy">'
+            f"</div>"
+        )
+    else:
+        thumb_html = (
+            f'<div class="upcoming-placeholder" aria-hidden="true">'
+            f'{esc(book["title"])}'
+            f'<span>{esc(book["year"])}</span>'
+            f"</div>"
+        )
     return f"""        <article class="upcoming-card">
-          <div class="upcoming-placeholder" aria-hidden="true">
-            {esc(book["title"])}
-            <span>{esc(book["year"])}</span>
-          </div>
+          {thumb_html}
           <div>
             <span class="status-badge">In Preparation</span>
             <h3>{esc(book["title"])}</h3>

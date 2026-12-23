@@ -272,20 +272,20 @@
       "category": "Esoteric & Philosophy",
       "edition": "In Progress",
       "releaseDate": "",
-      "cover": "",
+      "cover": "covers/mysticism.jpg",
       "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1930 (public domain in the U.S. since January 1, 2026) and Evelyn Underhill died in 1941, placing the edition in the public domain worldwide.",
       "summary": "Evelyn Underhill's landmark study of Western mysticism—rebuilding her final 1930 twelfth revised edition (with the new Preface, updated bibliography, and full footnote apparatus) rather than the unrevised 1911 text.",
-      "why": "Currently undergoing OCR, multi-witness proofreading, and typography recovery from the Claremont School of Theology 1930 scan, cross-checked against the Methuen 1930 printing and 1911 first edition.",
+      "why": "Currently undergoing multi-witness proofreading and typography recovery from the full-margin Dutton 1930-plate scan, cross-checked against the Methuen 1930 printing and 1911 first edition.",
       "highlights": [
         "Underhill's final 1930 twelfth revised edition with Preface to the Twelfth Edition and updated bibliography",
         "All footnotes linked bidirectionally and original 1930 Roman/Arabic page anchors",
         "Historical sketch of European mysticism appendix and full working index"
       ],
       "accuracy": "Currently in preparation.",
-      "originalScanUrl": "https://archive.org/details/mysticismstudyin0000unde",
-      "originalScanLabel": "Original 1930 Revised Scan (Archive.org)"
+      "originalScanUrl": "https://archive.org/details/mysticism0000evel_s2q6",
+      "originalScanLabel": "Original Full-Margin Scan (Archive.org)"
     }
   ]
 }
