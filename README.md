@@ -24,11 +24,10 @@ A fast, zero-dependency static website for GitHub Pages showcasing **Stout Libra
    ```
    Then open `http://localhost:8000` (or simply double-click `index.html`).
 
+## Live Site
+
+**https://djstout.github.io/stout-library/**
+
 ## Deploying to GitHub Pages
 
-1. Create a public GitHub repo (e.g., `djstout/readers-editions`) and push `main`:
-   ```sh
-   gh repo create djstout/readers-editions --public --source=. --push
-   ```
-2. In GitHub → **Settings → Pages**, set **Source** to **GitHub Actions** (the included [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) deploys automatically on every push to `main`).
-   - Alternatively, setting **Source** to **Deploy from a branch (`main` / `/root`)** works immediately too thanks to `.nojekyll` and pre-built `index.html`.
+Pushes to `main` automatically deploy via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) (with `.nojekyll` and pre-built `index.html`).
