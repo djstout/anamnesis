@@ -382,10 +382,10 @@
       "originalScanLabel": "1925 Third Impression Scan (Archive.org)"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "accuracy": "Settled from seven free readings of the scan (Internet Archive OCR of six copies from the same plates and Apple Vision), with every disagreement, every marginal note and every paragraph break checked on the scan. The book's few obvious misprints corrected and listed.",
       "slug": "matter-and-memory",
       "title": "Matter and Memory",
       "subtitle": "",
@@ -395,19 +395,31 @@
       "year": 1911,
       "originalEdition": "First English Edition (London: Swan Sonnenschein / New York: Macmillan, 1911)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain in the U.S.",
+      "rightsShort": "U.S. Public Domain",
       "rightsScope": "us",
-      "rightsDetail": "Published in 1911, so in the public domain in the United States. Bergson died in 1941; the status of the translation elsewhere is being checked.",
+      "rightsDetail": "Published in 1911, so in the public domain in the United States. Bergson died in 1941, so his text is free in life-plus-70 countries; the translators' dates of death (Nancy Margaret Paul, and Mary Emily Dowson, who wrote as W. Scott Palmer) are not known, so outside the U.S. check your own country's rules.",
       "summary": "Bergson's central work on mind and body: perception as the body's choosing among images, and memory as something the brain does not store—the book behind his philosophy of duration.",
-      "why": "Being rebuilt from the 1911 translation that Bergson revised in proof, with the new Introduction he wrote for it and the translators' marginal notes set beside their paragraphs.",
+      "why": "The 1911 translation, revised by Bergson in proof and the one the literature cites, is public domain in the U.S. but is not on Project Gutenberg, Standard Ebooks or Wikisource: there are only scans with raw OCR and a web transcription without page numbers, notes or index. This edition rebuilds it from the scan with the translators' marginal notes, the footnotes, the figures and the index.",
       "highlights": [
-        "The 1911 translation revised by Bergson, with his new Introduction",
-        "The translators' marginal notes set beside the text as printed",
-        "Footnotes and diagrams, and 1911 page anchors"
+        "The 1911 translation revised by Bergson, with his new Introduction, four chapters and the Summary and Conclusion, checked against the printed Contents",
+        "All 145 of the translators' marginal notes, set before the paragraphs they stand beside",
+        "All 113 footnotes with two-way pop-up links, each giving its printed page",
+        "The five figures from the scan, and the Contents' chapter topics linked to their pages",
+        "The book's index with all 796 page numbers linked, slant-recovered italics, and 1911 page anchors"
       ],
       "originalScanUrl": "https://archive.org/details/mattermemor00berg",
       "originalScanLabel": "1911 Scan (Archive.org)",
-      "cover": "covers/matter-and-memory.jpg"
+      "cover": "covers/matter-and-memory.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/matter-and-memory/releases/latest/download/Matter.and.Memory.epub",
+        "size": "0.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/matter-and-memory/releases/latest/download/Matter.and.Memory.pdf",
+        "size": "1.1 MB",
+        "pages": 259
+      },
+      "githubUrl": "https://github.com/djstout/matter-and-memory"
     },
     {
       "status": "in-progress",
