@@ -196,12 +196,7 @@ def build_html(data: dict) -> str:
     </section>"""
 
     total_pages = sum(int(b.get("pdf", {}).get("pages", 0)) for b in published)
-    upcoming_stat = f'\n            <span><strong>{len(upcoming)}</strong> In Preparation</span>' if upcoming else ""
-    eyebrow_html = (
-        f'\n          <p class="hero-eyebrow">{esc(site["eyebrow"])}</p>'
-        if site.get("eyebrow")
-        else ""
-    )
+    upcoming_inline = f" · <strong>{len(upcoming)}</strong> in preparation" if upcoming else ""
     embedded_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
@@ -237,23 +232,13 @@ def build_html(data: dict) -> str:
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container">
-        <div class="title-plate">{eyebrow_html}
-          <h1>{esc(site["title"])}</h1>
-          <div class="ornament-divider" aria-hidden="true">&#10086;</div>
-          <p class="hero-subtitle">{esc(site["subtitle"])}</p>
-          <div class="stats-strip" aria-label="Collection summary">
-            <span><strong>{len(published)}</strong> Published Volumes</span>{upcoming_stat}
-            <span><strong>{total_pages:,}</strong> Typeset Pages</span>
-            <span><strong>EPUB 3.4</strong> &amp; <strong>6 × 9″ PDF</strong></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="catalog" class="controls-section" aria-label="Filter and search catalog">
       <div class="container">
+        <div class="intro-line">
+          <h1 class="sr-only">{esc(site["title"])}</h1>
+          <p class="intro-tagline">{esc(site["subtitle"])}</p>
+          <p class="intro-stats"><strong>{len(published)}</strong> volumes{upcoming_inline} · <strong>{total_pages:,}</strong> pages</p>
+        </div>
         <div class="controls-bar">
           <div class="filter-pills" role="group" aria-label="Filter by subject">
             {" ".join(pills_html)}
