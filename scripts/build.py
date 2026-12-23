@@ -19,6 +19,7 @@ INDEX_HTML = ROOT / "index.html"
 COVERS_DIR = ROOT / "covers"
 
 LOCAL_COVER_SOURCES = {
+    "cosmic-consciousness.jpg": Path.home() / "Projects/Readers Editions/Bucke - Cosmic Consciousness (1905)/artwork/cover.jpg",
     "the-hidden-life-in-freemasonry.jpg": Path.home() / "Projects/Readers Editions/Leadbeater - The Hidden Life in Freemasonry (1926)/artwork/cover.jpg",
     "tertium-organum.jpg": Path.home() / "Projects/Readers Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
     "an-experiment-with-time.jpg": Path.home() / "Projects/Readers Editions/Dunne - An Experiment with Time (1929)/artwork/cover.jpg",

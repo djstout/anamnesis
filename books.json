@@ -220,31 +220,72 @@
     },
     {
       "slug": "cosmic-consciousness",
-      "status": "in-progress",
+      "status": "published",
       "title": "Cosmic Consciousness",
       "subtitle": "A Study in the Evolution of the Human Mind",
       "author": "Richard Maurice Bucke",
       "authorSort": "Bucke, Richard Maurice",
-      "contributors": "1905 Innes & Sons printing (plates of the 1901 first edition)",
+      "contributors": "1905 Innes & Sons printing (from the plates of the 1901 first edition)",
       "year": 1905,
-      "originalEdition": "Philadelphia: Innes & Sons, 1905 (from the 1901 first-edition plates)",
+      "originalEdition": "1905 Edition (Philadelphia: Innes & Sons, printed from the 1901 first-edition plates)",
+      "category": "Esoteric & Philosophy",
+      "edition": "1.0",
+      "releaseDate": "2026-12-22",
+      "cover": "covers/cosmic-consciousness.jpg",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1901 and 1905, and Richard Maurice Bucke died in 1902, placing this edition in the public domain worldwide.",
+      "summary": "Canadian psychiatrist Richard Maurice Bucke's classic study of sudden, lasting illumination as the next stage in the evolution of the mind—tracing some fifty cases from Gautama, Jesus, Paul, and Plotinus to Dante, Blake, Balzac, and Walt Whitman.",
+      "why": "Rebuilt from the 1905 Innes & Sons printing (Bucke's own unaltered 1901 plates) rather than later reset editions, restoring the book's essential three sizes of type—distinguishing Bucke's text, his quotations, and his marginal comments—along with 84 pop-up footnotes and clickable List of Works citations.",
+      "highlights": [
+        "All three original type sizes restored (Bucke's text, indented smaller quotations, and marginal comments joined whole across page breaks)",
+        "All 84 footnotes linked bidirectionally as pop-ups (including 21 recovered from the scan), with Pascal's amulet laid out line by line",
+        "Every numeric citation (\"[193 : 291]\") linked directly to the List of Works, with back-links from each work to every citation",
+        "Voices from heaven set in blackletter as printed, verse set line by line, and missing dedication (pp. v–vi) restored",
+        "Cropped portrait, descent tables, colour-sense diagram, HTML tables of faculties and 43 cases, and 1905 page anchors"
+      ],
+      "accuracy": "Proofread word by word against Internet Archive OCR, Apple Vision, the 1923 Dutton edition witness, and a dedicated dropped-text scanner (157 scan-verified corrections in PROOFREADING; all obvious printer typos logged in book-errors.md).",
+      "epub": {
+        "url": "https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub",
+        "size": "1.8 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf",
+        "size": "2.4 MB",
+        "pages": 476
+      },
+      "archiveUrl": "https://archive.org/details/cosmic-consciousness-1905-readers-edition",
+      "githubUrl": "https://github.com/djstout/cosmic-consciousness",
+      "originalScanUrl": "https://archive.org/details/cosmicconsciousn01buck",
+      "originalScanLabel": "Duke University 1905 Scan (Archive.org)"
+    },
+    {
+      "slug": "mysticism",
+      "status": "in-progress",
+      "title": "Mysticism",
+      "subtitle": "A Study in the Nature and Development of Man's Spiritual Consciousness",
+      "author": "Evelyn Underhill",
+      "authorSort": "Underhill, Evelyn",
+      "contributors": "Twelfth Edition, Revised (1930) — Underhill's final authorial revision",
+      "year": 1930,
+      "originalEdition": "Twelfth Edition, Revised (London: Methuen / New York: E. P. Dutton, 1930)",
       "category": "Esoteric & Philosophy",
       "edition": "In Progress",
       "releaseDate": "",
       "cover": "",
       "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
-      "rightsDetail": "Published in 1901/1905 and Bucke died in 1902, placing the text in the public domain worldwide.",
-      "summary": "Psychiatrist Richard Maurice Bucke's pioneering study of heightened mystical awareness across history—restoring the 1901/1905 text's three distinct sizes of type so Bucke's commentary stays visually distinct from his historical quotations.",
-      "why": "Currently in proofreading and typography recovery from the Duke University Internet Archive scan, cross-checked against the 1923 Dutton resetting as a second witness.",
+      "rightsDetail": "Published in 1930 (public domain in the U.S. since January 1, 2026) and Evelyn Underhill died in 1941, placing the edition in the public domain worldwide.",
+      "summary": "Evelyn Underhill's landmark study of Western mysticism—rebuilding her final 1930 twelfth revised edition (with the new Preface, updated bibliography, and full footnote apparatus) rather than the unrevised 1911 text.",
+      "why": "Currently undergoing OCR, multi-witness proofreading, and typography recovery from the Claremont School of Theology 1930 scan, cross-checked against the Methuen 1930 printing and 1911 first edition.",
       "highlights": [
-        "1905 Innes & Sons printing from the original 1901 plates (318 pages)",
-        "Preserving all three original type sizes distinguishing commentary from quotations",
-        "Frontispiece portrait of R. M. Bucke and original Roman/Arabic page anchors"
+        "Underhill's final 1930 twelfth revised edition with Preface to the Twelfth Edition and updated bibliography",
+        "All footnotes linked bidirectionally and original 1930 Roman/Arabic page anchors",
+        "Historical sketch of European mysticism appendix and full working index"
       ],
-      "accuracy": "Currently undergoing multi-OCR comparison and typography verification.",
-      "originalScanUrl": "https://archive.org/details/cosmicconsciousn01buck",
-      "originalScanLabel": "Duke University 1905 Scan (Archive.org)"
+      "accuracy": "Currently in preparation.",
+      "originalScanUrl": "https://archive.org/details/mysticismstudyin0000unde",
+      "originalScanLabel": "Original 1930 Revised Scan (Archive.org)"
     }
   ]
 }
