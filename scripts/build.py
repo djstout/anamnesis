@@ -185,7 +185,7 @@ def build_html(data: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(site["title"])} — Prepared by {esc(site["editor"])}</title>
+  <title>{esc(site["title"])} — Public-Domain Reader's Editions</title>
   <meta name="description" content="{esc(site["subtitle"])}">
   <meta property="og:title" content="{esc(site["title"])}">
   <meta property="og:description" content="{esc(site["subtitle"])}">
@@ -215,7 +215,7 @@ def build_html(data: dict) -> str:
   <main id="top">
     <section class="hero">
       <div class="container">
-        <p class="hero-eyebrow">Prepared by {esc(site["editor"])}</p>
+        <p class="hero-eyebrow">{esc(site.get("eyebrow", f"Prepared by {site['editor']}"))}</p>
         <h1>{esc(site["title"])}</h1>
         <hr class="ornament">
         <p class="hero-subtitle">{esc(site["subtitle"])}</p>
