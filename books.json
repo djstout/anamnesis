@@ -378,6 +378,7 @@
         "pages": 286
       },
       "githubUrl": "https://github.com/djstout/the-idea-of-the-holy",
+      "archiveUrl": "https://archive.org/details/the-idea-of-the-holy-1923-anamnesis-edition",
       "originalScanUrl": "https://archive.org/details/ideaofholy0000rudo_t8y9",
       "originalScanLabel": "1925 Third Impression Scan (Archive.org)"
     },
@@ -419,13 +420,14 @@
         "size": "1.1 MB",
         "pages": 259
       },
-      "githubUrl": "https://github.com/djstout/matter-and-memory"
+      "githubUrl": "https://github.com/djstout/matter-and-memory",
+      "archiveUrl": "https://archive.org/details/matter-and-memory-1911-anamnesis-edition"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "accuracy": "Settled from six free readings of three copies from the same plates (Internet Archive OCR and Apple Vision of each), with every disagreement checked on the scan; the Greek, formulas and tables set from the scan. The book's obvious misprints corrected and listed.",
       "slug": "thirty-years-of-psychical-research",
       "title": "Thirty Years of Psychical Research",
       "subtitle": "Being a Treatise on Metapsychics",
@@ -439,15 +441,28 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1923, so in the public domain in the United States. Charles Richet died in 1935 and Stanley De Brath in 1937, so it is also in the public domain in life-plus-70 countries.",
       "summary": "A Nobel laureate in physiology surveys three decades of séances and experiments—cryptesthesia, telekinesis and ectoplasm—in the form of a scientific treatise, dedicated to Crookes and Myers.",
-      "why": "No clean edition exists; being rebuilt from the 1923 Macmillan edition with its footnotes, cases and index.",
+      "why": "The only English translation, public domain worldwide, but not on Project Gutenberg: there are only scans with raw OCR, which garbles its Greek, its fractions and odds, its tables and its 268 footnotes. This edition rebuilds it from the scan with the notes, figures, Contents and index linked.",
       "highlights": [
-        "De Brath's 1923 translation of the Traité de métapsychique",
-        "Footnotes linked both ways and the index linked",
-        "1923 page anchors"
+        "De Brath's 1923 translation of the Traité de métapsychique, from the second French edition, checked heading by heading against the printed Contents",
+        "All 268 footnotes with two-way pop-up links, each giving its printed page",
+        "The 25 figures and photographs from the scan, each described for screen readers",
+        "The Greek, the formulas of probability and the tables set from the scan",
+        "The book's index with all 3,468 page numbers linked, slant-recovered italics, and 1923 page anchors"
       ],
       "originalScanUrl": "https://archive.org/details/b30010135",
       "originalScanLabel": "Wellcome Library 1923 Scan (Archive.org)",
-      "cover": "covers/thirty-years-of-psychical-research.jpg"
+      "cover": "covers/thirty-years-of-psychical-research.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/thirty-years-of-psychical-research/releases/latest/download/Thirty.Years.of.Psychical.Research.epub",
+        "size": "8.8 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/thirty-years-of-psychical-research/releases/latest/download/Thirty.Years.of.Psychical.Research.pdf",
+        "size": "7.5 MB",
+        "pages": 812
+      },
+      "githubUrl": "https://github.com/djstout/thirty-years-of-psychical-research",
+      "archiveUrl": "https://archive.org/details/thirty-years-of-psychical-research-1923-anamnesis-edition"
     },
     {
       "status": "in-progress",
