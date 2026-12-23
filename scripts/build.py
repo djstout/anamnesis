@@ -9,6 +9,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -26,6 +27,11 @@ LOCAL_COVER_SOURCES = {
     "the-projection-of-the-astral-body.jpg": Path.home() / "Projects/Readers Editions/Muldoon & Carrington - The Projection of the Astral Body (1929)/artwork/cover.jpg",
     "stout-and-allied-families.jpg": Path.home() / "Projects/Stout & Allied Families/artwork/cover.jpg",
 }
+
+
+def asset_ver(filename: str) -> str:
+    path = ROOT / filename
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:8] if path.is_file() else "1"
 
 
 def esc(value: object) -> str:
@@ -194,7 +200,7 @@ def build_html(data: dict) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v={asset_ver('styles.css')}">
 </head>
 <body>
   <header class="topbar">
@@ -317,7 +323,7 @@ def build_html(data: dict) -> str:
   </div>
 
   <script id="catalog-data" type="application/json">{embedded_json}</script>
-  <script src="app.js"></script>
+  <script src="app.js?v={asset_ver('app.js')}"></script>
 </body>
 </html>
 """
