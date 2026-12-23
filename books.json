@@ -9,6 +9,47 @@
   },
   "books": [
     {
+      "slug": "mysticism",
+      "status": "published",
+      "title": "Mysticism",
+      "subtitle": "A Study in the Nature and Development of Man's Spiritual Consciousness",
+      "author": "Evelyn Underhill",
+      "authorSort": "Underhill, Evelyn",
+      "contributors": "Twelfth edition, revised (1930) — the author's last revision",
+      "year": 1930,
+      "originalEdition": "Twelfth Edition, Revised (London: Methuen / New York: E. P. Dutton, 1930)",
+      "category": "Esoteric & Philosophy",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "cover": "covers/mysticism.jpg",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1930 (public domain in the United States since January 1, 2026) and Evelyn Underhill died in 1941, placing this edition in the public domain in the U.S., UK, EU, and other life+70 jurisdictions.",
+      "summary": "Evelyn Underhill's classic study of the mystical life—from \"The Mystic Fact\" through the five stages of \"The Mystic Way\" (awakening, purgation, illumination, the dark night of the soul, and the unitive life), drawing on hundreds of mystics from Plotinus and St. Teresa to Boehme and Blake.",
+      "why": "Most free online texts follow the unrevised 1911 first edition and strip away Underhill's massive apparatus. This Reader's Edition rebuilds her final 1930 twelfth revised edition—with its new preface, updated bibliography, all 910 footnotes, and 2,883 clickable index links.",
+      "highlights": [
+        "All 910 footnotes restored from the scan with bidirectional pop-up links (including ~120 missing reference marks put back)",
+        "Working Index with all 2,883 page numbers clickable and entries/sub-entries preserving original hierarchy",
+        "Complete four-part Bibliography laid out as printed, plus the Historical Sketch of European Mysticism appendix",
+        "Slant-recovered italics checked by eye (titles, foreign terms, emphasis) and verse set line by line",
+        "1930 Roman and Arabic page anchors throughout (1940 bibliographical note omitted so the text is strictly 1930)"
+      ],
+      "accuracy": "Proofread word by word against Internet Archive OCR, Apple Vision, the 1930 Methuen DLI printing, and the 1911 first edition (91 text, 25 note, and 68 index/bibliography corrections verified against the scan; zero disagreements remaining).",
+      "epub": {
+        "url": "https://github.com/djstout/mysticism/releases/latest/download/Mysticism.epub",
+        "size": "1.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/mysticism/releases/latest/download/Mysticism.pdf",
+        "size": "2.3 MB",
+        "pages": 733
+      },
+      "archiveUrl": "https://archive.org/details/mysticism-1930-readers-edition",
+      "githubUrl": "https://github.com/djstout/mysticism",
+      "originalScanUrl": "https://archive.org/details/mysticism0000evel_s2q6",
+      "originalScanLabel": "Original Full-Margin Scan (Archive.org)"
+    },
+    {
       "slug": "the-hidden-life-in-freemasonry",
       "status": "published",
       "title": "The Hidden Life in Freemasonry",
@@ -258,34 +299,6 @@
       "githubUrl": "https://github.com/djstout/cosmic-consciousness",
       "originalScanUrl": "https://archive.org/details/cosmicconsciousn01buck",
       "originalScanLabel": "Duke University 1905 Scan (Archive.org)"
-    },
-    {
-      "slug": "mysticism",
-      "status": "in-progress",
-      "title": "Mysticism",
-      "subtitle": "A Study in the Nature and Development of Man's Spiritual Consciousness",
-      "author": "Evelyn Underhill",
-      "authorSort": "Underhill, Evelyn",
-      "contributors": "Twelfth Edition, Revised (1930) — Underhill's final authorial revision",
-      "year": 1930,
-      "originalEdition": "Twelfth Edition, Revised (London: Methuen / New York: E. P. Dutton, 1930)",
-      "category": "Esoteric & Philosophy",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "cover": "covers/mysticism.jpg",
-      "rightsShort": "Public Domain Worldwide",
-      "rightsScope": "worldwide",
-      "rightsDetail": "Published in 1930 (public domain in the U.S. since January 1, 2026) and Evelyn Underhill died in 1941, placing the edition in the public domain worldwide.",
-      "summary": "Evelyn Underhill's landmark study of Western mysticism—rebuilding her final 1930 twelfth revised edition (with the new Preface, updated bibliography, and full footnote apparatus) rather than the unrevised 1911 text.",
-      "why": "Currently undergoing multi-witness proofreading and typography recovery from the full-margin Dutton 1930-plate scan, cross-checked against the Methuen 1930 printing and 1911 first edition.",
-      "highlights": [
-        "Underhill's final 1930 twelfth revised edition with Preface to the Twelfth Edition and updated bibliography",
-        "All footnotes linked bidirectionally and original 1930 Roman/Arabic page anchors",
-        "Historical sketch of European mysticism appendix and full working index"
-      ],
-      "accuracy": "Currently in preparation.",
-      "originalScanUrl": "https://archive.org/details/mysticism0000evel_s2q6",
-      "originalScanLabel": "Original Full-Margin Scan (Archive.org)"
     }
   ]
 }

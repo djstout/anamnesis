@@ -196,6 +196,7 @@ def build_html(data: dict) -> str:
     </section>"""
 
     total_pages = sum(int(b.get("pdf", {}).get("pages", 0)) for b in published)
+    upcoming_stat = f'\n          <span><strong>{len(upcoming)}</strong> In Preparation</span>' if upcoming else ""
     embedded_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
@@ -238,8 +239,7 @@ def build_html(data: dict) -> str:
         <hr class="ornament">
         <p class="hero-subtitle">{esc(site["subtitle"])}</p>
         <div class="stats-strip" aria-label="Collection summary">
-          <span><strong>{len(published)}</strong> Published Editions</span>
-          <span><strong>{len(upcoming)}</strong> In Preparation</span>
+          <span><strong>{len(published)}</strong> Published Editions</span>{upcoming_stat}
           <span><strong>{total_pages:,}</strong> Typeset PDF Pages</span>
           <span><strong>EPUB 3.4</strong> &amp; <strong>6 × 9″ PDF</strong></span>
         </div>
