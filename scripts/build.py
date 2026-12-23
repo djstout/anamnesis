@@ -27,7 +27,7 @@ LOCAL_COVER_SOURCES = {
     "tertium-organum.jpg": Path.home() / "Projects/Anamnesis Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
     "an-experiment-with-time.jpg": Path.home() / "Projects/Anamnesis Editions/Dunne - An Experiment with Time (1929)/artwork/cover.jpg",
     "the-projection-of-the-astral-body.jpg": Path.home() / "Projects/Anamnesis Editions/Muldoon & Carrington - The Projection of the Astral Body (1929)/artwork/cover.jpg",
-    "stout-and-allied-families.jpg": Path.home() / "Projects/Stout & Allied Families/artwork/cover.jpg",
+    "stout-and-allied-families.jpg": Path.home() / "Projects/Anamnesis Editions/Stout - Stout & Allied Families (1951)/artwork/cover.jpg",
     "the-idea-of-the-holy.jpg": Path.home() / "Projects/Anamnesis Editions/Otto - The Idea of the Holy (1923)/artwork/cover.jpg",
     "matter-and-memory.jpg": Path.home() / "Projects/Anamnesis Editions/Bergson - Matter and Memory (1911)/artwork/cover.jpg",
     "thirty-years-of-psychical-research.jpg": Path.home() / "Projects/Anamnesis Editions/Richet - Thirty Years of Psychical Research (1923)/artwork/cover.jpg",
