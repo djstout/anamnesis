@@ -196,7 +196,12 @@ def build_html(data: dict) -> str:
     </section>"""
 
     total_pages = sum(int(b.get("pdf", {}).get("pages", 0)) for b in published)
-    upcoming_stat = f'\n          <span><strong>{len(upcoming)}</strong> In Preparation</span>' if upcoming else ""
+    upcoming_stat = f'\n            <span><strong>{len(upcoming)}</strong> In Preparation</span>' if upcoming else ""
+    eyebrow_html = (
+        f'\n          <p class="hero-eyebrow">{esc(site["eyebrow"])}</p>'
+        if site.get("eyebrow")
+        else ""
+    )
     embedded_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
@@ -234,8 +239,7 @@ def build_html(data: dict) -> str:
   <main id="top">
     <section class="hero">
       <div class="container">
-        <div class="title-plate">
-          <p class="hero-eyebrow">{esc(site.get("eyebrow", f"Prepared by {site['editor']}"))}</p>
+        <div class="title-plate">{eyebrow_html}
           <h1>{esc(site["title"])}</h1>
           <div class="ornament-divider" aria-hidden="true">&#10086;</div>
           <p class="hero-subtitle">{esc(site["subtitle"])}</p>
