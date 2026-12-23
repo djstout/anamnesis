@@ -209,6 +209,8 @@ def build_html(data: dict) -> str:
   <meta property="og:title" content="{esc(site["title"])}">
   <meta property="og:description" content="{esc(site["subtitle"])}">
   <meta property="og:type" content="website">
+  {f'<meta property="og:url" content="{esc(site["url"])}">' if site.get("url") else ""}
+  {f'<link rel="canonical" href="{esc(site["url"])}">' if site.get("url") else ""}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
