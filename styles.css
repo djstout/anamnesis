@@ -105,29 +105,68 @@ select {
   padding: 0 2rem;
 }
 
-/* Header Navigation */
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: var(--bg-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+/* Literary Press Top Strip & Masthead */
+.press-bar {
   border-bottom: 1px solid var(--rule);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
 }
 
-.topbar-inner {
+.press-bar-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
-  height: 62px;
+  gap: 1rem;
+  min-height: 38px;
 }
 
-.brand-mark {
-  display: inline-flex;
+.press-stats {
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.press-nav {
+  display: flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 1.35rem;
+}
+
+.press-nav a,
+.theme-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: none;
+  color: var(--ink-muted);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.press-nav a:hover,
+.theme-toggle:hover {
+  color: var(--ink);
+}
+
+.theme-toggle {
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--rule-strong);
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.masthead {
+  padding: 1.9rem 0 1.65rem;
+  text-align: center;
+}
+
+.masthead-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
   text-decoration: none;
   color: var(--ink);
 }
@@ -135,11 +174,11 @@ select {
 .brand-emblem {
   flex-shrink: 0;
   color: var(--gold);
-  transition: transform 0.25s ease;
+  transition: transform 0.28s ease;
 }
 
-.brand-mark:hover .brand-emblem {
-  transform: scale(1.05);
+.masthead-link:hover .brand-emblem {
+  transform: scale(1.04);
 }
 
 .emblem-star {
@@ -154,98 +193,41 @@ select {
   stroke: var(--accent);
 }
 
-.brand-wordmark {
+.masthead-title {
+  margin: 0;
   display: inline-flex;
   align-items: baseline;
-  gap: 0.42rem;
-}
-
-.brand-name {
+  gap: 0.5rem;
   font-family: var(--font-serif);
-  font-size: 1.52rem;
+  font-size: clamp(1.95rem, 3.2vw, 2.45rem);
   font-weight: 500;
-  letter-spacing: 0.02em;
-  line-height: 1;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
   color: var(--ink);
 }
 
-.brand-sub {
+.masthead-sub {
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--gold);
 }
 
-.brand-mark:hover .brand-name {
-  color: var(--accent);
-}
-
-.topbar-nav {
-  display: flex;
-  align-items: center;
-  gap: 1.75rem;
-  font-size: 0.84rem;
-}
-
-.topbar-nav a {
-  text-decoration: none;
-  color: var(--ink-muted);
-  transition: color 0.15s ease;
-}
-
-.topbar-nav a:hover {
-  color: var(--ink);
-}
-
-.theme-toggle {
-  padding: 0.34rem 0.72rem;
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--ink-muted);
-  font-size: 0.76rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: border-color 0.15s ease, color 0.15s ease;
-}
-
-.theme-toggle:hover {
-  border-color: var(--ink-muted);
-  color: var(--ink);
-}
-
-/* Editorial Lead + Filter Bar */
-.catalog-header {
-  padding: 2.15rem 0 0;
-}
-
-.lead-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.65rem 2rem;
-  padding-bottom: 1.5rem;
-}
-
-.lead-copy {
-  max-width: 650px;
-  margin: 0;
+.masthead-tagline {
+  max-width: 580px;
+  margin: 0.55rem auto 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.22rem, 2vw, 1.45rem);
-  line-height: 1.42;
-  color: var(--ink);
+  font-style: italic;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
 }
 
-.lead-stats {
-  margin: 0;
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  white-space: nowrap;
+/* Signature Literary Press Double Rule + Filter Row */
+.catalog-controls {
+  padding: 0;
 }
 
 .controls-bar {
@@ -253,10 +235,10 @@ select {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.85rem 1.5rem;
-  border-top: 1px solid var(--rule);
+  gap: 0.75rem 1.5rem;
+  border-top: 3px double var(--rule-strong);
   border-bottom: 1px solid var(--rule);
-  padding: 0.2rem 0;
+  padding: 0.25rem 0;
 }
 
 .filter-tabs {
@@ -267,11 +249,11 @@ select {
 
 .tab-btn {
   position: relative;
-  padding: 0.78rem 0;
+  padding: 0.72rem 0;
   border: 0;
   background: transparent;
   color: var(--ink-muted);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 500;
   cursor: pointer;
   transition: color 0.15s ease;
@@ -300,16 +282,29 @@ select {
   flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
-  padding: 0.35rem 0;
+  padding: 0.3rem 0;
+}
+
+.search-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0;
+  color: var(--ink-soft);
+  pointer-events: none;
 }
 
 .search-input {
-  width: 205px;
-  padding: 0.35rem 0;
+  width: 215px;
+  padding: 0.34rem 0 0.34rem 1.35rem;
   border: 0;
   border-bottom: 1px solid var(--rule-strong);
   background: transparent;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   color: var(--ink);
   transition: border-color 0.15s ease;
 }
@@ -985,8 +980,16 @@ select {
     padding: 0 1.25rem;
   }
 
-  .topbar-nav a {
+  .press-stats {
     display: none;
+  }
+
+  .press-bar-inner {
+    justify-content: flex-end;
+  }
+
+  .masthead {
+    padding: 1.4rem 0 1.25rem;
   }
 
   .principles-list {
@@ -999,9 +1002,12 @@ select {
     justify-content: space-between;
   }
 
-  .search-input {
+  .search-wrap {
     flex: 1;
-    width: auto;
+  }
+
+  .search-input {
+    width: 100%;
   }
 
   .modal-panel {

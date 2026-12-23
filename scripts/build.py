@@ -210,47 +210,56 @@ def build_html(data: dict) -> str:
   <link rel="stylesheet" href="styles.css?v={asset_ver('styles.css')}">
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="#top" class="brand-mark" aria-label="{esc(site['title'])} home">
-        <svg class="brand-emblem" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
-          <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.38"/>
-          <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
-          <path class="emblem-rays" d="M14.6 7.0 L15.7 8.1 M21.4 7.0 L20.3 8.1" fill="none" stroke-width="1" stroke-linecap="round"/>
-          <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.35" stroke-linejoin="round"/>
-          <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.25" stroke-linecap="round"/>
-          <path class="emblem-rays" d="M7.5 26.0 C11.2 25.1 15.0 25.6 18 27.3 C21.0 25.6 24.8 25.1 28.5 26.0" fill="none" stroke-width="1.05" stroke-linecap="round"/>
-        </svg>
-        <span class="brand-wordmark">
-          <span class="brand-name">Anamnesis</span>
-          <span class="brand-sub">Books</span>
-        </span>
-      </a>
-      <nav class="topbar-nav" aria-label="Primary">
-        <a href="#catalog">Editions</a>
-        <a href="#about">About</a>
-        <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
-        <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Dark</button>
-      </nav>
+  <header id="top">
+    <div class="press-bar">
+      <div class="container press-bar-inner">
+        <span class="press-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages · EPUB 3.4 &amp; 6×9″ PDF</span>
+        <nav class="press-nav" aria-label="Primary">
+          <a href="#about">How They're Made</a>
+          <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
+          <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Evening Mode</button>
+        </nav>
+      </div>
+    </div>
+
+    <div class="masthead">
+      <div class="container">
+        <a href="#top" class="masthead-link" aria-label="{esc(site['title'])} home">
+          <svg class="brand-emblem" viewBox="0 0 36 36" width="40" height="40" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="0.95" opacity="0.42"/>
+            <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
+            <path class="emblem-rays" d="M14.6 7.0 L15.7 8.1 M21.4 7.0 L20.3 8.1" fill="none" stroke-width="0.95" stroke-linecap="round"/>
+            <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.35" stroke-linejoin="round"/>
+            <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.25" stroke-linecap="round"/>
+            <path class="emblem-rays" d="M7.5 26.0 C11.2 25.1 15.0 25.6 18 27.3 C21.0 25.6 24.8 25.1 28.5 26.0" fill="none" stroke-width="1.05" stroke-linecap="round"/>
+          </svg>
+          <h1 class="masthead-title">
+            <span>Anamnesis</span>
+            <span class="masthead-sub">Books</span>
+          </h1>
+        </a>
+        <p class="masthead-tagline">Public-domain books rebuilt from original page scans for phones, e-readers, and print.</p>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section id="catalog" class="catalog-header" aria-label="Catalogue controls">
+  <main>
+    <section id="catalog" class="catalog-controls" aria-label="Catalogue controls">
       <div class="container">
-        <div class="lead-row">
-          <h1 class="sr-only">{esc(site["title"])}</h1>
-          <p class="lead-copy">{esc(site["subtitle"])}</p>
-          <p class="lead-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages</p>
-        </div>
         <div class="controls-bar">
           <div class="filter-tabs" role="group" aria-label="Filter by subject">
             {" ".join(tabs_html)}
           </div>
           <div class="search-sort">
             <label for="book-search" class="sr-only">Search books</label>
-            <input type="search" id="book-search" class="search-input" placeholder="Search title, author, year…">
+            <span class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.8"/>
+                <path d="M10.6 10.6 L14 14" stroke-linecap="round"/>
+              </svg>
+              <input type="search" id="book-search" class="search-input" placeholder="Search title, author, year…">
+            </span>
             <label for="book-sort" class="sr-only">Sort books</label>
             <select id="book-sort" class="sort-select">
               <option value="featured">Featured</option>

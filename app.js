@@ -14,7 +14,7 @@
     root.setAttribute("data-theme", theme);
     if (themeBtn) {
       themeBtn.setAttribute("aria-pressed", String(theme === "dark"));
-      themeBtn.textContent = theme === "dark" ? "Light" : "Dark";
+      themeBtn.textContent = theme === "dark" ? "Paper Mode" : "Evening Mode";
     }
   }
   applyTheme(initialTheme);
