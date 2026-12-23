@@ -1,9 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36">
-  <rect width="36" height="36" rx="7" fill="#1b355c"/>
-  <circle cx="18" cy="18" r="14.5" fill="none" stroke="#d4aa62" stroke-width="0.9" opacity="0.55"/>
-  <path d="M18 6.4 L19 9.8 L22.4 10.8 L19 11.8 L18 15.2 L17 11.8 L13.6 10.8 L17 9.8 Z" fill="#d4aa62"/>
-  <path d="M14.7 7.6 L15.7 8.6 M21.3 7.6 L20.3 8.6" stroke="#d4aa62" stroke-width="0.9" stroke-linecap="round"/>
-  <path d="M18 25.2 C15.4 23.5 11.8 23.3 8.8 24.2 L8.8 16.2 C11.8 15.3 15.4 15.7 18 17.8 C20.6 15.7 24.2 15.3 27.2 16.2 L27.2 24.2 C24.2 23.3 20.6 23.5 18 25.2 Z" fill="none" stroke="#f6f1e6" stroke-width="1.35" stroke-linejoin="round"/>
-  <path d="M18 17.8 L18 25.2" stroke="#f6f1e6" stroke-width="1.25" stroke-linecap="round"/>
-  <path d="M8 25.6 C11.5 24.8 15.1 25.3 18 27 C20.9 25.3 24.5 24.8 28 25.6" fill="none" stroke="#d4aa62" stroke-width="1.05" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#182b49"/>
+  <rect x="3" y="3" width="58" height="58" rx="9.5" fill="none" stroke="#d4aa62" stroke-width="1" opacity="0.45"/>
+  <!-- Polar axis & top finial -->
+  <line x1="32" y1="9" x2="32" y2="53" stroke="#d4aa62" stroke-width="1.2" opacity="0.65"/>
+  <circle cx="32" cy="8.5" r="1.7" fill="#d4aa62"/>
+  <!-- Armillary sphere rings -->
+  <circle cx="32" cy="30" r="18.5" fill="none" stroke="#f5efe2" stroke-width="2.1"/>
+  <circle cx="32" cy="30" r="15.4" fill="none" stroke="#d4aa62" stroke-width="0.9" opacity="0.7"/>
+  <ellipse cx="32" cy="30" rx="18.5" ry="6.6" transform="rotate(-26 32 30)" fill="none" stroke="#f5efe2" stroke-width="1.5"/>
+  <ellipse cx="32" cy="30" rx="7.6" ry="18.5" transform="rotate(14 32 30)" fill="none" stroke="#d4aa62" stroke-width="1.1" opacity="0.75"/>
+  <!-- Knockout behind star -->
+  <circle cx="32" cy="30" r="6.4" fill="#182b49"/>
+  <!-- Eight-pointed star of recollection -->
+  <path d="M32 22.8 L33.3 28.1 L38.6 30 L33.3 31.9 L32 37.2 L30.7 31.9 L25.4 30 L30.7 28.1 Z" fill="#d4aa62"/>
+  <path d="M27.6 25.6 L31.2 28.8 L36.4 34.4 L32.8 31.2 Z M36.4 25.6 L32.8 28.8 L27.6 34.4 L31.2 31.2 Z" fill="#f5efe2" opacity="0.9"/>
+  <circle cx="32" cy="30" r="1.4" fill="#f5efe2"/>
+  <!-- Classical stepped pedestal -->
+  <line x1="23" y1="52.5" x2="41" y2="52.5" stroke="#d4aa62" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="19" y1="55.8" x2="45" y2="55.8" stroke="#f5efe2" stroke-width="2" stroke-linecap="round"/>
 </svg>

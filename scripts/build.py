@@ -226,18 +226,22 @@ def build_html(data: dict) -> str:
     <div class="masthead">
       <div class="container">
         <a href="#top" class="masthead-link" aria-label="{esc(site['title'])} home">
-          <svg class="brand-emblem" viewBox="0 0 36 36" width="40" height="40" aria-hidden="true">
-            <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="0.95" opacity="0.42"/>
-            <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
-            <path class="emblem-rays" d="M14.6 7.0 L15.7 8.1 M21.4 7.0 L20.3 8.1" fill="none" stroke-width="0.95" stroke-linecap="round"/>
-            <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.35" stroke-linejoin="round"/>
-            <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.25" stroke-linecap="round"/>
-            <path class="emblem-rays" d="M7.5 26.0 C11.2 25.1 15.0 25.6 18 27.3 C21.0 25.6 24.8 25.1 28.5 26.0" fill="none" stroke-width="1.05" stroke-linecap="round"/>
+          <svg class="brand-emblem" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+            <line class="emblem-gold-stroke" x1="32" y1="6.5" x2="32" y2="54.5" stroke-width="1.15" opacity="0.6"/>
+            <circle class="emblem-gold-fill" cx="32" cy="5.5" r="1.75"/>
+            <circle class="emblem-primary-stroke" cx="32" cy="29.5" r="20.5" fill="none" stroke-width="2"/>
+            <circle class="emblem-gold-stroke" cx="32" cy="29.5" r="17.2" fill="none" stroke-width="0.85" opacity="0.65"/>
+            <ellipse class="emblem-primary-stroke" cx="32" cy="29.5" rx="20.5" ry="7.2" transform="rotate(-26 32 29.5)" fill="none" stroke-width="1.45"/>
+            <ellipse class="emblem-gold-stroke" cx="32" cy="29.5" rx="8.4" ry="20.5" transform="rotate(14 32 29.5)" fill="none" stroke-width="1.05" opacity="0.72"/>
+            <circle class="emblem-knockout" cx="32" cy="29.5" r="7"/>
+            <path class="emblem-gold-fill" d="M32 21.8 L33.4 27.6 L39.2 29.5 L33.4 31.4 L32 37.2 L30.6 31.4 L24.8 29.5 L30.6 27.6 Z"/>
+            <path class="emblem-primary-fill" d="M27.4 24.9 L31.2 28.4 L36.6 34.1 L32.8 30.6 Z M36.6 24.9 L32.8 28.4 L27.4 34.1 L31.2 30.6 Z" opacity="0.88"/>
+            <circle class="emblem-knockout" cx="32" cy="29.5" r="1.35"/>
+            <line class="emblem-gold-stroke" x1="22" y1="54.5" x2="42" y2="54.5" stroke-width="1.5" stroke-linecap="round"/>
+            <line class="emblem-primary-stroke" x1="17.5" y1="58" x2="46.5" y2="58" stroke-width="2.1" stroke-linecap="round"/>
           </svg>
-          <h1 class="masthead-title">
-            <span>Anamnesis</span>
-            <span class="masthead-sub">Books</span>
-          </h1>
+          <h1 class="masthead-title">ANAMNESIS</h1>
+          <span class="masthead-sub">BOOKS</span>
         </a>
         <p class="masthead-tagline">Public-domain books rebuilt from original page scans for phones, e-readers, and print.</p>
       </div>
@@ -322,11 +326,13 @@ def build_html(data: dict) -> str:
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <svg class="footer-emblem" viewBox="0 0 36 36" width="22" height="22" aria-hidden="true">
-          <circle cx="18" cy="18" r="16.2" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.4"/>
-          <path class="emblem-star" d="M18 5.6 L19.1 9.3 L22.8 10.4 L19.1 11.5 L18 15.2 L16.9 11.5 L13.2 10.4 L16.9 9.3 Z"/>
-          <path class="emblem-book" d="M18 25.5 C15.2 23.7 11.5 23.5 8.4 24.4 L8.4 16.1 C11.5 15.2 15.2 15.6 18 17.8 C20.8 15.6 24.5 15.2 27.6 16.1 L27.6 24.4 C24.5 23.5 20.8 23.7 18 25.5 Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/>
-          <path class="emblem-book" d="M18 17.8 L18 25.5" fill="none" stroke-width="1.4" stroke-linecap="round"/>
+        <svg class="footer-emblem" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true">
+          <circle class="emblem-primary-stroke" cx="32" cy="29.5" r="20.5" fill="none" stroke-width="2.6"/>
+          <ellipse class="emblem-primary-stroke" cx="32" cy="29.5" rx="20.5" ry="7.2" transform="rotate(-26 32 29.5)" fill="none" stroke-width="2"/>
+          <ellipse class="emblem-gold-stroke" cx="32" cy="29.5" rx="8.4" ry="20.5" transform="rotate(14 32 29.5)" fill="none" stroke-width="1.6" opacity="0.8"/>
+          <circle class="emblem-knockout" cx="32" cy="29.5" r="7.2"/>
+          <path class="emblem-gold-fill" d="M32 21.6 L33.5 27.6 L39.5 29.5 L33.5 31.4 L32 37.4 L30.5 31.4 L24.5 29.5 L30.5 27.6 Z"/>
+          <line class="emblem-primary-stroke" x1="18" y1="58" x2="46" y2="58" stroke-width="2.6" stroke-linecap="round"/>
         </svg>
         <span>{esc(site["title"])} · Prepared by {esc(site["editor"])} · Free public-domain editions</span>
       </div>
