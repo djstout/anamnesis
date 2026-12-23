@@ -105,7 +105,7 @@ def render_book_item(book: dict, order: int) -> str:
               <img src="{cover}" alt="Cover of {title} ({year} Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
           </button>
-          <div class="book-info">
+          <div class="book-head">
             <div class="book-meta">
               <span class="meta-cat">{category}</span>
               <span aria-hidden="true">·</span>
@@ -117,11 +117,11 @@ def render_book_item(book: dict, order: int) -> str:
               <button type="button" class="book-title-btn" data-open-book="{slug}">{title}</button>
             </h2>
             <p class="book-byline">{author}</p>
-            <p class="book-desc">{summary}</p>
-            <div class="book-actions">
-              {actions_html}
-              <button type="button" class="action-notes" data-open-book="{slug}">Edition notes →</button>
-            </div>
+          </div>
+          <p class="book-desc">{summary}</p>
+          <div class="book-actions">
+            {actions_html}
+            <button type="button" class="action-notes" data-open-book="{slug}">Edition notes →</button>
           </div>
         </article>"""
 
@@ -215,7 +215,7 @@ def build_html(data: dict) -> str:
       <div class="container press-bar-inner">
         <span class="press-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages · EPUB 3.4 &amp; 6×9″ PDF</span>
         <nav class="press-nav" aria-label="Primary">
-          <a href="#about">How They're Made</a>
+          <a href="#about">About</a>
           <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
           <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
           <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Evening Mode</button>
