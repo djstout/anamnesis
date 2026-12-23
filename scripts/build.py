@@ -60,6 +60,8 @@ def render_book_item(book: dict, order: int) -> str:
     author = esc(book["author"])
     year = esc(book["year"])
     category = esc(book["category"])
+    edition = esc(book["edition"])
+    summary = esc(book["summary"])
     cover = esc(book["cover"])
     search_blob = esc(
         " ".join(
@@ -76,20 +78,20 @@ def render_book_item(book: dict, order: int) -> str:
         ).lower()
     )
 
-    links: list[str] = []
+    actions: list[str] = []
     if book.get("epub"):
-        links.append(
-            f'<a class="link-primary" href="{esc(book["epub"]["url"])}" target="_blank" rel="noopener">EPUB</a>'
+        actions.append(
+            f'<a class="action-chip is-primary" href="{esc(book["epub"]["url"])}" target="_blank" rel="noopener">EPUB</a>'
         )
     if book.get("pdf"):
-        links.append(
-            f'<a href="{esc(book["pdf"]["url"])}" target="_blank" rel="noopener">PDF</a>'
+        actions.append(
+            f'<a class="action-chip" href="{esc(book["pdf"]["url"])}" target="_blank" rel="noopener">PDF</a>'
         )
     if book.get("extra"):
-        links.append(
-            f'<a href="{esc(book["extra"]["url"])}" target="_blank" rel="noopener">GEDCOM</a>'
+        actions.append(
+            f'<a class="action-chip" href="{esc(book["extra"]["url"])}" target="_blank" rel="noopener">GEDCOM</a>'
         )
-    links_html = '<span class="link-sep" aria-hidden="true">·</span>'.join(links)
+    actions_html = "\n              ".join(actions)
 
     return f"""        <article class="book-item"
           data-order="{order}"
@@ -103,14 +105,22 @@ def render_book_item(book: dict, order: int) -> str:
               <img src="{cover}" alt="Cover of {title} ({year} Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
           </button>
-          <div class="book-caption">
+          <div class="book-info">
+            <div class="book-meta">
+              <span class="meta-cat">{category}</span>
+              <span aria-hidden="true">·</span>
+              <span>{year}</span>
+              <span aria-hidden="true">·</span>
+              <span>v{edition}</span>
+            </div>
             <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="{slug}">{title}</button>
             </h2>
-            <p class="book-byline">{author} · {year}</p>
-            <div class="book-links">
-              {links_html}
-              <button type="button" class="link-notes" data-open-book="{slug}">Notes →</button>
+            <p class="book-byline">{author}</p>
+            <p class="book-desc">{summary}</p>
+            <div class="book-actions">
+              {actions_html}
+              <button type="button" class="action-notes" data-open-book="{slug}">Edition notes →</button>
             </div>
           </div>
         </article>"""
