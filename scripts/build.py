@@ -334,7 +334,7 @@ def build_html(data: dict) -> str:
           <path class="emblem-gold-fill" d="M32 21.6 L33.5 27.6 L39.5 29.5 L33.5 31.4 L32 37.4 L30.5 31.4 L24.5 29.5 L30.5 27.6 Z"/>
           <line class="emblem-primary-stroke" x1="18" y1="58" x2="46" y2="58" stroke-width="2.6" stroke-linecap="round"/>
         </svg>
-        <span>{esc(site["title"])} · Prepared by {esc(site["editor"])} · Free public-domain editions</span>
+        <span>{esc(site["title"])} · Free public-domain editions</span>
       </div>
       <div class="footer-links">
         <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
