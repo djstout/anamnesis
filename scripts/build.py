@@ -3,7 +3,7 @@
 
 Usage:
     python3 scripts/build.py                # rebuild index.html from books.json
-    python3 scripts/build.py --sync-covers  # also re-optimize covers from ~/Projects/Readers Editions/
+    python3 scripts/build.py --sync-covers  # also re-optimize covers from ~/Projects/Anamnesis Editions/
 """
 
 from __future__ import annotations
@@ -20,14 +20,18 @@ INDEX_HTML = ROOT / "index.html"
 COVERS_DIR = ROOT / "covers"
 
 LOCAL_COVER_SOURCES = {
-    "process-and-reality.jpg": Path.home() / "Projects/Readers Editions/Whitehead - Process and Reality (1929)/artwork/cover.jpg",
-    "mysticism.jpg": Path.home() / "Projects/Readers Editions/Underhill - Mysticism (1930)/artwork/cover.jpg",
-    "cosmic-consciousness.jpg": Path.home() / "Projects/Readers Editions/Bucke - Cosmic Consciousness (1905)/artwork/cover.jpg",
-    "the-hidden-life-in-freemasonry.jpg": Path.home() / "Projects/Readers Editions/Leadbeater - The Hidden Life in Freemasonry (1926)/artwork/cover.jpg",
-    "tertium-organum.jpg": Path.home() / "Projects/Readers Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
-    "an-experiment-with-time.jpg": Path.home() / "Projects/Readers Editions/Dunne - An Experiment with Time (1929)/artwork/cover.jpg",
-    "the-projection-of-the-astral-body.jpg": Path.home() / "Projects/Readers Editions/Muldoon & Carrington - The Projection of the Astral Body (1929)/artwork/cover.jpg",
+    "process-and-reality.jpg": Path.home() / "Projects/Anamnesis Editions/Whitehead - Process and Reality (1929)/artwork/cover.jpg",
+    "mysticism.jpg": Path.home() / "Projects/Anamnesis Editions/Underhill - Mysticism (1930)/artwork/cover.jpg",
+    "cosmic-consciousness.jpg": Path.home() / "Projects/Anamnesis Editions/Bucke - Cosmic Consciousness (1905)/artwork/cover.jpg",
+    "the-hidden-life-in-freemasonry.jpg": Path.home() / "Projects/Anamnesis Editions/Leadbeater - The Hidden Life in Freemasonry (1926)/artwork/cover.jpg",
+    "tertium-organum.jpg": Path.home() / "Projects/Anamnesis Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
+    "an-experiment-with-time.jpg": Path.home() / "Projects/Anamnesis Editions/Dunne - An Experiment with Time (1929)/artwork/cover.jpg",
+    "the-projection-of-the-astral-body.jpg": Path.home() / "Projects/Anamnesis Editions/Muldoon & Carrington - The Projection of the Astral Body (1929)/artwork/cover.jpg",
     "stout-and-allied-families.jpg": Path.home() / "Projects/Stout & Allied Families/artwork/cover.jpg",
+    "the-idea-of-the-holy.jpg": Path.home() / "Projects/Anamnesis Editions/Otto - The Idea of the Holy (1923)/artwork/cover.jpg",
+    "matter-and-memory.jpg": Path.home() / "Projects/Anamnesis Editions/Bergson - Matter and Memory (1911)/artwork/cover.jpg",
+    "thirty-years-of-psychical-research.jpg": Path.home() / "Projects/Anamnesis Editions/Richet - Thirty Years of Psychical Research (1923)/artwork/cover.jpg",
+    "space-time-and-deity.jpg": Path.home() / "Projects/Anamnesis Editions/Alexander - Space, Time, and Deity (1920)/artwork/cover.jpg",
 }
 
 
@@ -103,7 +107,7 @@ def render_book_item(book: dict, order: int) -> str:
           data-search="{search_blob}">
           <button type="button" class="book-cover-trigger" data-open-book="{slug}" aria-label="View edition details for {title}">
             <div class="cover-frame">
-              <img src="{cover}" alt="Cover of {title} ({year} Reader's Edition)" width="600" height="900" loading="lazy">
+              <img src="{cover}" alt="Cover of {title} ({year} Anamnesis Edition)" width="600" height="900" loading="lazy">
             </div>
           </button>
           <div class="book-head">
@@ -137,7 +141,7 @@ def render_upcoming_card(book: dict) -> str:
     if book.get("cover"):
         thumb_html = (
             f'<div class="upcoming-cover">'
-            f'<img src="{esc(book["cover"])}" alt="Cover of {esc(book["title"])} ({esc(book["year"])} Reader\'s Edition)" width="600" height="900" loading="lazy">'
+            f'<img src="{esc(book["cover"])}" alt="Cover of {esc(book["title"])} ({esc(book["year"])} Anamnesis Edition)" width="600" height="900" loading="lazy">'
             f"</div>"
         )
     else:
@@ -197,7 +201,7 @@ def build_html(data: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(site["title"])} — Public-Domain Reader's Editions</title>
+  <title>{esc(site["title"])} — Public-Domain Anamnesis Editions</title>
   <meta name="description" content="{esc(site["subtitle"])}">
   <meta property="og:title" content="{esc(site["title"])}">
   <meta property="og:description" content="{esc(site["subtitle"])}">
@@ -364,7 +368,7 @@ def main() -> int:
     parser.add_argument(
         "--sync-covers",
         action="store_true",
-        help="Re-optimize covers from local ~/Projects/Readers Editions/ folders before building",
+        help="Re-optimize covers from local ~/Projects/Anamnesis Editions/ folders before building",
     )
     args = parser.parse_args()
 
