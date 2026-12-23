@@ -342,11 +342,8 @@
       "originalScanLabel": "Duke University 1905 Scan (Archive.org)"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
       "slug": "the-idea-of-the-holy",
+      "status": "published",
       "title": "The Idea of the Holy",
       "subtitle": "An Inquiry into the Non-Rational Factor in the Idea of the Divine and Its Relation to the Rational",
       "author": "Rudolf Otto",
@@ -355,19 +352,34 @@
       "year": 1923,
       "originalEdition": "Third Impression, Revised with Additions (London: Humphrey Milford, Oxford University Press, 1925)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain in the U.S.",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "cover": "covers/the-idea-of-the-holy.jpg",
+      "rightsShort": "U.S. Public Domain",
       "rightsScope": "us",
       "rightsDetail": "Published in 1923 and revised in 1925, so in the public domain in the United States. The translator, John W. Harvey, died in 1967, so the translation remains in copyright in the UK, the EU and other life-plus-70 countries until the end of 2037.",
       "summary": "The book that gave the study of religion the word “numinous”: Otto's analysis of the mysterium tremendum et fascinans—the awe, dread and fascination at the heart of religious experience—traced through the Bible, Luther, mysticism and the religions of the world.",
-      "why": "Being rebuilt from Harvey's own revised 1925 impression with its twelve appendices, rather than the 1950 second edition, which is still in copyright.",
+      "why": "The translation in print is Harvey's 1950 second edition, still in copyright. The 1923 translation and Harvey's own 1925 revision are public domain in the U.S. but exist free only as scans and raw OCR, with no italics, the notes run into the text, and the Greek, German, Latin and Sanskrit garbled. This edition rebuilds the 1925 third impression from the scan.",
       "highlights": [
-        "Harvey's revised 1925 translation with its Translator's Note and all twelve appendices",
-        "Footnotes linked both ways; Greek, Latin, German and Hebrew checked on the scan",
-        "Hymns and verse line by line, the index linked, and 1925 page anchors"
+        "Harvey's revised 1925 translation: Foreword, Translator's Preface and Note, 21 chapters and all 12 appendixes, checked against the printed Contents",
+        "All 108 footnotes with two-way pop-up links, each giving its printed page, with verse in the notes set line by line",
+        "The book's index with all 366 page numbers linked",
+        "Greek and Sanskrit set from the scan with their accents, and slant-recovered italics checked by eye",
+        "The Bhagavad-Gītā's numbered verses, hymns and verse line by line, and 1925 Roman/Arabic page anchors"
       ],
+      "accuracy": "Settled from five free readings of the scan (Internet Archive OCR of four copies from the same plates and Apple Vision), with every disagreement, all the Greek and every note mark checked on the scan. One printer's misprint corrected and listed.",
+      "epub": {
+        "url": "https://github.com/djstout/the-idea-of-the-holy/releases/latest/download/The.Idea.of.the.Holy.epub",
+        "size": "0.7 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-idea-of-the-holy/releases/latest/download/The.Idea.of.the.Holy.pdf",
+        "size": "1.0 MB",
+        "pages": 286
+      },
+      "githubUrl": "https://github.com/djstout/the-idea-of-the-holy",
       "originalScanUrl": "https://archive.org/details/ideaofholy0000rudo_t8y9",
-      "originalScanLabel": "1925 Third Impression Scan (Archive.org)",
-      "cover": "covers/the-idea-of-the-holy.jpg"
+      "originalScanLabel": "1925 Third Impression Scan (Archive.org)"
     },
     {
       "status": "in-progress",
