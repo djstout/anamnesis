@@ -26,7 +26,7 @@ A fast, zero-dependency static website for GitHub Pages showcasing **Anamnesis**
 
 ## Live Site
 
-**https://djstout.github.io/stout-library/**
+**https://djstout.github.io/anamnesis/**
 
 ## Deploying to GitHub Pages
 
