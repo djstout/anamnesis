@@ -3,10 +3,10 @@
   const catalog = dataEl ? JSON.parse(dataEl.textContent) : { books: [] };
   const booksBySlug = new Map(catalog.books.map((b) => [b.slug, b]));
 
-  /* Theme toggle (Paper / Evening) */
+  /* Theme toggle */
   const root = document.documentElement;
   const themeBtn = document.getElementById("theme-toggle");
-  const savedTheme = localStorage.getItem("readers-editions-theme");
+  const savedTheme = localStorage.getItem("anamnesis-theme");
   const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
   const initialTheme = savedTheme || (prefersDark ? "dark" : "light");
 
@@ -14,7 +14,7 @@
     root.setAttribute("data-theme", theme);
     if (themeBtn) {
       themeBtn.setAttribute("aria-pressed", String(theme === "dark"));
-      themeBtn.textContent = theme === "dark" ? "Paper Mode" : "Evening Mode";
+      themeBtn.textContent = theme === "dark" ? "Light" : "Dark";
     }
   }
   applyTheme(initialTheme);
@@ -22,18 +22,17 @@
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      localStorage.setItem("readers-editions-theme", next);
+      localStorage.setItem("anamnesis-theme", next);
       applyTheme(next);
     });
   }
 
   /* Filtering, Search & Sorting */
   const grid = document.getElementById("book-grid");
-  const cards = grid ? Array.from(grid.querySelectorAll(".book-card")) : [];
-  const pills = Array.from(document.querySelectorAll(".pill[data-category]"));
+  const items = grid ? Array.from(grid.querySelectorAll(".book-item")) : [];
+  const tabs = Array.from(document.querySelectorAll(".tab-btn[data-category]"));
   const searchInput = document.getElementById("book-search");
   const sortSelect = document.getElementById("book-sort");
-  const resultsMeta = document.getElementById("results-meta");
   const emptyState = document.getElementById("empty-state");
 
   let activeCategory = "all";
@@ -42,7 +41,7 @@
     const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
     const sortBy = sortSelect ? sortSelect.value : "featured";
 
-    const sorted = [...cards].sort((a, b) => {
+    const sorted = [...items].sort((a, b) => {
       if (sortBy === "year-asc") return Number(a.dataset.year) - Number(b.dataset.year);
       if (sortBy === "year-desc") return Number(b.dataset.year) - Number(a.dataset.year);
       if (sortBy === "title") return a.dataset.title.localeCompare(b.dataset.title);
@@ -51,34 +50,27 @@
     });
 
     let visibleCount = 0;
-    for (const card of sorted) {
-      grid.appendChild(card);
-      const matchesCat = activeCategory === "all" || card.dataset.category === activeCategory;
-      const matchesQuery = !query || card.dataset.search.includes(query);
+    for (const item of sorted) {
+      grid.appendChild(item);
+      const matchesCat = activeCategory === "all" || item.dataset.category === activeCategory;
+      const matchesQuery = !query || item.dataset.search.includes(query);
       const show = matchesCat && matchesQuery;
-      card.hidden = !show;
+      item.hidden = !show;
       if (show) visibleCount += 1;
     }
 
-    if (resultsMeta) {
-      const total = cards.length;
-      resultsMeta.textContent =
-        visibleCount === total
-          ? `Showing all ${total} published editions`
-          : `Showing ${visibleCount} of ${total} published editions`;
-    }
     if (emptyState) {
       emptyState.hidden = visibleCount > 0;
     }
   }
 
-  for (const pill of pills) {
-    pill.addEventListener("click", () => {
-      activeCategory = pill.dataset.category;
-      for (const p of pills) {
-        const active = p === pill;
-        p.classList.toggle("is-active", active);
-        p.setAttribute("aria-pressed", String(active));
+  for (const tab of tabs) {
+    tab.addEventListener("click", () => {
+      activeCategory = tab.dataset.category;
+      for (const t of tabs) {
+        const active = t === tab;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-pressed", String(active));
       }
       updateCatalogView();
     });
@@ -161,12 +153,12 @@
           </div>
         </div>
         <div class="modal-info-col">
-          <div class="book-meta-row">
-            <span class="tag-category">${escapeHtml(book.category)}</span>
-            <span class="tag-sep">·</span>
-            <span class="tag-rights">Reader's Edition ${escapeHtml(book.edition)}</span>
-            <span class="tag-sep">·</span>
-            <span class="tag-rights">${escapeHtml(book.rightsShort)}</span>
+          <div class="modal-meta-row">
+            <span class="meta-cat">${escapeHtml(book.category)}</span>
+            <span>·</span>
+            <span>Edition ${escapeHtml(book.edition)}</span>
+            <span>·</span>
+            <span>${escapeHtml(book.rightsShort)}</span>
           </div>
           <h2 id="modal-title">${escapeHtml(book.title)}</h2>
           ${book.subtitle ? `<p class="modal-subtitle">${escapeHtml(book.subtitle)}</p>` : ""}
@@ -241,17 +233,9 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeModal();
-      return;
-    }
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-open-book]:not(button):not(a)")) {
-      e.preventDefault();
-      openModal(e.target.dataset.openBook, e.target);
-    }
+    if (e.key === "Escape") closeModal();
   });
 
-  /* Support direct deep links like #tertium-organum */
   function openFromHash() {
     const slug = window.location.hash.replace(/^#/, "");
     if (slug && booksBySlug.has(slug)) {

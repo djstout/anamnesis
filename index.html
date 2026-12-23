@@ -12,316 +12,251 @@
   <link rel="canonical" href="https://anamnesisbooks.org">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5d8eee2d">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5f1a1c13">
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand-mark">
-        <span class="brand-fleuron" aria-hidden="true">&#10086;</span>
-        <span>Anamnesis</span>
-      </a>
+      <a href="#top" class="brand-mark">Anamnesis</a>
       <nav class="topbar-nav" aria-label="Primary">
-        <a href="#catalog">Catalogue</a>
-        <a href="#craft">How They're Made</a>
+        <a href="#catalog">Editions</a>
+        <a href="#about">About</a>
         <a href="https://github.com/djstout" target="_blank" rel="noopener">GitHub</a>
         <a href="https://archive.org/search?query=contributor%3A%22Daniel+Stout+II%22" target="_blank" rel="noopener">Archive.org</a>
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Evening Mode</button>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Dark</button>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section id="catalog" class="controls-section" aria-label="Filter and search catalog">
+    <section id="catalog" class="catalog-header" aria-label="Catalogue controls">
       <div class="container">
-        <div class="intro-line">
+        <div class="lead-row">
           <h1 class="sr-only">Anamnesis</h1>
-          <p class="intro-tagline">Public-domain books rebuilt from original page scans into clean, proofread EPUB 3.4 &amp; 6 × 9″ PDF editions for phones, e-readers, and print.</p>
-          <p class="intro-stats"><strong>7</strong> volumes · <strong>4,222</strong> pages</p>
+          <p class="lead-copy">Public-domain books rebuilt from original page scans into clean, proofread EPUB 3.4 &amp; 6 × 9″ PDF editions for phones, e-readers, and print.</p>
+          <p class="lead-stats">7 Editions · 4,222 Pages</p>
         </div>
         <div class="controls-bar">
-          <div class="filter-pills" role="group" aria-label="Filter by subject">
-            <button type="button" class="pill is-active" data-category="all" aria-pressed="true">All Editions</button> <button type="button" class="pill" data-category="Esoteric &amp; Philosophy" aria-pressed="false">Esoteric &amp; Philosophy</button> <button type="button" class="pill" data-category="Psychical &amp; Time" aria-pressed="false">Psychical &amp; Time</button> <button type="button" class="pill" data-category="Genealogy" aria-pressed="false">Genealogy</button>
+          <div class="filter-tabs" role="group" aria-label="Filter by subject">
+            <button type="button" class="tab-btn is-active" data-category="all" aria-pressed="true">All (7)</button> <button type="button" class="tab-btn" data-category="Esoteric &amp; Philosophy" aria-pressed="false">Esoteric &amp; Philosophy (4)</button> <button type="button" class="tab-btn" data-category="Psychical &amp; Time" aria-pressed="false">Psychical &amp; Time (2)</button> <button type="button" class="tab-btn" data-category="Genealogy" aria-pressed="false">Genealogy (1)</button>
           </div>
           <div class="search-sort">
             <label for="book-search" class="sr-only">Search books</label>
             <input type="search" id="book-search" class="search-input" placeholder="Search title, author, year…">
             <label for="book-sort" class="sr-only">Sort books</label>
             <select id="book-sort" class="sort-select">
-              <option value="featured">Sort: Featured</option>
-              <option value="year-asc">Year: Oldest first</option>
-              <option value="year-desc">Year: Newest first</option>
-              <option value="title">Title: A–Z</option>
-              <option value="author">Author: A–Z</option>
+              <option value="featured">Featured</option>
+              <option value="year-asc">Oldest first</option>
+              <option value="year-desc">Newest first</option>
+              <option value="title">Title A–Z</option>
+              <option value="author">Author A–Z</option>
             </select>
           </div>
         </div>
-        <p id="results-meta" class="results-meta">Showing all 7 published editions</p>
       </div>
     </section>
 
-    <section class="catalog-section" aria-label="Published Reader's Editions">
+    <section class="catalog-section" aria-label="Published Editions">
       <div class="container">
         <div id="book-grid" class="book-grid">
-        <article class="book-card"
+        <article class="book-item"
           data-order="0"
           data-category="Esoteric &amp; Philosophy"
           data-year="1930"
           data-title="Mysticism"
           data-author-sort="Underhill, Evelyn"
           data-search="mysticism a study in the nature and development of man&#x27;s spiritual consciousness evelyn underhill twelfth edition, revised (1930) — the author&#x27;s last revision 1930 esoteric &amp; philosophy evelyn underhill&#x27;s classic study of the mystical life—from &quot;the mystic fact&quot; through the five stages of &quot;the mystic way&quot; (awakening, purgation, illumination, the dark night of the soul, and the unitive life), drawing on hundreds of mystics from plotinus and st. teresa to boehme and blake.">
-          <div class="book-cover-stage" data-open-book="mysticism" role="button" tabindex="0" aria-label="View details for Mysticism">
-            <span class="edition-pill">v1.0 · 1930</span>
+          <button type="button" class="book-cover-trigger" data-open-book="mysticism" aria-label="View edition details for Mysticism">
             <div class="cover-frame">
               <img src="covers/mysticism.jpg" alt="Cover of Mysticism (1930 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Esoteric &amp; Philosophy</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">U.S., UK &amp; EU Public Domain</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="mysticism">Mysticism</button>
-            </h3>
-            <p class="book-author">Evelyn Underhill</p>
-            <p class="book-summary">Evelyn Underhill&#x27;s classic study of the mystical life—from &quot;The Mystic Fact&quot; through the five stages of &quot;The Mystic Way&quot; (awakening, purgation, illumination, the dark night of the soul, and the unitive life), drawing on hundreds of mystics from Plotinus and St. Teresa to Boehme and Blake.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/mysticism/releases/latest/download/Mysticism.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/mysticism/releases/latest/download/Mysticism.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="mysticism">Details →</button>
+            </h2>
+            <p class="book-byline">Evelyn Underhill · 1930</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/mysticism/releases/latest/download/Mysticism.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/mysticism/releases/latest/download/Mysticism.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="mysticism">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="1"
           data-category="Esoteric &amp; Philosophy"
           data-year="1926"
           data-title="The Hidden Life in Freemasonry"
           data-author-sort="Leadbeater, C. W."
           data-search="the hidden life in freemasonry first edition (1926), with the second edition&#x27;s additions c. w. leadbeater with a foreword by annie besant 1926 esoteric &amp; philosophy leadbeater&#x27;s study of the inner meaning of masonic ritual as seen through theosophy and co-masonry—from the lodge and its fittings through the three degrees, the higher degrees, and ancient egyptian rites.">
-          <div class="book-cover-stage" data-open-book="the-hidden-life-in-freemasonry" role="button" tabindex="0" aria-label="View details for The Hidden Life in Freemasonry">
-            <span class="edition-pill">v1.2 · 1926</span>
+          <button type="button" class="book-cover-trigger" data-open-book="the-hidden-life-in-freemasonry" aria-label="View edition details for The Hidden Life in Freemasonry">
             <div class="cover-frame">
               <img src="covers/the-hidden-life-in-freemasonry.jpg" alt="Cover of The Hidden Life in Freemasonry (1926 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Esoteric &amp; Philosophy</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">Public Domain Worldwide</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="the-hidden-life-in-freemasonry">The Hidden Life in Freemasonry</button>
-            </h3>
-            <p class="book-author">C. W. Leadbeater</p>
-            <p class="book-summary">Leadbeater&#x27;s study of the inner meaning of Masonic ritual as seen through Theosophy and Co-Masonry—from the Lodge and its fittings through the three degrees, the higher degrees, and ancient Egyptian rites.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="the-hidden-life-in-freemasonry">Details →</button>
+            </h2>
+            <p class="book-byline">C. W. Leadbeater · 1926</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="the-hidden-life-in-freemasonry">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="2"
           data-category="Esoteric &amp; Philosophy"
           data-year="1922"
           data-title="Tertium Organum"
           data-author-sort="Ouspensky, P. D."
           data-search="tertium organum the third canon of thought; a key to the enigmas of the world p. d. ouspensky translated by nicholas bessaraboff and claude bragdon 1922 esoteric &amp; philosophy ouspensky&#x27;s landmark philosophical work on the fourth dimension, the limits of aristotelian logic and sensory perception, and the ascent toward cosmic consciousness.">
-          <div class="book-cover-stage" data-open-book="tertium-organum" role="button" tabindex="0" aria-label="View details for Tertium Organum">
-            <span class="edition-pill">v1.5 · 1922</span>
+          <button type="button" class="book-cover-trigger" data-open-book="tertium-organum" aria-label="View edition details for Tertium Organum">
             <div class="cover-frame">
               <img src="covers/tertium-organum.jpg" alt="Cover of Tertium Organum (1922 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Esoteric &amp; Philosophy</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">U.S. Public Domain</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="tertium-organum">Tertium Organum</button>
-            </h3>
-            <p class="book-author">P. D. Ouspensky</p>
-            <p class="book-summary">Ouspensky&#x27;s landmark philosophical work on the fourth dimension, the limits of Aristotelian logic and sensory perception, and the ascent toward cosmic consciousness.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="tertium-organum">Details →</button>
+            </h2>
+            <p class="book-byline">P. D. Ouspensky · 1922</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="tertium-organum">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="3"
           data-category="Psychical &amp; Time"
           data-year="1929"
           data-title="An Experiment with Time"
           data-author-sort="Dunne, J. W."
           data-search="an experiment with time second edition (1929) j. w. dunne includes professor a. s. eddington&#x27;s letter 1929 psychical &amp; time aeronautical engineer j. w. dunne&#x27;s classic investigation of precognitive dreams, the simple experiment anyone can try to test them, and &quot;serialism&quot;—the multidimensional theory of time that influenced tolkien, borges, and j. b. priestley.">
-          <div class="book-cover-stage" data-open-book="an-experiment-with-time" role="button" tabindex="0" aria-label="View details for An Experiment with Time">
-            <span class="edition-pill">v1.3 · 1929</span>
+          <button type="button" class="book-cover-trigger" data-open-book="an-experiment-with-time" aria-label="View edition details for An Experiment with Time">
             <div class="cover-frame">
               <img src="covers/an-experiment-with-time.jpg" alt="Cover of An Experiment with Time (1929 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Psychical &amp; Time</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">Public Domain Worldwide</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="an-experiment-with-time">An Experiment with Time</button>
-            </h3>
-            <p class="book-author">J. W. Dunne</p>
-            <p class="book-summary">Aeronautical engineer J. W. Dunne&#x27;s classic investigation of precognitive dreams, the simple experiment anyone can try to test them, and &quot;Serialism&quot;—the multidimensional theory of time that influenced Tolkien, Borges, and J. B. Priestley.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="an-experiment-with-time">Details →</button>
+            </h2>
+            <p class="book-byline">J. W. Dunne · 1929</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="an-experiment-with-time">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="4"
           data-category="Psychical &amp; Time"
           data-year="1929"
           data-title="The Projection of the Astral Body"
           data-author-sort="Muldoon, Sylvan J."
           data-search="the projection of the astral body first edition (1929) sylvan j. muldoon &amp; hereward carrington with 12 illustrations by w. g. watt and photographs 1929 psychical &amp; time sylvan muldoon&#x27;s first-hand account of out-of-body experiences—from his first spontaneous projection at age twelve to systematic techniques for conscious projection—paired with psychical researcher hereward carrington&#x27;s extensive introduction.">
-          <div class="book-cover-stage" data-open-book="the-projection-of-the-astral-body" role="button" tabindex="0" aria-label="View details for The Projection of the Astral Body">
-            <span class="edition-pill">v1.3 · 1929</span>
+          <button type="button" class="book-cover-trigger" data-open-book="the-projection-of-the-astral-body" aria-label="View edition details for The Projection of the Astral Body">
             <div class="cover-frame">
               <img src="covers/the-projection-of-the-astral-body.jpg" alt="Cover of The Projection of the Astral Body (1929 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Psychical &amp; Time</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">U.S. Public Domain</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="the-projection-of-the-astral-body">The Projection of the Astral Body</button>
-            </h3>
-            <p class="book-author">Sylvan J. Muldoon &amp; Hereward Carrington</p>
-            <p class="book-summary">Sylvan Muldoon&#x27;s first-hand account of out-of-body experiences—from his first spontaneous projection at age twelve to systematic techniques for conscious projection—paired with psychical researcher Hereward Carrington&#x27;s extensive introduction.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="the-projection-of-the-astral-body">Details →</button>
+            </h2>
+            <p class="book-byline">Sylvan J. Muldoon &amp; Hereward Carrington · 1929</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="the-projection-of-the-astral-body">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="5"
           data-category="Genealogy"
           data-year="1951"
           data-title="Stout &amp; Allied Families"
           data-author-sort="Stout, Herald F."
           data-search="stout &amp; allied families volume one (1951) capt. herald f. stout, usn includes full 13,172-person gedcom family tree export 1951 genealogy traces the descendants of richard and penelope stout of middletown, new jersey, and the german staudt families of pennsylvania across ~800 dense pages of genealogical shorthand, codes, and lineage tables.">
-          <div class="book-cover-stage" data-open-book="stout-and-allied-families" role="button" tabindex="0" aria-label="View details for Stout &amp; Allied Families">
-            <span class="edition-pill">v1.4 · 1951</span>
+          <button type="button" class="book-cover-trigger" data-open-book="stout-and-allied-families" aria-label="View edition details for Stout &amp; Allied Families">
             <div class="cover-frame">
               <img src="covers/stout-and-allied-families.jpg" alt="Cover of Stout &amp; Allied Families (1951 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Genealogy</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">U.S. Public Domain</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="stout-and-allied-families">Stout &amp; Allied Families</button>
-            </h3>
-            <p class="book-author">Capt. Herald F. Stout, USN</p>
-            <p class="book-summary">Traces the descendants of Richard and Penelope Stout of Middletown, New Jersey, and the German Staudt families of Pennsylvania across ~800 dense pages of genealogical shorthand, codes, and lineage tables.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.pdf" target="_blank" rel="noopener">PDF</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.ged" target="_blank" rel="noopener">GEDCOM Tree</a>
-              <button type="button" class="btn btn-ghost" data-open-book="stout-and-allied-families">Details →</button>
+            </h2>
+            <p class="book-byline">Capt. Herald F. Stout, USN · 1951</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.pdf" target="_blank" rel="noopener">PDF</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.ged" target="_blank" rel="noopener">GEDCOM</a>
+              <button type="button" class="link-notes" data-open-book="stout-and-allied-families">Notes →</button>
             </div>
           </div>
         </article>
-        <article class="book-card"
+        <article class="book-item"
           data-order="6"
           data-category="Esoteric &amp; Philosophy"
           data-year="1905"
           data-title="Cosmic Consciousness"
           data-author-sort="Bucke, Richard Maurice"
           data-search="cosmic consciousness a study in the evolution of the human mind richard maurice bucke 1905 innes &amp; sons printing (from the plates of the 1901 first edition) 1905 esoteric &amp; philosophy canadian psychiatrist richard maurice bucke&#x27;s classic study of sudden, lasting illumination as the next stage in the evolution of the mind—tracing some fifty cases from gautama, jesus, paul, and plotinus to dante, blake, balzac, and walt whitman.">
-          <div class="book-cover-stage" data-open-book="cosmic-consciousness" role="button" tabindex="0" aria-label="View details for Cosmic Consciousness">
-            <span class="edition-pill">v1.0 · 1905</span>
+          <button type="button" class="book-cover-trigger" data-open-book="cosmic-consciousness" aria-label="View edition details for Cosmic Consciousness">
             <div class="cover-frame">
               <img src="covers/cosmic-consciousness.jpg" alt="Cover of Cosmic Consciousness (1905 Reader's Edition)" width="600" height="900" loading="lazy">
             </div>
-          </div>
-          <div class="book-body">
-            <div class="book-meta-row">
-              <span class="tag-category">Esoteric &amp; Philosophy</span>
-              <span class="tag-sep">·</span>
-              <span class="tag-rights">Public Domain Worldwide</span>
-            </div>
-            <h3 class="book-title">
+          </button>
+          <div class="book-caption">
+            <h2 class="book-title">
               <button type="button" class="book-title-btn" data-open-book="cosmic-consciousness">Cosmic Consciousness</button>
-            </h3>
-            <p class="book-author">Richard Maurice Bucke</p>
-            <p class="book-summary">Canadian psychiatrist Richard Maurice Bucke&#x27;s classic study of sudden, lasting illumination as the next stage in the evolution of the mind—tracing some fifty cases from Gautama, Jesus, Paul, and Plotinus to Dante, Blake, Balzac, and Walt Whitman.</p>
-            <div class="book-actions">
-              <a class="btn btn-primary" href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub" target="_blank" rel="noopener">EPUB</a>
-              <a class="btn btn-secondary" href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf" target="_blank" rel="noopener">PDF</a>
-              
-              <button type="button" class="btn btn-ghost" data-open-book="cosmic-consciousness">Details →</button>
+            </h2>
+            <p class="book-byline">Richard Maurice Bucke · 1905</p>
+            <div class="book-links">
+              <a class="link-primary" href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub" target="_blank" rel="noopener">EPUB</a><span class="link-sep" aria-hidden="true">·</span><a href="https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf" target="_blank" rel="noopener">PDF</a>
+              <button type="button" class="link-notes" data-open-book="cosmic-consciousness">Notes →</button>
             </div>
           </div>
         </article>
         </div>
         <div id="empty-state" class="empty-state" hidden>
-          No editions match your current filter. Try clearing the search box or switching categories.
+          No editions match that search. Try clearing the filter.
         </div>
       </div>
     </section>
 
 
-    <section id="craft" class="craft-section">
+    <section id="about" class="about-section">
       <div class="container">
-        <div class="section-header">
-          <h2>How Every Edition Is Made</h2>
-          <p>Non-destructive, reproducible builds checked against the original printed page.</p>
-        </div>
-        <div class="craft-grid">
-          <div class="craft-item">
-            <span class="craft-num">I.</span>
-            <h3>Scan-Verified Proofreading</h3>
-            <p>Each book starts from an untouched historical scan and is cross-checked word by word across multiple independent OCR readings and human transcriptions until automated worklists reach zero.</p>
+        <div class="about-layout">
+          <div class="about-intro">
+            <h2>How Every Edition Is Made</h2>
+            <p>Each volume is rebuilt non-destructively from original historical scans—preserving the printed book's typography, notes, plates, and pagination for modern readers.</p>
           </div>
-          <div class="craft-item">
-            <span class="craft-num">II.</span>
-            <h3>Recovered Typography &amp; Plates</h3>
-            <p>Italics are recovered by measuring glyph slant directly from page scans, small-print passages by line pitch, footnotes linked bidirectionally, and plates cropped at full resolution in colour where printed.</p>
-          </div>
-          <div class="craft-item">
-            <span class="craft-num">III.</span>
-            <h3>Built for Real E-Readers</h3>
-            <p>Every EPUB passes W3C EPUBCheck with zero errors, preserves original Roman and Arabic page numbers for citation, respects Day/Sepia/Dark themes, and is tested on phones and KOReader e-ink screens.</p>
-          </div>
-          <div class="craft-item">
-            <span class="craft-num">IV.</span>
-            <h3>Open &amp; Archival</h3>
-            <p>Original scans remain untouched, every correction lives in transparent build scripts on GitHub, and finished EPUB and 6 × 9″ print-ready PDF editions are mirrored freely on Archive.org.</p>
+          <div class="principles-list">
+            <div class="principle">
+              <span class="principle-num">01</span>
+              <h3>Scan-Verified Proofreading</h3>
+              <p>Every word is cross-checked across multiple independent OCR engines and human transcriptions until automated worklists reach zero. Original book spellings stay intact.</p>
+            </div>
+            <div class="principle">
+              <span class="principle-num">02</span>
+              <h3>Typography &amp; Plates Restored</h3>
+              <p>Italics are recovered via glyph-slant analysis, small-print blocks by line pitch, footnotes linked bidirectionally, and plates cropped at full resolution in colour where printed.</p>
+            </div>
+            <div class="principle">
+              <span class="principle-num">03</span>
+              <h3>Built for Real E-Readers</h3>
+              <p>Every EPUB 3.4 passes W3C EPUBCheck with zero errors, includes original Roman and Arabic page anchors for citation, and adapts cleanly to phones, Kobo, Apple Books, and KOReader.</p>
+            </div>
+            <div class="principle">
+              <span class="principle-num">04</span>
+              <h3>Open &amp; Reproducible</h3>
+              <p>Original scans remain untouched, every correction lives in open build scripts on GitHub, and finished EPUB and 6 × 9″ PDF editions are archived freely on Archive.org.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -330,14 +265,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-colophon">
-        <span class="footer-fleuron" aria-hidden="true">&#10086;</span>
-        <span><strong>Anamnesis</strong> · Prepared by Daniel Stout II · Public-domain editions freely downloadable.</span>
-      </div>
+      <div>Anamnesis · Prepared by Daniel Stout II · Free public-domain editions</div>
       <div class="footer-links">
         <a href="https://github.com/djstout" target="_blank" rel="noopener">GitHub</a>
         <a href="https://archive.org/search?query=contributor%3A%22Daniel+Stout+II%22" target="_blank" rel="noopener">Archive.org</a>
-        <a href="#top">Back to top ↑</a>
+        <a href="#top">Top ↑</a>
       </div>
     </div>
   </footer>
@@ -350,6 +282,6 @@
   </div>
 
   <script id="catalog-data" type="application/json">{"site": {"title": "Anamnesis", "url": "https://anamnesisbooks.org", "subtitle": "Public-domain books rebuilt from original page scans into clean, proofread EPUB 3.4 & 6 × 9″ PDF editions for phones, e-readers, and print.", "editor": "Daniel Stout II", "githubUser": "djstout", "archiveOrgSearch": "https://archive.org/search?query=contributor%3A%22Daniel+Stout+II%22"}, "books": [{"slug": "mysticism", "status": "published", "title": "Mysticism", "subtitle": "A Study in the Nature and Development of Man's Spiritual Consciousness", "author": "Evelyn Underhill", "authorSort": "Underhill, Evelyn", "contributors": "Twelfth edition, revised (1930) — the author's last revision", "year": 1930, "originalEdition": "Twelfth Edition, Revised (London: Methuen / New York: E. P. Dutton, 1930)", "category": "Esoteric & Philosophy", "edition": "1.0", "releaseDate": "2026-12-23", "cover": "covers/mysticism.jpg", "rightsShort": "U.S., UK & EU Public Domain", "rightsScope": "us", "rightsDetail": "Published in 1930, so in the public domain in the United States since January 1, 2026. Evelyn Underhill died in 1941, so the book is also in the public domain in the UK, the EU and other countries where copyright lasts for the author's life plus 70 years.", "summary": "Evelyn Underhill's classic study of the mystical life—from \"The Mystic Fact\" through the five stages of \"The Mystic Way\" (awakening, purgation, illumination, the dark night of the soul, and the unitive life), drawing on hundreds of mystics from Plotinus and St. Teresa to Boehme and Blake.", "why": "Most free online texts follow the unrevised 1911 first edition and strip away Underhill's massive apparatus. This Reader's Edition rebuilds her final 1930 twelfth revised edition—with its new preface, updated bibliography, all 910 footnotes, and 2,883 clickable index links.", "highlights": ["All 910 footnotes restored from the scan with bidirectional pop-up links (including ~120 missing reference marks put back)", "Working Index with all 2,883 page numbers clickable and entries/sub-entries preserving original hierarchy", "Complete four-part Bibliography laid out as printed, plus the Historical Sketch of European Mysticism appendix", "Slant-recovered italics checked by eye (titles, foreign terms, emphasis) and verse set line by line", "1930 Roman and Arabic page anchors throughout (1940 bibliographical note omitted so the text is strictly 1930)"], "accuracy": "Proofread word by word against the Internet Archive's OCR and Apple Vision, with every disagreement settled on the scan itself (91 text, 25 note, and 68 index/bibliography corrections; zero disagreements remaining).", "epub": {"url": "https://github.com/djstout/mysticism/releases/latest/download/Mysticism.epub", "size": "1.1 MB"}, "pdf": {"url": "https://github.com/djstout/mysticism/releases/latest/download/Mysticism.pdf", "size": "2.3 MB", "pages": 733}, "archiveUrl": "https://archive.org/details/mysticism-1930-readers-edition", "githubUrl": "https://github.com/djstout/mysticism", "originalScanUrl": "https://archive.org/details/mysticism0000evel_s2q6", "originalScanLabel": "Original Full-Margin Scan (Archive.org)"}, {"slug": "the-hidden-life-in-freemasonry", "status": "published", "title": "The Hidden Life in Freemasonry", "subtitle": "First Edition (1926), with the Second Edition's Additions", "author": "C. W. Leadbeater", "authorSort": "Leadbeater, C. W.", "contributors": "With a foreword by Annie Besant", "year": 1926, "originalEdition": "Adyar, Madras: The Theosophical Publishing House, 1926 (+ 1928 2nd ed. additions)", "category": "Esoteric & Philosophy", "edition": "1.2", "releaseDate": "2026-12-22", "cover": "covers/the-hidden-life-in-freemasonry.jpg", "rightsShort": "Public Domain Worldwide", "rightsScope": "worldwide", "rightsDetail": "Published in 1926 (second edition 1928), placing it in the public domain in the United States. C. W. Leadbeater died in 1934 and Annie Besant in 1933, so the text is also public domain in the UK, EU, and other life+70 jurisdictions. Illustration artists' dates are unknown.", "summary": "Leadbeater's study of the inner meaning of Masonic ritual as seen through Theosophy and Co-Masonry—from the Lodge and its fittings through the three degrees, the higher degrees, and ancient Egyptian rites.", "why": "Rebuilt from the 1926 University of Michigan scan with the book's own page numbers, colour plates, figures, and index—plus Chapter IX (\"The Higher Degrees\") and 23 marked passages from the 1928 second edition so nothing is lost and both editions stay clearly distinguishable.", "highlights": ["Plates I–XI (in colour where printed in colour, sideways plates rotated upright) plus the rolled Masonic Temple plate", "All 16 cropped line figures with screen-reader descriptions and clean HTML tables", "51 first-edition + 8 second-edition footnotes linked bidirectionally as native pop-ups", "Working A–Z Index with sub-entry indentation and 1926 Roman/Arabic page anchors", "Recovered italics (glyph-slant analysis), small-print quotations, verse, and ritual elisions preserved as printed"], "accuracy": "Proofread against Google's text layer, Apple Vision OCR, and the Internet Archive retyped 2nd edition until all automated worklists reached zero (53 text corrections + 79 index corrections).", "epub": {"url": "https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.epub", "size": "4.4 MB"}, "pdf": {"url": "https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.pdf", "size": "5.0 MB", "pages": 346}, "archiveUrl": "https://archive.org/details/the-hidden-life-in-freemasonry-1926-readers-edition", "githubUrl": "https://github.com/djstout/the-hidden-life-in-freemasonry", "originalScanUrl": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015030677432", "originalScanLabel": "University of Michigan Scan (HathiTrust)"}, {"slug": "tertium-organum", "status": "published", "title": "Tertium Organum", "subtitle": "The Third Canon of Thought; A Key to the Enigmas of the World", "author": "P. D. Ouspensky", "authorSort": "Ouspensky, P. D.", "contributors": "Translated by Nicholas Bessaraboff and Claude Bragdon", "year": 1922, "originalEdition": "Second American Edition (New York: Alfred A. Knopf, 1922; 1923 printing)", "category": "Esoteric & Philosophy", "edition": "1.5", "releaseDate": "2026-12-22", "cover": "covers/tertium-organum.jpg", "rightsShort": "U.S. Public Domain", "rightsScope": "us", "rightsDetail": "Published in 1922, placing it in the public domain in the United States. Ouspensky died in 1947 and Claude Bragdon in 1946, while co-translator Nicholas Bessaraboff lived until 1973 (remaining in copyright in the UK and EU through 2043).", "summary": "Ouspensky's landmark philosophical work on the fourth dimension, the limits of Aristotelian logic and sensory perception, and the ascent toward cosmic consciousness.", "why": "Existing free transcriptions omit the essential fold-out Table of the Four Forms of the Manifestation of Consciousness, strip original page numbers, gather footnotes at the end, and keep stray line-end hyphens. This edition restores the complete 1922 Knopf book from the scan.", "highlights": ["All 23 chapters with italic argument summaries, epigraphs, Ouspensky's 1921 Constantinople preface, and Bragdon's introduction", "Fold-out Table of the Four Forms included both as reflowable responsive HTML (full grid in PDF) and as a full-resolution scan", "All 55 author & translator footnotes restored with bidirectional pop-up links", "Figures 1–2 and Van Manen's four-dimensional sphere drawing cropped at full resolution", "Slant-recovered italics, small-print quotations, logic/math notation, and 1922 Roman/Arabic page anchors"], "accuracy": "Compared word by word against Internet Archive OCR, Apple Vision, and human transcriptions until all automated proofreading worklists reached zero.", "epub": {"url": "https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.epub", "size": "1.7 MB"}, "pdf": {"url": "https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.pdf", "size": "2.1 MB", "pages": 394}, "archiveUrl": "https://archive.org/details/tertium-organum-1922-readers-edition", "githubUrl": "https://github.com/djstout/tertium-organum", "originalScanUrl": "https://archive.org/details/tertiumorganumth0000pdou_o0p8", "originalScanLabel": "Original 1923 Knopf Scan (Archive.org)"}, {"slug": "an-experiment-with-time", "status": "published", "title": "An Experiment with Time", "subtitle": "Second Edition (1929)", "author": "J. W. Dunne", "authorSort": "Dunne, J. W.", "contributors": "Includes Professor A. S. Eddington's letter", "year": 1929, "originalEdition": "Second Edition (London: A. & C. Black, 1929)", "category": "Psychical & Time", "edition": "1.3", "releaseDate": "2026-12-22", "cover": "covers/an-experiment-with-time.jpg", "rightsShort": "Public Domain Worldwide", "rightsScope": "worldwide", "rightsDetail": "Published in 1929 (public domain in the U.S. since 2025). J. W. Dunne died in 1949, so the 1929 second edition is also public domain in the UK, EU, and other life+70 jurisdictions.", "summary": "Aeronautical engineer J. W. Dunne's classic investigation of precognitive dreams, the simple experiment anyone can try to test them, and \"Serialism\"—the multidimensional theory of time that influenced Tolkien, Borges, and J. B. Priestley.", "why": "Rebuilt from the 1929 second edition—the fullest author-revised edition cleanly in the public domain—preserving all 14 Serial Time diagrams, Dunne's Note on the Second Edition, Eddington's letter, and a fully clickable 761-link index.", "highlights": ["All 26 chapters across five Parts, Note on the Second Edition, and Prof. A. S. Eddington's 1928 letter", "All 14 Serial Time diagrams cleanly cropped at full resolution with descriptive alt text", "All 15 footnotes linked both ways and 1929 Roman/Arabic page anchors throughout", "Part-by-Part Index with 761 clickable page references", "Slant-recovered italics and small-type specialist passages preserved as typeset"], "accuracy": "Proofread word by word against Internet Archive OCR, Apple Vision, the 1927 1st US edition witness, and FadedPage's transcription until automated worklists reached zero.", "epub": {"url": "https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub", "size": "1.3 MB"}, "pdf": {"url": "https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf", "size": "1.5 MB", "pages": 200}, "archiveUrl": "https://archive.org/details/an-experiment-with-time-1929-readers-edition", "githubUrl": "https://github.com/djstout/an-experiment-with-time", "originalScanUrl": "https://archive.org/details/DunneAnExperimentWithTime", "originalScanLabel": "Original 1929 Scan (Archive.org)"}, {"slug": "the-projection-of-the-astral-body", "status": "published", "title": "The Projection of the Astral Body", "subtitle": "First Edition (1929)", "author": "Sylvan J. Muldoon & Hereward Carrington", "authorSort": "Muldoon, Sylvan J.", "contributors": "With 12 illustrations by W. G. Watt and photographs", "year": 1929, "originalEdition": "First Edition (London: Rider & Co., August 1929)", "category": "Psychical & Time", "edition": "1.3", "releaseDate": "2026-12-22", "cover": "covers/the-projection-of-the-astral-body.jpg", "rightsShort": "U.S. Public Domain", "rightsScope": "us", "rightsDetail": "Published in August 1929, placing it in the public domain in the United States. Sylvan Muldoon lived until 1969, so in life+70 jurisdictions (UK/EU) the text remains in copyright through 2039.", "summary": "Sylvan Muldoon's first-hand account of out-of-body experiences—from his first spontaneous projection at age twelve to systematic techniques for conscious projection—paired with psychical researcher Hereward Carrington's extensive introduction.", "why": "Rebuilds the complete August 1929 Rider & Co. first printing from the scan, restoring all 12 original photographic and pen-and-ink plates, all 48 footnotes that OCR lost, and a clickable 304-link A–Z index.", "highlights": ["All 12 original photographic and W. G. Watt pen-and-ink plates cleaned at 300 DPI in KOReader-safe sRGB with a linked List of Illustrations", "All 48 Muldoon & Carrington footnotes restored from the scan with bidirectional pop-up links", "271 original Roman and Arabic page anchors matching the 1929 printing", "Clickable A–Z Index with 304 direct links back into the text", "Slant-recovered italics and clean Title Case chapter structure for phones and e-ink screens"], "accuracy": "Every footnote, chapter heading, and flagged OCR discrepancy checked directly against the August 1929 page scan until automated worklists reached zero.", "epub": {"url": "https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.epub", "size": "4.0 MB"}, "pdf": {"url": "https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.pdf", "size": "3.4 MB", "pages": 397}, "archiveUrl": "https://archive.org/details/projection-of-the-astral-body-1929-readers-edition", "githubUrl": "https://github.com/djstout/the-projection-of-the-astral-body", "originalScanUrl": "https://archive.org/details/1929MuldoonCarringtonTheProjectionOfTheAstralBody", "originalScanLabel": "Original 1929 Scan (Archive.org)"}, {"slug": "stout-and-allied-families", "status": "published", "title": "Stout & Allied Families", "subtitle": "Volume One (1951)", "author": "Capt. Herald F. Stout, USN", "authorSort": "Stout, Herald F.", "contributors": "Includes full 13,172-person GEDCOM family tree export", "year": 1951, "originalEdition": "Volume One (Dover, Ohio: The Eagle Press, 1951)", "category": "Genealogy", "edition": "1.4", "releaseDate": "2026-12-21", "cover": "covers/stout-and-allied-families.jpg", "rightsShort": "U.S. Public Domain", "rightsScope": "us", "rightsDetail": "Published in the United States in 1951 with no copyright renewal filed in its 28th year (verified in U.S. Copyright Office / Stanford Copyright Renewal records), placing Volume One in the U.S. public domain.", "summary": "Traces the descendants of Richard and Penelope Stout of Middletown, New Jersey, and the German Staudt families of Pennsylvania across ~800 dense pages of genealogical shorthand, codes, and lineage tables.", "why": "Transforms a notoriously dense reference volume into a tap-navigable ebook and structured family database—with clickable parent/child/ancestry-line links, expanded plain-English abbreviations, and a complete GEDCOM file ready for Gramps or RootsMagic.", "highlights": ["Navigable person cards with clickable ↑ Parent, Child →, and ancestry-line links across generations", "A–Z Index of People (12,709 entries) plus 16,451 linked page references in the original indexes", "Full GEDCOM export (13,172 individuals, 6,154 families) for Gramps, RootsMagic, and genealogy apps", "All 20 historical maps, portraits, and coats of arms restored from the 1951 scan", "Plain-English expanded abbreviations alongside faithful 1951 page anchors"], "accuracy": "Rebuilt from AI OCR and systematically cross-checked against the 1951 Internet Archive scan, resolving thousands of genealogy code/date OCR corruptions.", "epub": {"url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.epub", "size": "6.7 MB"}, "pdf": {"url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.pdf", "size": "23 MB", "pages": 1676}, "extra": {"label": "GEDCOM Tree", "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.ged", "size": "3.6 MB"}, "archiveUrl": "https://archive.org/details/stout-and-allied-families-1951-readers-edition", "githubUrl": "https://github.com/djstout/stout-and-allied-families", "originalScanUrl": "https://archive.org/details/stoutalliedfamil00stou", "originalScanLabel": "Original 1951 Scan (Archive.org)"}, {"slug": "cosmic-consciousness", "status": "published", "title": "Cosmic Consciousness", "subtitle": "A Study in the Evolution of the Human Mind", "author": "Richard Maurice Bucke", "authorSort": "Bucke, Richard Maurice", "contributors": "1905 Innes & Sons printing (from the plates of the 1901 first edition)", "year": 1905, "originalEdition": "1905 Edition (Philadelphia: Innes & Sons, printed from the 1901 first-edition plates)", "category": "Esoteric & Philosophy", "edition": "1.0", "releaseDate": "2026-12-22", "cover": "covers/cosmic-consciousness.jpg", "rightsShort": "Public Domain Worldwide", "rightsScope": "worldwide", "rightsDetail": "Published in 1901 and 1905, and Richard Maurice Bucke died in 1902, placing this edition in the public domain worldwide.", "summary": "Canadian psychiatrist Richard Maurice Bucke's classic study of sudden, lasting illumination as the next stage in the evolution of the mind—tracing some fifty cases from Gautama, Jesus, Paul, and Plotinus to Dante, Blake, Balzac, and Walt Whitman.", "why": "Rebuilt from the 1905 Innes & Sons printing (Bucke's own unaltered 1901 plates) rather than later reset editions, restoring the book's essential three sizes of type—distinguishing Bucke's text, his quotations, and his marginal comments—along with 84 pop-up footnotes and clickable List of Works citations.", "highlights": ["All three original type sizes restored (Bucke's text, indented smaller quotations, and marginal comments joined whole across page breaks)", "All 84 footnotes linked bidirectionally as pop-ups (including 21 recovered from the scan), with Pascal's amulet laid out line by line", "Every numeric citation (\"[193 : 291]\") linked directly to the List of Works, with back-links from each work to every citation", "Voices from heaven set in blackletter as printed, verse set line by line, and missing dedication (pp. v–vi) restored", "Cropped portrait, descent tables, colour-sense diagram, HTML tables of faculties and 43 cases, and 1905 page anchors"], "accuracy": "Proofread word by word against Internet Archive OCR, Apple Vision, the 1923 Dutton edition witness, and a dedicated dropped-text scanner (157 scan-verified corrections in PROOFREADING; all obvious printer typos logged in book-errors.md).", "epub": {"url": "https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.epub", "size": "1.8 MB"}, "pdf": {"url": "https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.pdf", "size": "2.4 MB", "pages": 476}, "archiveUrl": "https://archive.org/details/cosmic-consciousness-1905-readers-edition", "githubUrl": "https://github.com/djstout/cosmic-consciousness", "originalScanUrl": "https://archive.org/details/cosmicconsciousn01buck", "originalScanLabel": "Duke University 1905 Scan (Archive.org)"}]}</script>
-  <script src="app.js?v=6471fab5"></script>
+  <script src="app.js?v=ea242f3b"></script>
 </body>
 </html>
