@@ -106,26 +106,24 @@
     if (book.epub) {
       downloads.push(
         `<a class="btn btn-primary" href="${escapeHtml(book.epub.url)}" target="_blank" rel="noopener">
-          <span>Download EPUB 3.4</span>
-          <span class="btn-meta">${escapeHtml(book.epub.size)}</span>
+          <span>Download EPUB</span>
+          <span class="btn-meta">EPUB 3.4 · ${escapeHtml(book.epub.size)}</span>
         </a>`
       );
     }
     if (book.pdf) {
-      const pdfMeta = book.pdf.pages
-        ? `${escapeHtml(book.pdf.size)} · ${escapeHtml(book.pdf.pages)} pp.`
-        : escapeHtml(book.pdf.size);
+      const pdfPages = book.pdf.pages ? ` · ${Number(book.pdf.pages).toLocaleString()} pp.` : "";
       downloads.push(
         `<a class="btn btn-secondary" href="${escapeHtml(book.pdf.url)}" target="_blank" rel="noopener">
-          <span>Download 6×9″ PDF</span>
-          <span class="btn-meta">${pdfMeta}</span>
+          <span>Download PDF</span>
+          <span class="btn-meta">6×9″ · ${escapeHtml(book.pdf.size)}${escapeHtml(pdfPages)}</span>
         </a>`
       );
     }
     if (book.extra) {
       downloads.push(
         `<a class="btn btn-secondary" href="${escapeHtml(book.extra.url)}" target="_blank" rel="noopener">
-          <span>${escapeHtml(book.extra.label)}</span>
+          <span>Download ${escapeHtml(book.extra.label)}</span>
           <span class="btn-meta">${escapeHtml(book.extra.size)}</span>
         </a>`
       );
