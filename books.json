@@ -847,7 +847,8 @@
       "summary": "The Society for Psychical Research's first great work: hundreds of first-hand cases of apparitions, voices and impressions at the moment of a distant death or crisis, sifted and argued into the case for telepathy—the evidence Myers's Human Personality rests on.",
       "why": "Being rebuilt from the full two-volume first edition, with every case and its numbered references linked; the only other edition is the 1918 abridgment.",
       "originalScanUrl": "https://archive.org/details/phantasmsoflivin01gurn",
-      "originalScanLabel": "1886 Scan, Volume I (Archive.org)"
+      "originalScanLabel": "1886 Scan, Volume I (Archive.org)",
+      "cover": "covers/phantasms-of-the-living.jpg"
     },
     {
       "status": "in-progress",
@@ -869,7 +870,8 @@
       "summary": "The classic critical history of spiritualism, from the mesmerists and Swedenborg through the Fox sisters, Home and the physical mediums to Mrs. Piper, by the Society for Psychical Research's most skeptical founder.",
       "why": "Being rebuilt from the two-volume first edition, which survives only as scans.",
       "originalScanUrl": "https://archive.org/details/in.ernet.dli.2015.128266",
-      "originalScanLabel": "1902 Scan, Volume I (Archive.org)"
+      "originalScanLabel": "1902 Scan, Volume I (Archive.org)",
+      "cover": "covers/modern-spiritualism.jpg"
     },
     {
       "status": "in-progress",
@@ -891,7 +893,8 @@
       "summary": "The sequel to Emergent Evolution: Morgan's second course of Gifford Lectures carries emergence up through life and mind to spirit and God, as the directive Activity within the whole evolutionary advance.",
       "why": "Being rebuilt from the 1926 first edition, to stand beside our Emergent Evolution.",
       "originalScanUrl": "https://archive.org/details/lifemindspirit0000cllo",
-      "originalScanLabel": "1926 Scan (Archive.org)"
+      "originalScanLabel": "1926 Scan (Archive.org)",
+      "cover": "covers/life-mind-and-spirit.jpg"
     },
     {
       "status": "in-progress",
@@ -913,7 +916,8 @@
       "summary": "Dean Inge's Gifford Lectures on Plotinus, the source of Western mysticism: the One, Spirit and Soul, the ascent of the soul, and what Neoplatonism means for Christian thought and for the modern mind.",
       "why": "Being rebuilt from the two-volume first edition, which survives only as scans.",
       "originalScanUrl": "https://archive.org/details/cu31924103069773",
-      "originalScanLabel": "1918 Scan (Archive.org)"
+      "originalScanLabel": "1918 Scan (Archive.org)",
+      "cover": "covers/the-philosophy-of-plotinus.jpg"
     },
     {
       "status": "in-progress",
@@ -935,7 +939,8 @@
       "summary": "Royce's Gifford Lectures, the major American statement of absolute idealism: the four historical conceptions of being, and then nature, man and the moral order in a world whose meaning is the life of individual selves.",
       "why": "Being rebuilt from the first edition of both series, which survive only as scans.",
       "originalScanUrl": "https://archive.org/details/worldindividualg01roycuoft",
-      "originalScanLabel": "1900 Scan, First Series (Archive.org)"
+      "originalScanLabel": "1900 Scan, First Series (Archive.org)",
+      "cover": "covers/the-world-and-the-individual.jpg"
     },
     {
       "status": "in-progress",
@@ -957,7 +962,8 @@
       "summary": "Whitehead's short lectures on reason as the organ of life's upward urge against the slow decay of the physical world: the practical reason of Ulysses and the speculative reason of Plato.",
       "why": "Being rebuilt from the 1929 first edition, to stand beside our Whitehead.",
       "originalScanUrl": "https://archive.org/details/functionofreason00whit",
-      "originalScanLabel": "1929 Scan (Archive.org)"
+      "originalScanLabel": "1929 Scan (Archive.org)",
+      "cover": "covers/the-function-of-reason.jpg"
     },
     {
       "status": "in-progress",
@@ -979,7 +985,8 @@
       "summary": "Broad's philosophical analysis of the basic concepts of science in the light of relativity: points and instants, space and time, motion and matter, and how they are built from sensation.",
       "why": "Being rebuilt from the 1923 first edition, to stand beside our The Mind and Its Place in Nature.",
       "originalScanUrl": "https://archive.org/details/scientificthough00broauoft",
-      "originalScanLabel": "1923 Scan (Archive.org)"
+      "originalScanLabel": "1923 Scan (Archive.org)",
+      "cover": "covers/scientific-thought.jpg"
     }
   ]
 }
