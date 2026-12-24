@@ -545,6 +545,47 @@
       },
       "githubUrl": "https://github.com/djstout/emergent-evolution",
       "archiveUrl": "https://archive.org/details/emergent-evolution-1923-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies printed from the same plates), with every disagreement checked on the scan. The subscripts, primes and variables set as type from the scan; the book's two obvious misprints corrected and listed.",
+      "slug": "the-mind-and-its-place-in-nature",
+      "title": "The Mind and Its Place in Nature",
+      "subtitle": "The Tarner Lectures Delivered in Trinity College, Cambridge, 1923",
+      "author": "C. D. Broad",
+      "authorSort": "Broad, C. D.",
+      "contributors": "First edition (1925)",
+      "year": 1925,
+      "originalEdition": "First Edition (London: Kegan Paul, Trench, Trubner & Co.; New York: Harcourt, Brace & Company, 1925)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "U.S. Public Domain",
+      "rightsScope": "us",
+      "rightsDetail": "Published in 1925, so in the public domain in the United States since January 1, 2021. C. D. Broad died in 1971, so the book remains in copyright in the UK, the EU and other life-plus-70 countries until the end of 2041.",
+      "summary": "Broad's Tarner Lectures: a survey of seventeen possible theories of mind and matter, with the classic statement of emergence against mechanism, careful accounts of perception, memory, introspection and the unconscious, and a weighing of the evidence from psychical research for survival of bodily death.",
+      "why": "The book is public domain in the United States but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR, which garbles Broad's subscripted variables and keeps none of his italics. This edition rebuilds the 1925 first edition from a scan, with the variables set as type, the figures, and the index linked.",
+      "highlights": [
+        "The whole 1925 first edition: Preface, Chapter I, the five Sections with their mottoes and Introductory Remarks, Chapters II–XIV and the index",
+        "Broad's letters, subscripts and primes (e₁ … eₙ, π₂, a′b) set as type and checked on the scan",
+        "The ten figures and the inline carboxyl formula from the scan, described for screen readers",
+        "The index with all 885 page numbers linked, slant-recovered italics and the bold run-in headings",
+        "The one footnote linked, and the 1925 page numbers kept"
+      ],
+      "originalScanUrl": "https://archive.org/details/minditsplaceinna00broa",
+      "originalScanLabel": "1925 Scan (Archive.org)",
+      "cover": "covers/the-mind-and-its-place-in-nature.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.epub",
+        "size": "1.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.pdf",
+        "size": "1.8 MB",
+        "pages": 628
+      },
+      "githubUrl": "https://github.com/djstout/the-mind-and-its-place-in-nature",
+      "archiveUrl": "https://archive.org/details/the-mind-and-its-place-in-nature-1925-anamnesis-edition"
     }
   ]
 }
