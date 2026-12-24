@@ -465,10 +465,10 @@
       "archiveUrl": "https://archive.org/details/thirty-years-of-psychical-research-1923-anamnesis-edition"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "accuracy": "Settled from six free readings of each page (Internet Archive OCR and Apple Vision of three copies of each volume from the same plates), with every disagreement, every marginal note and every footnote mark checked on the scan. The 1927 printing's corrections applied and the book's few obvious misprints corrected, all listed.",
       "slug": "space-time-and-deity",
       "title": "Space, Time, and Deity",
       "subtitle": "The Gifford Lectures at Glasgow, 1916–1918",
@@ -480,17 +480,30 @@
       "category": "Esoteric & Philosophy",
       "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
-      "rightsDetail": "Published in 1920, so in the public domain in the United States. Samuel Alexander died in 1938, so it is also in the public domain in life-plus-70 countries.",
+      "rightsDetail": "Published in 1920 (the Preface to the New Impression in 1927), so in the public domain in the United States. Samuel Alexander died in 1938, so it is also in the public domain in life-plus-70 countries.",
       "summary": "Alexander's emergentist metaphysics, in which matter, life, mind and at last deity rise in levels from Space-Time—the system Whitehead and the process philosophers built on.",
-      "why": "No clean edition exists; both volumes are being rebuilt as one book, with Alexander's 1927 preface and corrections.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans of its two volumes with raw OCR. This edition rebuilds both volumes as one book, with Alexander's marginal notes, the footnotes, the diagrams and the index linked to both volumes, and adds his 1927 Preface and the corrections of that printing.",
       "highlights": [
-        "Both volumes in one edition, with the 1927 Preface to the New Impression",
-        "Footnotes and diagrams; the index linked to both volumes",
-        "1920 page anchors"
+        "Both 1920 volumes in one book: Books I–IV, 29 chapters and the three Supplementary Notes",
+        "The Preface to the New Impression (1927), and the twelve corrections the 1927 printing made in Volume I",
+        "All 413 of Alexander's marginal notes, set before their paragraphs and linked from the Contents",
+        "All 435 footnotes with two-way pop-up links, each giving its printed page; the five diagrams of Book I",
+        "The index with all 914 page numbers linked into the right volume, slant-recovered italics, and page anchors labelled as the index cites them (i.185, ii.143)"
       ],
       "originalScanUrl": "https://archive.org/details/spacetimedeity0000alex",
       "originalScanLabel": "1920 Volume I Scan (Archive.org)",
-      "cover": "covers/space-time-and-deity.jpg"
+      "cover": "covers/space-time-and-deity.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/space-time-and-deity/releases/latest/download/Space.Time.and.Deity.epub",
+        "size": "1.2 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/space-time-and-deity/releases/latest/download/Space.Time.and.Deity.pdf",
+        "size": "2.4 MB",
+        "pages": 814
+      },
+      "githubUrl": "https://github.com/djstout/space-time-and-deity",
+      "archiveUrl": "https://archive.org/details/space-time-and-deity-1920-anamnesis-edition"
     }
   ]
 }
