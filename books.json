@@ -504,6 +504,47 @@
       },
       "githubUrl": "https://github.com/djstout/space-time-and-deity",
       "archiveUrl": "https://archive.org/details/space-time-and-deity-1920-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-23",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies printed from the same plates), with every disagreement checked on the scan. The Greek, the formulas and the colour table set by hand from the scan; the book's two obvious misprints corrected and listed.",
+      "slug": "emergent-evolution",
+      "title": "Emergent Evolution",
+      "subtitle": "The Gifford Lectures Delivered in the University of St. Andrews in the Year 1922",
+      "author": "C. Lloyd Morgan",
+      "authorSort": "Morgan, C. Lloyd",
+      "contributors": "First edition (1923)",
+      "year": 1923,
+      "originalEdition": "First Edition (London: Williams and Norgate, 1923)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1923, so in the public domain in the United States since January 1, 2019. C. Lloyd Morgan died in 1936, so it is also in the public domain in life-plus-70 countries.",
+      "summary": "The book that named emergence: Morgan's Gifford Lectures on how life, mind and reflective thought arise as genuinely new levels of relatedness that nothing below them could foretell, worked through memory, vision, relativity and causation to God as directive Activity.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR and an unchecked web transcription. This edition rebuilds the 1923 first edition from a scan, with Morgan's reference letters, section references and lecture summaries linked, the figures, and the index linked.",
+      "highlights": [
+        "The whole 1923 first edition: Preface, Works Quoted, ten lectures in fifty numbered sections, the Appendix and the index",
+        "Morgan's 75 reference letters (S.T.D., M.M., T.R. …) linked to his list of Works Quoted",
+        "His 32 references to his own sections, and each lecture's summary of its sections, linked to those sections",
+        "The four figures from the scan, described for screen readers; the Greek, the Lorentz formula and the colour table set as type",
+        "The index with all 421 page numbers linked, slant-recovered italics, and the 1923 page numbers kept"
+      ],
+      "originalScanUrl": "https://archive.org/details/emergentevolutio00morg_1",
+      "originalScanLabel": "1923 Scan (Archive.org)",
+      "cover": "covers/emergent-evolution.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/emergent-evolution/releases/latest/download/Emergent.Evolution.epub",
+        "size": "0.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/emergent-evolution/releases/latest/download/Emergent.Evolution.pdf",
+        "size": "1.1 MB",
+        "pages": 255
+      },
+      "githubUrl": "https://github.com/djstout/emergent-evolution",
+      "archiveUrl": "https://archive.org/details/emergent-evolution-1923-anamnesis-edition"
     }
   ]
 }
