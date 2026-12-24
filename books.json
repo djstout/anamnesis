@@ -588,10 +588,10 @@
       "archiveUrl": "https://archive.org/details/the-mind-and-its-place-in-nature-1925-anamnesis-edition"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same printing), with every disagreement checked on the scan; the book's two obvious misprints corrected and listed.",
       "slug": "religion-in-the-making",
       "title": "Religion in the Making",
       "subtitle": "Lowell Lectures, 1926",
@@ -601,19 +601,37 @@
       "year": 1926,
       "originalEdition": "First Edition (New York: Macmillan; Cambridge: Cambridge University Press, 1926)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1926, so in the public domain in the United States. Whitehead died in 1947, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Whitehead's four Lowell Lectures on religion: its history from ritual to rational religion, the nature of God as the ground of order and novelty, and the body and spirit of religious experience—the short book that first sketched the theology of Process and Reality.",
-      "why": "Being rebuilt from the first edition, keeping its page numbers.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds the 1926 first edition from a scan, with its twenty-three numbered sections linked from the Contents and the notes linked.",
       "originalScanUrl": "https://archive.org/details/religioninmaking00whit",
-      "originalScanLabel": "1926 Scan (Archive.org)"
+      "originalScanLabel": "1926 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1926 first edition: the four Lowell Lectures in twenty-three numbered sections",
+        "The Contents linked to every section",
+        "The notes linked to their marks and back",
+        "The quotations and numbered points set in as printed",
+        "Slant-recovered italics, and the 1926 page numbers kept"
+      ],
+      "cover": "covers/religion-in-the-making.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.epub",
+        "size": "0.6 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.pdf",
+        "size": "0.4 MB",
+        "pages": 78
+      },
+      "githubUrl": "https://github.com/djstout/religion-in-the-making"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same printing), with every disagreement checked on the scan; the book's obvious misprints corrected and listed.",
       "slug": "mind-energy",
       "title": "Mind-Energy",
       "subtitle": "Lectures and Essays",
@@ -623,19 +641,37 @@
       "year": 1920,
       "originalEdition": "First English Edition (New York: Henry Holt, 1920)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1920, so in the public domain in the United States. Bergson died in 1941 and Carr in 1931, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Bergson's essays and lectures on consciousness and life, the soul and the body, 'phantasms of the living' and psychical research, dreams, false recognition, and intellectual effort—his own selection, revised for this translation.",
-      "why": "Being rebuilt from the only English translation, keeping its page numbers and notes.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds Carr's 1920 translation from a scan, with the Contents, the notes and the index linked.",
       "originalScanUrl": "https://archive.org/details/mindenergylectur00berg",
-      "originalScanLabel": "1920 Scan (Archive.org)"
+      "originalScanLabel": "1920 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1920 edition: seven lectures and essays, each with the occasion it was first given",
+        "The Contents linked, with the argument printed under each chapter",
+        "The index with every page number linked",
+        "The notes linked to their marks and back",
+        "Slant-recovered italics, and the 1920 page numbers kept"
+      ],
+      "cover": "covers/mind-energy.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/mind-energy/releases/latest/download/Mind-Energy.epub",
+        "size": "0.6 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/mind-energy/releases/latest/download/Mind-Energy.pdf",
+        "size": "0.7 MB",
+        "pages": 185
+      },
+      "githubUrl": "https://github.com/djstout/mind-energy"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same setting), with every disagreement checked on the scan; the book's obvious misprints corrected and listed.",
       "slug": "the-nature-of-existence",
       "title": "The Nature of Existence",
       "subtitle": "Volume I",
@@ -645,19 +681,37 @@
       "year": 1921,
       "originalEdition": "First Edition (Cambridge: Cambridge University Press, 1921)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1921, so in the public domain in the United States. McTaggart died in 1925, so it is in the public domain too in life-plus-70 countries.",
       "summary": "The first volume of McTaggart's system of ontology: what can be known a priori of all that exists—existence, quality, substance and relation, groups and the universe, the infinite divisibility of substance and the theory of determining correspondence.",
-      "why": "Being rebuilt from the first edition, keeping its numbered sections, analytical Table of Contents and index, all linked.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds Volume I from a scan, with McTaggart's numbered sections and every reference to them linked.",
       "originalScanUrl": "https://archive.org/details/thenatureofexist00mctauoft",
-      "originalScanLabel": "1921 Scan (Archive.org)"
+      "originalScanLabel": "1921 Scan (Archive.org)",
+      "highlights": [
+        "The whole of Volume I (1921)",
+        "McTaggart's 293 numbered sections, and every reference to them, linked",
+        "The index of terms with every section number linked",
+        "The notes linked to their marks and back",
+        "Slant-recovered italics, and the 1921 page numbers kept"
+      ],
+      "cover": "covers/the-nature-of-existence.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/the-nature-of-existence/releases/latest/download/The.Nature.of.Existence.epub",
+        "size": "0.7 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-nature-of-existence/releases/latest/download/The.Nature.of.Existence.pdf",
+        "size": "1.0 MB",
+        "pages": 351
+      },
+      "githubUrl": "https://github.com/djstout/the-nature-of-existence"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies), with every disagreement checked on the scan; the book's obvious misprints corrected and listed.",
       "slug": "from-the-unconscious-to-the-conscious",
       "title": "From the Unconscious to the Conscious",
       "subtitle": "",
@@ -667,19 +721,37 @@
       "year": 1921,
       "originalEdition": "Harper & Brothers Issue (New York and London, 1921), from the Collins sheets of 1920",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1920–21, so in the public domain in the United States. Geley died in 1924 and De Brath in 1937, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Geley's philosophy of evolution: the classical theories fail before the facts of the subconscious and of supernormal physiology, among them the materialisations he photographed; in their place an essential 'dynamo-psychism' passing from unconsciousness to consciousness.",
-      "why": "Being rebuilt from De Brath's translation, with its 23 photographs and their captions.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds De Brath's 1921 translation from a scan, with the Contents linked, the photographs and the notes.",
       "originalScanUrl": "https://archive.org/details/fromunconscioust00geleiala",
-      "originalScanLabel": "1921 Scan (Archive.org)"
+      "originalScanLabel": "1921 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1921 English edition, every Book, Part, chapter and section linked from the Contents",
+        "The 23 photographs of materialisations, with their captions, described for screen readers",
+        "The Summary of the two concepts of the individual set as a table",
+        "The notes linked to their marks and back",
+        "Slant-recovered italics, and the 1921 page numbers kept"
+      ],
+      "cover": "covers/from-the-unconscious-to-the-conscious.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.epub",
+        "size": "4.7 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf",
+        "size": "4.4 MB",
+        "pages": 349
+      },
+      "githubUrl": "https://github.com/djstout/from-the-unconscious-to-the-conscious"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same edition), with every disagreement checked on the scan; the book's misprints corrected and listed.",
       "slug": "holism-and-evolution",
       "title": "Holism and Evolution",
       "subtitle": "",
@@ -689,19 +761,37 @@
       "year": 1926,
       "originalEdition": "First Edition (New York: Macmillan, 1926)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1926, so in the public domain in the United States. Smuts died in 1950, so it is in the public domain too in life-plus-70 countries.",
       "summary": "The book that coined 'holism': Smuts's account of evolution as the making of ever more complete wholes, from matter through life and mind to personality.",
-      "why": "Being rebuilt from the first edition, keeping its page numbers.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans, raw OCR and commercial e-books. This edition rebuilds the 1926 first American edition from a scan, with the Summaries, the notes and the index linked.",
       "originalScanUrl": "https://archive.org/details/holismevolution00smut",
-      "originalScanLabel": "1926 Scan (Archive.org)"
+      "originalScanLabel": "1926 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1926 first American edition",
+        "Each chapter's Summary set as printed at its head",
+        "The index with all 2,920 page references linked",
+        "The notes linked to their marks and back",
+        "Slant-recovered italics, and the 1926 page numbers kept"
+      ],
+      "cover": "covers/holism-and-evolution.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/holism-and-evolution/releases/latest/download/Holism.and.Evolution.epub",
+        "size": "0.7 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/holism-and-evolution/releases/latest/download/Holism.and.Evolution.pdf",
+        "size": "1.3 MB",
+        "pages": 373
+      },
+      "githubUrl": "https://github.com/djstout/holism-and-evolution"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-24",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies printed from the same plates), with every disagreement checked on the scan; the index read a line at a time and every reference checked against its page; the book's misprints corrected and listed.",
       "slug": "human-personality",
       "title": "Human Personality and Its Survival of Bodily Death",
       "subtitle": "",
@@ -711,13 +801,31 @@
       "year": 1903,
       "originalEdition": "First Edition (London, New York and Bombay: Longmans, Green, and Co., 1903)",
       "category": "Esoteric & Philosophy",
-      "rightsShort": "Public Domain",
+      "rightsShort": "Public Domain Worldwide",
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1903, so in the public domain in the United States. Myers died in 1901, so it is in the public domain worldwide.",
       "summary": "Myers's great survey of the subliminal self: disintegrations of personality, genius, sleep, hypnotism, automatism, trance and possession, and the evidence for survival—the founding work of psychical research.",
-      "why": "Being rebuilt from the full two-volume first edition, with its long appendices, which the abridged edition of 1907 drops.",
+      "why": "The only free e-book is the one-volume abridgment of 1907, which drops the Appendices that fill more than half of each volume; the full work is not on Standard Ebooks, Wikisource or Faded Page. This edition rebuilds both volumes of the 1903 first edition from the scans, with every section reference and the index linked.",
       "originalScanUrl": "https://archive.org/details/humanpersonality01myeruoft",
-      "originalScanLabel": "1903 Scan, Volume I (Archive.org)"
+      "originalScanLabel": "1903 Scan, Volume I (Archive.org)",
+      "highlights": [
+        "Both volumes of the 1903 first edition as one book, with all the Appendices",
+        "Myers's numbered sections, and all 849 references to them, linked",
+        "The Syllabuses linked to their sections and back; the Appendices' tables and the figures",
+        "The index with all 4,622 page references linked to either volume",
+        "Slant-recovered italics, and the 1903 page numbers kept by volume (i.185, ii.143)"
+      ],
+      "cover": "covers/human-personality.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.epub",
+        "size": "6.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf",
+        "size": "8.5 MB",
+        "pages": 1999
+      },
+      "githubUrl": "https://github.com/djstout/human-personality"
     }
   ]
 }
