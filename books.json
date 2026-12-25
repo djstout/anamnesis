@@ -828,10 +828,10 @@
       "githubUrl": "https://github.com/djstout/human-personality"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same printing), with every disagreement checked on the scan; the index read against the scan line by line; the book's misprints corrected and listed.",
       "slug": "phantasms-of-the-living",
       "title": "Phantasms of the Living",
       "subtitle": "",
@@ -845,10 +845,27 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1886, so in the public domain in the United States. Gurney died in 1888, Myers in 1901 and Podmore in 1910, so it is in the public domain too in life-plus-70 countries.",
       "summary": "The Society for Psychical Research's first great work: hundreds of first-hand cases of apparitions, voices and impressions at the moment of a distant death or crisis, sifted and argued into the case for telepathy—the evidence Myers's Human Personality rests on.",
-      "why": "Being rebuilt from the full two-volume first edition, with every case and its numbered references linked; the only other edition is the 1918 abridgment.",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans, and the 1918 abridgment keeps about a third of the cases. This edition rebuilds both volumes of the 1886 first edition from the scans, with every case, section and index reference linked.",
       "originalScanUrl": "https://archive.org/details/phantasmsoflivin01gurn",
       "originalScanLabel": "1886 Scan, Volume I (Archive.org)",
-      "cover": "covers/phantasms-of-the-living.jpg"
+      "cover": "covers/phantasms-of-the-living.jpg",
+      "highlights": [
+        "Both volumes of the 1886 first edition as one book, with every case",
+        "The numbered cases (1) to (702), and every reference to them, linked",
+        "The sections and the Synopsis of each volume linked; the Table of Numbered Cases and the Additions and Corrections linked",
+        "The index with all 820 page references linked to either volume",
+        "Slant-recovered italics, and the 1886 page numbers kept by volume (i. 185, ii. 143)"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/phantasms-of-the-living/releases/latest/download/Phantasms.of.the.Living.epub",
+        "size": "6.6 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/phantasms-of-the-living/releases/latest/download/Phantasms.of.the.Living.pdf",
+        "size": "8.6 MB",
+        "pages": 1794
+      },
+      "githubUrl": "https://github.com/djstout/phantasms-of-the-living"
     },
     {
       "status": "in-progress",
