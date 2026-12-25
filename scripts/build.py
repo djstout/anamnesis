@@ -92,6 +92,11 @@ def render_book_item(book: dict, order: int) -> str:
         actions.append(
             f'<a class="action-chip" href="{esc(book["pdf"]["url"])}" target="_blank" rel="noopener">PDF</a>'
         )
+    if book.get("mobi"):
+        actions.append(
+            f'<a class="action-chip" href="{esc(book["mobi"]["url"])}" target="_blank" rel="noopener" '
+            f'title="For a Kindle: its browser downloads this file">MOBI</a>'
+        )
     if book.get("extra"):
         actions.append(
             f'<a class="action-chip" href="{esc(book["extra"]["url"])}" target="_blank" rel="noopener">GEDCOM</a>'
@@ -218,7 +223,7 @@ def build_html(data: dict) -> str:
   <header id="top">
     <div class="press-bar">
       <div class="container press-bar-inner">
-        <span class="press-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages · EPUB 3.4 &amp; 6×9″ PDF</span>
+        <span class="press-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages · EPUB 3.4, Kindle MOBI &amp; 6×9″ PDF</span>
         <nav class="press-nav" aria-label="Primary">
           <a href="#about">About</a>
           <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
@@ -315,7 +320,7 @@ def build_html(data: dict) -> str:
             <div class="principle">
               <span class="principle-num">03</span>
               <h3>Built for Real E-Readers</h3>
-              <p>Every EPUB 3.4 passes W3C EPUBCheck with zero errors, includes original Roman and Arabic page anchors for citation, and adapts cleanly to phones, Kobo, Apple Books, and KOReader.</p>
+              <p>Every EPUB 3.4 passes W3C EPUBCheck with zero errors, includes original Roman and Arabic page anchors for citation, and adapts cleanly to phones, Kobo, Apple Books, and KOReader. A MOBI of each edition downloads straight to a Kindle from its browser.</p>
             </div>
             <div class="principle">
               <span class="principle-num">04</span>

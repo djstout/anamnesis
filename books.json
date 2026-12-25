@@ -2,7 +2,7 @@
   "site": {
     "title": "Anamnesis Books",
     "url": "https://anamnesisbooks.org",
-    "subtitle": "Public-domain books rebuilt from original page scans into clean, proofread EPUB 3.4 & 6 × 9″ PDF editions for phones, e-readers, and print.",
+    "subtitle": "Public-domain books rebuilt from original page scans into clean, proofread EPUB 3.4, Kindle MOBI & 6 × 9″ PDF editions for phones, e-readers, and print.",
     "editor": "Daniel Stout II",
     "githubUser": "djstout",
     "archiveOrgSearch": "https://archive.org/search?query=contributor%3A%22Daniel+Stout+II%22"
@@ -43,6 +43,10 @@
         "url": "https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf",
         "size": "1.7 MB",
         "pages": 547
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.mobi",
+        "size": "2.1 MB"
       },
       "archiveUrl": "https://archive.org/details/process-and-reality-1929-readers-edition",
       "githubUrl": "https://github.com/djstout/process-and-reality",
@@ -85,6 +89,10 @@
         "size": "2.3 MB",
         "pages": 733
       },
+      "mobi": {
+        "url": "https://github.com/djstout/mysticism/releases/latest/download/Mysticism.mobi",
+        "size": "2.8 MB"
+      },
       "archiveUrl": "https://archive.org/details/mysticism-1930-readers-edition",
       "githubUrl": "https://github.com/djstout/mysticism",
       "originalScanUrl": "https://archive.org/details/mysticism0000evel_s2q6",
@@ -125,6 +133,10 @@
         "url": "https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.pdf",
         "size": "6.0 MB",
         "pages": 346
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-hidden-life-in-freemasonry/releases/latest/download/The.Hidden.Life.in.Freemasonry.mobi",
+        "size": "6.6 MB"
       },
       "archiveUrl": "https://archive.org/details/the-hidden-life-in-freemasonry-1926-readers-edition",
       "githubUrl": "https://github.com/djstout/the-hidden-life-in-freemasonry",
@@ -167,6 +179,10 @@
         "size": "2.4 MB",
         "pages": 394
       },
+      "mobi": {
+        "url": "https://github.com/djstout/tertium-organum/releases/latest/download/Tertium.Organum.mobi",
+        "size": "2.0 MB"
+      },
       "archiveUrl": "https://archive.org/details/tertium-organum-1922-readers-edition",
       "githubUrl": "https://github.com/djstout/tertium-organum",
       "originalScanUrl": "https://archive.org/details/tertiumorganumth0000pdou_o0p8",
@@ -207,6 +223,10 @@
         "url": "https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf",
         "size": "2.3 MB",
         "pages": 200
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.mobi",
+        "size": "2.1 MB"
       },
       "archiveUrl": "https://archive.org/details/an-experiment-with-time-1929-readers-edition",
       "githubUrl": "https://github.com/djstout/an-experiment-with-time",
@@ -249,6 +269,10 @@
         "size": "3.6 MB",
         "pages": 397
       },
+      "mobi": {
+        "url": "https://github.com/djstout/the-projection-of-the-astral-body/releases/latest/download/The.Projection.of.the.Astral.Body.mobi",
+        "size": "5.2 MB"
+      },
       "archiveUrl": "https://archive.org/details/projection-of-the-astral-body-1929-readers-edition",
       "githubUrl": "https://github.com/djstout/the-projection-of-the-astral-body",
       "originalScanUrl": "https://archive.org/details/1929MuldoonCarringtonTheProjectionOfTheAstralBody",
@@ -289,6 +313,10 @@
         "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.pdf",
         "size": "24 MB",
         "pages": 1677
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.mobi",
+        "size": "20.6 MB"
       },
       "extra": {
         "label": "GEDCOM Tree",
@@ -336,6 +364,10 @@
         "size": "2.4 MB",
         "pages": 476
       },
+      "mobi": {
+        "url": "https://github.com/djstout/cosmic-consciousness/releases/latest/download/Cosmic.Consciousness.mobi",
+        "size": "2.8 MB"
+      },
       "archiveUrl": "https://archive.org/details/cosmic-consciousness-1905-readers-edition",
       "githubUrl": "https://github.com/djstout/cosmic-consciousness",
       "originalScanUrl": "https://archive.org/details/cosmicconsciousn01buck",
@@ -376,6 +408,10 @@
         "url": "https://github.com/djstout/the-idea-of-the-holy/releases/latest/download/The.Idea.of.the.Holy.pdf",
         "size": "1.0 MB",
         "pages": 286
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-idea-of-the-holy/releases/latest/download/The.Idea.of.the.Holy.mobi",
+        "size": "1.3 MB"
       },
       "githubUrl": "https://github.com/djstout/the-idea-of-the-holy",
       "archiveUrl": "https://archive.org/details/the-idea-of-the-holy-1923-anamnesis-edition",
@@ -420,6 +456,10 @@
         "size": "1.1 MB",
         "pages": 259
       },
+      "mobi": {
+        "url": "https://github.com/djstout/matter-and-memory/releases/latest/download/Matter.and.Memory.mobi",
+        "size": "1.4 MB"
+      },
       "githubUrl": "https://github.com/djstout/matter-and-memory",
       "archiveUrl": "https://archive.org/details/matter-and-memory-1911-anamnesis-edition"
     },
@@ -460,6 +500,10 @@
         "url": "https://github.com/djstout/thirty-years-of-psychical-research/releases/latest/download/Thirty.Years.of.Psychical.Research.pdf",
         "size": "7.5 MB",
         "pages": 812
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/thirty-years-of-psychical-research/releases/latest/download/Thirty.Years.of.Psychical.Research.mobi",
+        "size": "10.0 MB"
       },
       "githubUrl": "https://github.com/djstout/thirty-years-of-psychical-research",
       "archiveUrl": "https://archive.org/details/thirty-years-of-psychical-research-1923-anamnesis-edition"
@@ -502,6 +546,10 @@
         "size": "2.4 MB",
         "pages": 814
       },
+      "mobi": {
+        "url": "https://github.com/djstout/space-time-and-deity/releases/latest/download/Space.Time.and.Deity.mobi",
+        "size": "2.8 MB"
+      },
       "githubUrl": "https://github.com/djstout/space-time-and-deity",
       "archiveUrl": "https://archive.org/details/space-time-and-deity-1920-anamnesis-edition"
     },
@@ -542,6 +590,10 @@
         "url": "https://github.com/djstout/emergent-evolution/releases/latest/download/Emergent.Evolution.pdf",
         "size": "1.1 MB",
         "pages": 255
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/emergent-evolution/releases/latest/download/Emergent.Evolution.mobi",
+        "size": "1.4 MB"
       },
       "githubUrl": "https://github.com/djstout/emergent-evolution",
       "archiveUrl": "https://archive.org/details/emergent-evolution-1923-anamnesis-edition"
@@ -584,6 +636,10 @@
         "size": "1.8 MB",
         "pages": 628
       },
+      "mobi": {
+        "url": "https://github.com/djstout/the-mind-and-its-place-in-nature/releases/latest/download/The.Mind.and.Its.Place.in.Nature.mobi",
+        "size": "2.2 MB"
+      },
       "githubUrl": "https://github.com/djstout/the-mind-and-its-place-in-nature",
       "archiveUrl": "https://archive.org/details/the-mind-and-its-place-in-nature-1925-anamnesis-edition"
     },
@@ -625,6 +681,10 @@
         "size": "0.4 MB",
         "pages": 78
       },
+      "mobi": {
+        "url": "https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.mobi",
+        "size": "0.7 MB"
+      },
       "githubUrl": "https://github.com/djstout/religion-in-the-making"
     },
     {
@@ -664,6 +724,10 @@
         "url": "https://github.com/djstout/mind-energy/releases/latest/download/Mind-Energy.pdf",
         "size": "0.7 MB",
         "pages": 185
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/mind-energy/releases/latest/download/Mind-Energy.mobi",
+        "size": "0.9 MB"
       },
       "githubUrl": "https://github.com/djstout/mind-energy"
     },
@@ -705,6 +769,10 @@
         "size": "1.0 MB",
         "pages": 351
       },
+      "mobi": {
+        "url": "https://github.com/djstout/the-nature-of-existence/releases/latest/download/The.Nature.of.Existence.mobi",
+        "size": "1.3 MB"
+      },
       "githubUrl": "https://github.com/djstout/the-nature-of-existence"
     },
     {
@@ -744,6 +812,10 @@
         "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf",
         "size": "4.4 MB",
         "pages": 349
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.mobi",
+        "size": "5.3 MB"
       },
       "githubUrl": "https://github.com/djstout/from-the-unconscious-to-the-conscious"
     },
@@ -785,6 +857,10 @@
         "size": "1.3 MB",
         "pages": 373
       },
+      "mobi": {
+        "url": "https://github.com/djstout/holism-and-evolution/releases/latest/download/Holism.and.Evolution.mobi",
+        "size": "1.5 MB"
+      },
       "githubUrl": "https://github.com/djstout/holism-and-evolution"
     },
     {
@@ -824,6 +900,10 @@
         "url": "https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf",
         "size": "8.5 MB",
         "pages": 1999
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.mobi",
+        "size": "10.4 MB"
       },
       "githubUrl": "https://github.com/djstout/human-personality"
     },
@@ -865,6 +945,10 @@
         "size": "8.6 MB",
         "pages": 1794
       },
+      "mobi": {
+        "url": "https://github.com/djstout/phantasms-of-the-living/releases/latest/download/Phantasms.of.the.Living.mobi",
+        "size": "10.9 MB"
+      },
       "githubUrl": "https://github.com/djstout/phantasms-of-the-living"
     },
     {
@@ -905,6 +989,10 @@
         "size": "2.7 MB",
         "pages": 819
       },
+      "mobi": {
+        "url": "https://github.com/djstout/modern-spiritualism/releases/latest/download/Modern.Spiritualism.mobi",
+        "size": "3.3 MB"
+      },
       "githubUrl": "https://github.com/djstout/modern-spiritualism"
     },
     {
@@ -944,6 +1032,10 @@
         "url": "https://github.com/djstout/life-mind-and-spirit/releases/latest/download/Life.Mind.and.Spirit.pdf",
         "size": "1.0 MB",
         "pages": 264
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/life-mind-and-spirit/releases/latest/download/Life.Mind.and.Spirit.mobi",
+        "size": "1.3 MB"
       },
       "githubUrl": "https://github.com/djstout/life-mind-and-spirit"
     },
