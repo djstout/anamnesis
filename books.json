@@ -868,10 +868,10 @@
       "githubUrl": "https://github.com/djstout/phantasms-of-the-living"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from six free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same printing), with every disagreement checked on the scan; the index set from a reading of its columns, its garbled entries from the scan; the book's misprints corrected and listed.",
       "slug": "modern-spiritualism",
       "title": "Modern Spiritualism",
       "subtitle": "A History and a Criticism",
@@ -885,16 +885,33 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1902, so in the public domain in the United States. Podmore died in 1910, so it is in the public domain too in life-plus-70 countries.",
       "summary": "The classic critical history of spiritualism, from the mesmerists and Swedenborg through the Fox sisters, Home and the physical mediums to Mrs. Piper, by the Society for Psychical Research's most skeptical founder.",
-      "why": "Being rebuilt from the two-volume first edition, which survives only as scans.",
-      "originalScanUrl": "https://archive.org/details/in.ernet.dli.2015.128266",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans of its two volumes with their raw OCR. This edition rebuilds both volumes of the 1902 first edition as one book, with its twelve hundred footnotes and its index linked.",
+      "originalScanUrl": "https://archive.org/details/modernspirituali01podmiala",
       "originalScanLabel": "1902 Scan, Volume I (Archive.org)",
-      "cover": "covers/modern-spiritualism.jpg"
+      "cover": "covers/modern-spiritualism.jpg",
+      "highlights": [
+        "Both volumes of the 1902 first edition as one book: Books I–IV and their 35 chapters",
+        "All 1,252 footnotes linked both ways, each giving its printed page",
+        "The index with all 1,936 page references linked to either volume",
+        "The two accounts printed side by side on pp. ii. 234–5 set one after the other",
+        "Slant-recovered italics, and the 1902 page numbers kept by volume (i. 185, ii. 143)"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/modern-spiritualism/releases/latest/download/Modern.Spiritualism.epub",
+        "size": "1.2 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/modern-spiritualism/releases/latest/download/Modern.Spiritualism.pdf",
+        "size": "2.7 MB",
+        "pages": 819
+      },
+      "githubUrl": "https://github.com/djstout/modern-spiritualism"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same sheets), with every disagreement checked on the scan; the index read against the scan entry by entry; the book's two misprints corrected and listed.",
       "slug": "life-mind-and-spirit",
       "title": "Life, Mind, and Spirit",
       "subtitle": "Being the Second Course of the Gifford Lectures Delivered in the University of St. Andrews in the Year 1923",
@@ -908,10 +925,27 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1926, so in the public domain in the United States. C. Lloyd Morgan died in 1936, so it is in the public domain too in life-plus-70 countries.",
       "summary": "The sequel to Emergent Evolution: Morgan's second course of Gifford Lectures carries emergence up through life and mind to spirit and God, as the directive Activity within the whole evolutionary advance.",
-      "why": "Being rebuilt from the 1926 first edition, to stand beside our Emergent Evolution.",
-      "originalScanUrl": "https://archive.org/details/lifemindspirit0000cllo",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans, whose OCR loses the italics, garbles the old-style figures and Greek letters, and scatters the diagrams. This edition rebuilds the 1926 first edition from the scan, to stand beside our Emergent Evolution.",
+      "originalScanUrl": "https://archive.org/details/lifemindspirit0000unse",
       "originalScanLabel": "1926 Scan (Archive.org)",
-      "cover": "covers/life-mind-and-spirit.jpg"
+      "cover": "covers/life-mind-and-spirit.jpg",
+      "highlights": [
+        "The ten lectures and their fifty numbered sections, every section reference linked",
+        "The Contents listing every section with its page, as printed",
+        "The diagrams set as type or cleaned from the scan, each described for screen readers",
+        "The index with all 457 page references linked",
+        "Slant-recovered italics, and the 1926 page numbers kept"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/life-mind-and-spirit/releases/latest/download/Life.Mind.and.Spirit.epub",
+        "size": "0.8 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/life-mind-and-spirit/releases/latest/download/Life.Mind.and.Spirit.pdf",
+        "size": "1.0 MB",
+        "pages": 264
+      },
+      "githubUrl": "https://github.com/djstout/life-mind-and-spirit"
     },
     {
       "status": "in-progress",
