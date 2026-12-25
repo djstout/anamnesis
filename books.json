@@ -1173,27 +1173,47 @@
       "githubUrl": "https://github.com/djstout/function-of-reason"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies printed from the same plates), with every disagreement checked on the scan. Every displayed equation written out by hand from the scan and set as type; nine misprints corrected and listed.",
       "slug": "scientific-thought",
       "title": "Scientific Thought",
-      "subtitle": "",
       "author": "C. D. Broad",
       "authorSort": "Broad, C. D.",
       "contributors": "First edition (1923)",
       "year": 1923,
-      "originalEdition": "First Edition (London: Kegan Paul, Trench, Trubner & Co.; New York: Harcourt, Brace & Company, 1923)",
+      "originalEdition": "First Edition (New York: Harcourt, Brace & Company; London: Kegan Paul, Trench, Trubner & Co., 1923)",
       "category": "Esoteric & Philosophy",
       "rightsShort": "U.S. Public Domain",
       "rightsScope": "us",
       "rightsDetail": "Published in 1923, so in the public domain in the United States since January 1, 2019. C. D. Broad died in 1971, so the book remains in copyright in the UK, the EU and other life-plus-70 countries until the end of 2041.",
-      "summary": "Broad's philosophical analysis of the basic concepts of science in the light of relativity: points and instants, space and time, motion and matter, and how they are built from sensation.",
-      "why": "Being rebuilt from the 1923 first edition, to stand beside our The Mind and Its Place in Nature.",
+      "summary": "Broad's clear and witty critique of the concepts of physics: space, time, motion and matter, extensive abstraction and the special and general theories of relativity, then their basis in sensation and perception, with his theory of sensa and the specious present.",
+      "why": "The book is public domain in the United States but has no good e-book: only scans with raw OCR, which garbles the equations of the relativity chapters and Broad's subscripted observers and sensa, drops the diagrams and keeps no italics. This edition rebuilds the 1923 first edition from a scan, with the mathematics set as type, the figures, and the index linked.",
       "originalScanUrl": "https://archive.org/details/scientificthough00broauoft",
       "originalScanLabel": "1923 Scan (Archive.org)",
-      "cover": "covers/scientific-thought.jpg"
+      "cover": "covers/scientific-thought.jpg",
+      "highlights": [
+        "The whole 1923 first edition: the dedication, Preface, Introduction, Parts I and II with their Lewis Carroll and Virgil mottoes, Chapters I\u2013XIII and the index",
+        "Every displayed equation set as type with real fractions and roots, numbered as printed, and read aloud from a plain version",
+        "All twenty-six figures from the scan, described for screen readers",
+        "The index with all 634 page numbers linked, the footnotes linked, and slant-recovered italics",
+        "The 1923 page numbers kept"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.epub",
+        "size": "2.3 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.pdf",
+        "size": "3.0 MB",
+        "pages": 535
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.mobi",
+        "size": "2.5 MB"
+      },
+      "githubUrl": "https://github.com/djstout/scientific-thought"
     },
     {
       "status": "in-progress",
