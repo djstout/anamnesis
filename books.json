@@ -1084,10 +1084,10 @@
       "githubUrl": "https://github.com/djstout/philosophy-of-plotinus"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of the scans of both series), with every disagreement, the Supplementary Essay's mathematics and the Greek checked on the scan. The book's thirteen obvious misprints corrected, all listed.",
       "slug": "the-world-and-the-individual",
       "title": "The World and the Individual",
       "subtitle": "Gifford Lectures Delivered before the University of Aberdeen",
@@ -1101,10 +1101,32 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1900\u20131901, so in the public domain in the United States. Royce died in 1916, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Royce's Gifford Lectures, the major American statement of absolute idealism: the four historical conceptions of being, and then nature, man and the moral order in a world whose meaning is the life of individual selves.",
-      "why": "Being rebuilt from the first edition of both series, which survive only as scans.",
-      "originalScanUrl": "https://archive.org/details/worldindividualg01roycuoft",
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks or Faded Page: there are only scans of its two series with raw OCR, which garbles the Supplementary Essay's mathematics. This edition rebuilds both series as one book, with the mathematics set again from the scan and the notes and Index linked.",
+      "originalScanUrl": "https://archive.org/details/theworldandthein01roycuoft",
       "originalScanLabel": "1900 Scan, First Series (Archive.org)",
-      "cover": "covers/the-world-and-the-individual.jpg"
+      "cover": "covers/the-world-and-the-individual.jpg",
+      "highlights": [
+        "Both series in one book: the twenty lectures, both Prefaces and the Supplementary Essay on the One, the Many and the Infinite",
+        "The Essay's mathematics, garbled by every OCR, set again from the scan: f(n), N\u2032, N\u2033, F\u2081, F\u2082 and Royce's fractions",
+        "All 102 footnotes with two-way pop-up links",
+        "The Index of both series with all 2,557 page numbers linked into the right series, and authors' names in italic as printed",
+        "Slant-recovered italics checked by eye, and page anchors labelled as the Index cites them (i.185, ii.143)"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.epub",
+        "size": "1.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.pdf",
+        "size": "2.4 MB",
+        "pages": 845
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.mobi",
+        "size": "2.8 MB"
+      },
+      "archiveUrl": "https://archive.org/details/world-and-the-individual-1900-anamnesis-edition",
+      "githubUrl": "https://github.com/djstout/world-and-the-individual"
     },
     {
       "status": "published",
