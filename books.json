@@ -1040,16 +1040,16 @@
       "githubUrl": "https://github.com/djstout/life-mind-and-spirit"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of three copies of each volume from the same plates), with every disagreement, every Greek passage and every footnote mark checked on the scan. The book's few obvious misprints corrected, all listed.",
       "slug": "the-philosophy-of-plotinus",
       "title": "The Philosophy of Plotinus",
       "subtitle": "The Gifford Lectures at St. Andrews, 1917–1918",
       "author": "W. R. Inge",
       "authorSort": "Inge, William Ralph",
-      "contributors": "First edition, in two volumes (1918)",
+      "contributors": "Both volumes of the first edition (1918)",
       "year": 1918,
       "originalEdition": "First Edition (London: Longmans, Green, and Co., 1918)",
       "category": "Esoteric & Philosophy",
@@ -1057,10 +1057,31 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1918, so in the public domain in the United States. Inge died in 1954, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Dean Inge's Gifford Lectures on Plotinus, the source of Western mysticism: the One, Spirit and Soul, the ascent of the soul, and what Neoplatonism means for Christian thought and for the modern mind.",
-      "why": "Being rebuilt from the two-volume first edition, which survives only as scans.",
-      "originalScanUrl": "https://archive.org/details/cu31924103069773",
-      "originalScanLabel": "1918 Scan (Archive.org)",
-      "cover": "covers/the-philosophy-of-plotinus.jpg"
+      "why": "The book is public domain but is not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans of its two volumes with raw OCR, which garbles all of its Greek. This edition rebuilds both volumes as one book, with the Greek restored and the footnotes, both Syllabuses, both indexes and the Addenda linked.",
+      "originalScanUrl": "https://archive.org/details/philosophyofplot01inge",
+      "originalScanLabel": "1918 Volume I Scan (Archive.org)",
+      "cover": "covers/the-philosophy-of-plotinus.jpg",
+      "highlights": [
+        "Both 1918 volumes in one book: the Dedication and Preface, both Syllabuses, the twenty-two lectures, the Addenda and both indexes",
+        "Every lecture's side headings in the Contents, each linked to its page",
+        "All 999 footnotes with two-way pop-up links, each giving its printed page",
+        "The Greek, garbled by every OCR, set again from the scan with accents and breathings",
+        "Both indexes with all 1,690 page numbers linked into the right volume, the 26 Addenda linked to their pages, slant-recovered italics, and page anchors labelled as the indexes cite them (i.185, ii.143)"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.epub",
+        "size": "0.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.pdf",
+        "size": "1.8 MB",
+        "pages": 555
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.mobi",
+        "size": "2.3 MB"
+      },
+      "githubUrl": "https://github.com/djstout/philosophy-of-plotinus"
     },
     {
       "status": "in-progress",
