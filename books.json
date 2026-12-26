@@ -1443,10 +1443,10 @@
       "githubUrl": "https://github.com/djstout/tibetan-book-of-the-dead"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-26",
+      "accuracy": "Settled from six free readings of each page (Internet Archive OCR and Apple Vision of three copies of the 1925 first edition), with every disagreement and every note mark checked on the scan. Words the press ran together parted, and quotation marks checked against the scan. The index read from the scan by eye. The book's obvious misprints corrected, all listed.",
       "slug": "experience-and-nature",
       "title": "Experience and Nature",
       "subtitle": "",
@@ -1460,8 +1460,30 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1925, so in the public domain in the United States since January 1, 2021. Dewey died in 1952, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Dewey's metaphysics of experience: nature, mind, communication, art and value, and philosophy's method of starting from things as they are lived.",
-      "why": "Being rebuilt from the 1925 first edition, not the 1929 revision.",
-      "cover": "covers/experience-and-nature.jpg"
+      "why": "The 1925 Experience and Nature is not on Project Gutenberg, Standard Ebooks or Faded Page; the only free copies are scans with raw OCR. This edition rebuilds the first edition, before Dewey's 1929 revision, with its notes, italics and full index.",
+      "cover": "covers/experience-and-nature.jpg",
+      "originalScanUrl": "https://archive.org/details/experiencenature00dewe_0",
+      "originalScanLabel": "1925 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1925 first edition: the Paul Carus Foundation note and all ten chapters, before the 1929 revision",
+        "All 22 footnotes with two-way pop-up links, each giving its printed page",
+        "The italics recovered from the scan, and the book's misprints corrected and listed",
+        "The full index of 198 entries, every page number a link, and the 1925 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/experience-and-nature/releases/latest/download/Experience.and.Nature.epub",
+        "size": "0.7 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/experience-and-nature/releases/latest/download/Experience.and.Nature.pdf",
+        "size": "1.1 MB",
+        "pages": 367
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/experience-and-nature/releases/latest/download/Experience.and.Nature.mobi",
+        "size": "1.4 MB"
+      },
+      "githubUrl": "https://github.com/djstout/experience-and-nature"
     }
   ]
 }
