@@ -1216,16 +1216,16 @@
       "githubUrl": "https://github.com/djstout/scientific-thought"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-25",
+      "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of each volume's scan, with one or two further copies of Volumes I\u2013IV), with every disagreement checked on the scan itself; Volume IV's missing leaf set from a second copy. The book's few obvious misprints corrected, all listed.",
       "slug": "the-enneads",
       "title": "The Enneads",
-      "subtitle": "",
+      "subtitle": "Translated by Stephen MacKenna",
       "author": "Plotinus",
       "authorSort": "Plotinus",
-      "contributors": "Translated by Stephen MacKenna (1917\u20131930)",
+      "contributors": "All five volumes of the first edition of MacKenna's translation (1917\u20131930), the last with B. S. Page",
       "year": 1917,
       "originalEdition": "First Edition of the Translation (London: Philip Lee Warner, Publisher to the Medici Society, 1917\u20131930), five volumes",
       "category": "Esoteric & Philosophy",
@@ -1233,8 +1233,31 @@
       "rightsScope": "us",
       "rightsDetail": "Published 1917\u20131930, so in the public domain in the United States. MacKenna died in 1934, so his own four volumes are in the public domain in life-plus-70 countries too; the fifth (1930) was finished with B. S. Page and is U.S.-only.",
       "summary": "The whole of Plotinus in Stephen MacKenna's translation, the one that made the Enneads an English classic: the One, Intellect and Soul, beauty, evil, providence, and the return of the soul to its source.",
-      "why": "Being rebuilt from the five volumes of the first edition, to stand beside our Inge, The Philosophy of Plotinus.",
-      "cover": "covers/the-enneads.jpg"
+      "why": "MacKenna's translation is not on Project Gutenberg or Standard Ebooks, and the free copies that circulate are of the 1956 revised one-volume text, without the first edition's explanatory matter or page numbers. This edition rebuilds all five original volumes from scans as one book, to stand beside our Inge, The Philosophy of Plotinus.",
+      "cover": "covers/the-enneads.jpg",
+      "githubUrl": "https://github.com/djstout/the-enneads",
+      "epub": {
+        "size": "1.1 MB",
+        "url": "https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.epub"
+      },
+      "pdf": {
+        "pages": 1041,
+        "size": "2.3 MB",
+        "url": "https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.pdf"
+      },
+      "mobi": {
+        "size": "2.8 MB",
+        "url": "https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.mobi"
+      },
+      "originalScanLabel": "1917 Volume I Scan (Archive.org)",
+      "originalScanUrl": "https://archive.org/details/plotinusethicalt0001step",
+      "highlights": [
+        "All five volumes of the first edition in one book: Porphyry's Life of Plotinus and all six Enneads, fifty-four tractates",
+        "Every tractate in the Contents, with its 668 numbered sections kept as headings",
+        "MacKenna's Bibliography and Explanatory Matter, the Preller-Ritter extracts forming a conspectus of the Plotinian system, and the Note on the Order of the Tractates with its tables",
+        "Each volume's title page and MacKenna's Irish dedication, and slant-recovered italics checked by eye",
+        "The printed page numbers of every volume (i.46, v.120), for citing and for \"go to page\""
+      ]
     },
     {
       "status": "in-progress",
