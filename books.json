@@ -1304,10 +1304,10 @@
       "githubUrl": "https://github.com/djstout/critique-of-pure-reason"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-26",
+      "accuracy": "Settled from several free readings of each page (Internet Archive OCR, Apple Vision and Tesseract of Volume I's one scan; Internet Archive OCR and Apple Vision of three copies of Volume II), with every disagreement and every note mark checked on the scan. The book's few obvious misprints corrected and letters lost in the print supplied, all listed.",
       "slug": "the-phenomenology-of-mind",
       "title": "The Phenomenology of Mind",
       "subtitle": "",
@@ -1321,8 +1321,31 @@
       "rightsScope": "worldwide",
       "rightsDetail": "Published in 1910, so in the public domain in the United States. Baillie died in 1940, so it is in the public domain too in life-plus-70 countries.",
       "summary": "Hegel's account of mind rising from sense-certainty through self-consciousness, reason, spirit and religion to absolute knowledge, in the first English translation.",
-      "why": "Being rebuilt from the 1910 first edition, both volumes in one.",
-      "cover": "covers/the-phenomenology-of-mind.jpg"
+      "why": "Baillie's translation is not on Project Gutenberg or Standard Ebooks, and Wikisource's transcription is incomplete; the only free copies are scans with raw OCR. This edition rebuilds both volumes of the 1910 first edition as one book, keeping Baillie's summaries and notes.",
+      "cover": "covers/the-phenomenology-of-mind.jpg",
+      "originalScanUrl": "https://archive.org/details/cu31924097557171",
+      "originalScanLabel": "1910 Scan, Vol. I (Archive.org)",
+      "highlights": [
+        "The whole 1910 translation in one book: Baillie's Translator's Introduction, Hegel's Preface and Introduction, and (AA) Reason through (DD) Absolute Knowledge",
+        "Baillie's bracketed summaries kept at the head of the sections they introduce",
+        "All 219 footnotes, Baillie's and Hegel's, with two-way pop-up links, each giving its printed page",
+        "Every heading in the Contents, down to the lettered sections, and the 1910 page numbers (continuous across both volumes) for \"go to page\"",
+        "The italics recovered from the slant of each word on the scan"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/phenomenology-of-mind/releases/latest/download/The.Phenomenology.of.Mind.epub",
+        "size": "0.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/phenomenology-of-mind/releases/latest/download/The.Phenomenology.of.Mind.pdf",
+        "size": "1.8 MB",
+        "pages": 666
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/phenomenology-of-mind/releases/latest/download/The.Phenomenology.of.Mind.mobi",
+        "size": "2.2 MB"
+      },
+      "githubUrl": "https://github.com/djstout/phenomenology-of-mind"
     },
     {
       "status": "in-progress",
