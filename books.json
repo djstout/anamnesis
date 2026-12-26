@@ -685,6 +685,7 @@
         "url": "https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.mobi",
         "size": "0.7 MB"
       },
+      "archiveUrl": "https://archive.org/details/religion-in-the-making-1926-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/religion-in-the-making"
     },
     {
@@ -729,6 +730,7 @@
         "url": "https://github.com/djstout/mind-energy/releases/latest/download/Mind-Energy.mobi",
         "size": "0.9 MB"
       },
+      "archiveUrl": "https://archive.org/details/mind-energy-1920-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/mind-energy"
     },
     {
@@ -773,12 +775,13 @@
         "url": "https://github.com/djstout/the-nature-of-existence/releases/latest/download/The.Nature.of.Existence.mobi",
         "size": "1.3 MB"
       },
+      "archiveUrl": "https://archive.org/details/the-nature-of-existence-1921-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/the-nature-of-existence"
     },
     {
       "status": "published",
-      "edition": "1.0",
-      "releaseDate": "2026-12-24",
+      "edition": "1.1",
+      "releaseDate": "2026-12-26",
       "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies), with every disagreement checked on the scan; the book's obvious misprints corrected and listed.",
       "slug": "from-the-unconscious-to-the-conscious",
       "title": "From the Unconscious to the Conscious",
@@ -811,12 +814,13 @@
       "pdf": {
         "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf",
         "size": "4.4 MB",
-        "pages": 349
+        "pages": 346
       },
       "mobi": {
         "url": "https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.mobi",
         "size": "5.3 MB"
       },
+      "archiveUrl": "https://archive.org/details/from-the-unconscious-to-the-conscious-1921-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/from-the-unconscious-to-the-conscious"
     },
     {
@@ -861,6 +865,7 @@
         "url": "https://github.com/djstout/holism-and-evolution/releases/latest/download/Holism.and.Evolution.mobi",
         "size": "1.5 MB"
       },
+      "archiveUrl": "https://archive.org/details/holism-and-evolution-1926-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/holism-and-evolution"
     },
     {
@@ -905,6 +910,7 @@
         "url": "https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.mobi",
         "size": "10.4 MB"
       },
+      "archiveUrl": "https://archive.org/details/human-personality-1903-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/human-personality"
     },
     {
@@ -949,6 +955,7 @@
         "url": "https://github.com/djstout/phantasms-of-the-living/releases/latest/download/Phantasms.of.the.Living.mobi",
         "size": "10.9 MB"
       },
+      "archiveUrl": "https://archive.org/details/phantasms-of-the-living-1886-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/phantasms-of-the-living"
     },
     {
@@ -987,7 +994,7 @@
       "pdf": {
         "url": "https://github.com/djstout/modern-spiritualism/releases/latest/download/Modern.Spiritualism.pdf",
         "size": "2.7 MB",
-        "pages": 819
+        "pages": 820
       },
       "mobi": {
         "url": "https://github.com/djstout/modern-spiritualism/releases/latest/download/Modern.Spiritualism.mobi",
@@ -1261,7 +1268,7 @@
     },
     {
       "status": "published",
-      "edition": "1.0",
+      "edition": "1.1",
       "releaseDate": "2026-12-26",
       "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of two copies of the 1929 impression), with every disagreement, every note mark and the whole index checked on the scan. The book's few obvious misprints corrected, all listed.",
       "slug": "critique-of-pure-reason",
@@ -1295,7 +1302,7 @@
       "pdf": {
         "url": "https://github.com/djstout/critique-of-pure-reason/releases/latest/download/Critique.of.Pure.Reason.pdf",
         "size": "2.5 MB",
-        "pages": 756
+        "pages": 746
       },
       "mobi": {
         "url": "https://github.com/djstout/critique-of-pure-reason/releases/latest/download/Critique.of.Pure.Reason.mobi",
@@ -1305,7 +1312,7 @@
     },
     {
       "status": "published",
-      "edition": "1.0",
+      "edition": "1.1",
       "releaseDate": "2026-12-26",
       "accuracy": "Settled from several free readings of each page (Internet Archive OCR, Apple Vision and Tesseract of Volume I's one scan; Internet Archive OCR and Apple Vision of three copies of Volume II), with every disagreement and every note mark checked on the scan. The book's few obvious misprints corrected and letters lost in the print supplied, all listed.",
       "slug": "the-phenomenology-of-mind",
