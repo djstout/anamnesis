@@ -1355,10 +1355,10 @@
       "githubUrl": "https://github.com/djstout/phenomenology-of-mind"
     },
     {
-      "status": "in-progress",
-      "edition": "In Progress",
-      "releaseDate": "",
-      "accuracy": "Currently in preparation.",
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-26",
+      "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of the 1923 first impression and of two later impressions from the same plates), with every disagreement and every note mark checked on the scan. The index read by seven readings of each line and checked against the scan. The book's few obvious misprints corrected, all listed.",
       "slug": "psychological-types",
       "title": "Psychological Types",
       "subtitle": "or The Psychology of Individuation",
@@ -1372,8 +1372,31 @@
       "rightsScope": "us",
       "rightsDetail": "Published in 1923, so in the public domain in the United States since January 1, 2019. Jung died in 1961, so the book remains in copyright in life-plus-70 countries.",
       "summary": "Jung's study of introversion and extraversion and the four functions, worked out through the history of thought, with his definitions of the terms of analytical psychology.",
-      "why": "Being rebuilt from the 1923 first edition in English.",
-      "cover": "covers/psychological-types.jpg"
+      "why": "Psychological Types is not on Project Gutenberg, Standard Ebooks or Faded Page; the only free copies are scans with raw OCR. This edition rebuilds Baynes's 1923 translation from the first impression, with its notes, italics, Definitions and full index.",
+      "cover": "covers/psychological-types.jpg",
+      "originalScanUrl": "https://archive.org/details/psychological_types",
+      "originalScanLabel": "1923 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1923 translation: Baynes's Translator's Preface, the Foreword and Introduction, Chapters I\u2013XI and the Conclusion",
+        "The Definitions of Chapter XI with each term in bold, as in the book",
+        "All 307 footnotes with two-way pop-up links, each giving its printed page",
+        "The full index of 1,925 entries, every page number a link, and the 1923 page numbers for \"go to page\"",
+        "The italics recovered from the slant of each word on the scan"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/psychological-types/releases/latest/download/Psychological.Types.epub",
+        "size": "1.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/psychological-types/releases/latest/download/Psychological.Types.pdf",
+        "size": "2.1 MB",
+        "pages": 702
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/psychological-types/releases/latest/download/Psychological.Types.mobi",
+        "size": "2.5 MB"
+      },
+      "githubUrl": "https://github.com/djstout/psychological-types"
     },
     {
       "status": "in-progress",
