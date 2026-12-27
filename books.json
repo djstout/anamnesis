@@ -1006,6 +1006,50 @@
     {
       "status": "published",
       "edition": "1.0",
+      "releaseDate": "2026-12-27",
+      "accuracy": "Settled from readings of three scans of the 1919 edition (Internet Archive OCR, Apple Vision and Tesseract), with the disputed passages checked on the scan. The book's obvious misprints corrected and listed.",
+      "slug": "contact-with-the-other-world",
+      "title": "Contact with the Other World",
+      "subtitle": "The Latest Evidence as to Communication with the Dead",
+      "author": "James H. Hyslop",
+      "authorSort": "Hyslop, James H.",
+      "contributors": "First edition (1919)",
+      "year": 1919,
+      "originalEdition": "First Edition (New York: The Century Co., June 1919)",
+      "category": "Psychical & Time",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1919, so in the public domain in the United States. James H. Hyslop died in 1920, so it is also in the public domain in life-plus-70 countries.",
+      "summary": "The longtime head of the American Society for Psychical Research sets out his case for survival in his last book: telepathy, apparitions, the Thompson\u2013Gifford case, and sittings that claim to reach William James and Mark Twain.",
+      "why": "Not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds the 1919 book from the scan with its plates, notes, Contents and index linked.",
+      "originalScanUrl": "https://archive.org/details/contactwithother00hysl_0",
+      "originalScanLabel": "University of Illinois 1919 Scan (Archive.org)",
+      "highlights": [
+        "All four parts and 31 chapters of the 1919 first edition, with the printed Contents linked",
+        "The 14 plates of telepathy drawings and the Thompson\u2013Gifford case, from the scan",
+        "The book's index with all 846 page references linked",
+        "The seven footnotes with two-way links, and the four tables set as tables",
+        "Slant-recovered italics, and the 1919 page numbers kept for citing"
+      ],
+      "cover": "covers/contact-with-the-other-world.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.epub",
+        "size": "8.3 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.pdf",
+        "size": "5.3 MB",
+        "pages": 547
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.mobi",
+        "size": "7.9 MB"
+      },
+      "githubUrl": "https://github.com/djstout/contact-with-the-other-world"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
       "releaseDate": "2026-12-25",
       "accuracy": "Settled from free readings of each page (Internet Archive OCR and Apple Vision of three copies of the same sheets), with every disagreement checked on the scan; the index read against the scan entry by entry; the book's two misprints corrected and listed.",
       "slug": "life-mind-and-spirit",
