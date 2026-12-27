@@ -1045,6 +1045,7 @@
         "url": "https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.mobi",
         "size": "7.9 MB"
       },
+      "archiveUrl": "https://archive.org/details/contact-with-the-other-world-1919-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/contact-with-the-other-world"
     },
     {
@@ -1134,6 +1135,7 @@
         "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.mobi",
         "size": "2.3 MB"
       },
+      "archiveUrl": "https://archive.org/details/philosophy-of-plotinus-1918-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/philosophy-of-plotinus"
     },
     {
@@ -1223,6 +1225,7 @@
         "url": "https://github.com/djstout/function-of-reason/releases/latest/download/The.Function.of.Reason.mobi",
         "size": "0.7 MB"
       },
+      "archiveUrl": "https://archive.org/details/function-of-reason-1929-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/function-of-reason"
     },
     {
@@ -1266,6 +1269,7 @@
         "url": "https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.mobi",
         "size": "2.5 MB"
       },
+      "archiveUrl": "https://archive.org/details/scientific-thought-1923-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/scientific-thought"
     },
     {
@@ -1288,6 +1292,7 @@
       "summary": "The whole of Plotinus in Stephen MacKenna's translation, the one that made the Enneads an English classic: the One, Intellect and Soul, beauty, evil, providence, and the return of the soul to its source.",
       "why": "MacKenna's translation is not on Project Gutenberg or Standard Ebooks, and the free copies that circulate are of the 1956 revised one-volume text, without the first edition's explanatory matter or page numbers. This edition rebuilds all five original volumes from scans as one book, to stand beside our Inge, The Philosophy of Plotinus.",
       "cover": "covers/the-enneads.jpg",
+      "archiveUrl": "https://archive.org/details/the-enneads-1917-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/the-enneads",
       "epub": {
         "size": "1.1 MB",
@@ -1354,6 +1359,7 @@
         "url": "https://github.com/djstout/critique-of-pure-reason/releases/latest/download/Critique.of.Pure.Reason.mobi",
         "size": "2.9 MB"
       },
+      "archiveUrl": "https://archive.org/details/critique-of-pure-reason-1929-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/critique-of-pure-reason"
     },
     {
@@ -1398,6 +1404,7 @@
         "url": "https://github.com/djstout/phenomenology-of-mind/releases/latest/download/The.Phenomenology.of.Mind.mobi",
         "size": "2.2 MB"
       },
+      "archiveUrl": "https://archive.org/details/phenomenology-of-mind-1910-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/phenomenology-of-mind"
     },
     {
@@ -1442,6 +1449,7 @@
         "url": "https://github.com/djstout/psychological-types/releases/latest/download/Psychological.Types.mobi",
         "size": "2.5 MB"
       },
+      "archiveUrl": "https://archive.org/details/psychological-types-1923-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/psychological-types"
     },
     {
@@ -1486,6 +1494,7 @@
         "url": "https://github.com/djstout/tibetan-book-of-the-dead/releases/latest/download/The.Tibetan.Book.of.the.Dead.mobi",
         "size": "4.8 MB"
       },
+      "archiveUrl": "https://archive.org/details/tibetan-book-of-the-dead-1927-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/tibetan-book-of-the-dead"
     },
     {
@@ -1529,6 +1538,7 @@
         "url": "https://github.com/djstout/experience-and-nature/releases/latest/download/Experience.and.Nature.mobi",
         "size": "1.4 MB"
       },
+      "archiveUrl": "https://archive.org/details/experience-and-nature-1925-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/experience-and-nature"
     }
   ]
