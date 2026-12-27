@@ -35,6 +35,54 @@ LOCAL_COVER_SOURCES = {
 }
 
 
+# Why the library exists. The quotations are checked against our own editions; the pages are the printed ones.
+PHILOSOPHY_SECTION = """    <section id="philosophy" class="philosophy-section" aria-labelledby="philosophy-title">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-intro">
+            <h2 id="philosophy-title">Why Anamnesis</h2>
+            <p>The word is Greek for recollection. In Plato it names the idea that learning is a kind of remembering.</p>
+          </div>
+          <div class="philosophy-text">
+            <h3>The name</h3>
+            <p>In Plato’s <cite>Meno</cite>, Socrates questions an enslaved boy who has never been taught geometry, until the boy sees for himself how to double a square. Plato’s explanation is that the boy has recollected something his soul already knew. He calls this <em>anamnesis</em>.</p>
+            <p>You don’t have to accept the theory to recognise the experience. A difficult book, read slowly, can give you words for something you had half understood for years. This library is for books that do that, and for keeping them where a reader can find them.</p>
+
+            <h3>The books</h3>
+            <p>Most of these books were published in the first three decades of the twentieth century, when philosophers, psychologists and scholars of religion were still working on the same large questions: what mind is, what time is, and whether anything of a person outlasts the body. Whitehead, Bergson, Underhill and Jung are here, along with Plotinus, Kant and Hegel in English translations of the period.</p>
+            <p>So are the psychical researchers, and they did not agree with one another. Frederic Myers argued that personality survives death. Frank Podmore, who wrote <a href="#phantasms-of-the-living" data-open-book="phantasms-of-the-living"><cite>Phantasms of the Living</cite></a> with him, went on to write a <a href="#modern-spiritualism" data-open-book="modern-spiritualism">sceptical history of the mediums</a>. Publishing a book here is not an endorsement of it. It means the argument deserves to be read whole, in its author’s own words.</p>
+            <p>The one family history, <a href="#stout-and-allied-families" data-open-book="stout-and-allied-families"><cite>Stout &amp; Allied Families</cite></a>, is recollection in the everyday sense.</p>
+
+            <h3>The editions</h3>
+            <p>Many of these books could be had free only as page scans with uncorrected machine-read text, or cut down to an abridgment. A book in that state is preserved, but it is hard to read. An Anamnesis Edition names the printing it follows and keeps its notes and page numbers, so that you can read it on a phone and still cite it.</p>
+            <p>We try not to come between you and the author. The original scan is linked from every book, and the places where the printed book itself is wrong are listed, so you can check our work. If you find a mistake, report it on the book’s GitHub page.</p>
+            <p>The editions are free, and there is nothing to sign up for. Copyright differs from country to country, so each book’s notes say where it is in the public domain.</p>
+          </div>
+        </div>
+
+        <h3 class="recollection-heading">Recollection, in the library’s own books</h3>
+        <div class="recollection-grid">
+          <figure class="recollection">
+            <blockquote>… we see at once that the memory here indicated is another kind; it is a memory outside of time.</blockquote>
+            <figcaption>Plotinus, <a href="#the-enneads" data-open-book="the-enneads"><cite>The Enneads</cite></a>, IV. 3. 25</figcaption>
+          </figure>
+          <figure class="recollection">
+            <blockquote>… constrained laboriously to recall, by a process of reminiscence (which is named philosophy), the old ideas, now very much obscured.</blockquote>
+            <figcaption>Kant, describing Plato’s view of human reason, <a href="#critique-of-pure-reason" data-open-book="critique-of-pure-reason"><cite>Critique of Pure Reason</cite></a>, p.&nbsp;310</figcaption>
+          </figure>
+          <figure class="recollection">
+            <blockquote>… a recollection of something that was a familiar possession in the obscurity of feeling even before the moment of insight.</blockquote>
+            <figcaption>Rudolf Otto, <a href="#the-idea-of-the-holy" data-open-book="the-idea-of-the-holy"><cite>The Idea of the Holy</cite></a>, p.&nbsp;201</figcaption>
+          </figure>
+          <figure class="recollection">
+            <blockquote>Whenever there is consciousness there is some element of recollection. It recalls earlier phases from the dim recesses of the unconscious.</blockquote>
+            <figcaption>Alfred North Whitehead, <a href="#process-and-reality" data-open-book="process-and-reality"><cite>Process and Reality</cite></a>, p.&nbsp;370</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>"""
+
+
 def asset_ver(filename: str) -> str:
     path = ROOT / filename
     return hashlib.sha256(path.read_bytes()).hexdigest()[:8] if path.is_file() else "1"
@@ -225,6 +273,7 @@ def build_html(data: dict) -> str:
       <div class="container press-bar-inner">
         <span class="press-stats">{len(published)} Editions{upcoming_inline} · {total_pages:,} Pages · EPUB 3.4, Kindle MOBI &amp; 6×9″ PDF</span>
         <nav class="press-nav" aria-label="Primary">
+          <a href="#philosophy">Philosophy</a>
           <a href="#about">About</a>
           <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
           <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
@@ -298,6 +347,8 @@ def build_html(data: dict) -> str:
       </div>
     </section>
 {upcoming_section}
+
+{PHILOSOPHY_SECTION}
 
     <section id="about" class="about-section">
       <div class="container">

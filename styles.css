@@ -658,6 +658,77 @@ select {
   color: var(--ink-muted);
 }
 
+/* Philosophy Section */
+.philosophy-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.philosophy-text {
+  max-width: 66ch;
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+  line-height: 1.6;
+}
+
+.philosophy-text h3 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.philosophy-text h3:first-child {
+  margin-top: 0;
+}
+
+.philosophy-text p {
+  margin: 0 0 0.9rem;
+}
+
+.philosophy-text a,
+.recollection a {
+  text-decoration-color: var(--gold);
+}
+
+.philosophy-text a:hover,
+.recollection a:hover {
+  color: var(--gold);
+}
+
+.recollection-heading {
+  margin: 3rem 0 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.recollection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 3.5rem;
+  padding-top: 1.75rem;
+}
+
+.recollection {
+  margin: 0;
+}
+
+.recollection blockquote {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.24rem;
+  line-height: 1.45;
+}
+
+.recollection figcaption {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
 /* Editorial Craft / Colophon Section */
 .about-section {
   padding: 4rem 0;
@@ -1123,8 +1194,14 @@ select {
     padding: 0.25rem 0 3rem;
   }
 
+  .philosophy-section,
   .about-section {
     padding: 2.75rem 0;
+  }
+
+  .recollection-grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
   }
 
   .principles-list {
@@ -1218,5 +1295,21 @@ select {
   .action-notes {
     padding: 0.35rem 0;
     font-size: 1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .press-nav {
+    gap: 0.35rem;
+  }
+
+  .press-nav a,
+  .theme-toggle {
+    font-size: 0.7rem;
+    letter-spacing: 0;
+  }
+
+  .theme-toggle {
+    padding-left: 0.5rem;
   }
 }
