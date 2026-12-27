@@ -18,7 +18,11 @@ A fast, zero-dependency static website for GitHub Pages showcasing **Anamnesis**
    ```sh
    python3 scripts/build.py
    ```
-4. Preview locally:
+4. Check it (the deploy runs the same check and stops on any failure):
+   ```sh
+   python3 scripts/check_site.py --network
+   ```
+5. Preview locally:
    ```sh
    python3 -m http.server 8000
    ```
