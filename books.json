@@ -1540,6 +1540,50 @@
       },
       "archiveUrl": "https://archive.org/details/experience-and-nature-1925-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/experience-and-nature"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2026-12-27",
+      "accuracy": "Settled from seven free readings of three copies of the 1919 London printing (Internet Archive OCR, Apple Vision and Tesseract), with every open passage decided on the scan. Then compared with the New York edition of 1920, a separate setting of the type, and each difference in words or stops checked on the London scan.",
+      "slug": "six-theosophic-points",
+      "title": "Six Theosophic Points",
+      "subtitle": "And Other Writings",
+      "author": "Jacob B\u00f6hme",
+      "authorSort": "B\u00f6hme, Jacob",
+      "contributors": "Translated by John Rolleston Earle",
+      "year": 1919,
+      "originalEdition": "First Edition of Earle's translation (London: Constable and Company, 1919)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1919, so in the public domain in the United States. B\u00f6hme died in 1624, and library records give the translator's dates as 1864\u20131933, so it is in the public domain too in life-plus-70 countries.",
+      "summary": "Four short works by the German mystic Jacob B\u00f6hme on the origin of life, good and evil: Six Theosophic Points, Six Mystical Points, On the Earthly and Heavenly Mystery, and On the Divine Intuition.",
+      "why": "I found no edition of Earle's translation on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page; the free copies are scans with raw OCR. This edition rebuilds the 1919 first edition, with its divisional titles, notes and italics.",
+      "cover": "covers/six-theosophic-points.jpg",
+      "originalScanUrl": "https://archive.org/details/sixtheosophicpoi00bhme_0",
+      "originalScanLabel": "1919 Scan (Archive.org)",
+      "highlights": [
+        "All four works of the 1919 first edition, each with its divisional title and numbered paragraphs",
+        "The printed Contents linked to every point, text and chapter",
+        "The five footnotes with two-way pop-up links, each giving its printed page",
+        "The italics recovered from the scan, and the 1919 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/six-theosophic-points/releases/latest/download/Six.Theosophic.Points.epub",
+        "size": "0.5 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/six-theosophic-points/releases/latest/download/Six.Theosophic.Points.pdf",
+        "size": "0.6 MB",
+        "pages": 159
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/six-theosophic-points/releases/latest/download/Six.Theosophic.Points.mobi",
+        "size": "0.8 MB"
+      },
+      "githubUrl": "https://github.com/djstout/six-theosophic-points",
+      "archiveUrl": "https://archive.org/details/six-theosophic-points-1919-anamnesis-edition"
     }
   ]
 }
