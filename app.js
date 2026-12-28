@@ -79,6 +79,37 @@
   if (searchInput) searchInput.addEventListener("input", updateCatalogView);
   if (sortSelect) sortSelect.addEventListener("change", updateCatalogView);
 
+  /* Catalogue width */
+  const columns = document.getElementById("book-columns");
+  if (grid && columns) {
+    const widths = [380, 960, 1200].map(width => window.matchMedia(`(min-width: ${width}px)`));
+    const savedWidth = localStorage.getItem("anamnesis-columns");
+    let preferredWidth = /^[1-4]$/.test(savedWidth) ? savedWidth : "auto";
+
+    function updateColumns() {
+      const maximum = 1 + widths.filter(query => query.matches).length;
+      for (const option of columns.options) {
+        option.disabled = Number(option.value) > maximum;
+      }
+      columns.value = preferredWidth === "auto"
+        ? "auto"
+        : String(Math.min(Number(preferredWidth), maximum));
+      if (columns.value === "auto") {
+        delete grid.dataset.columns;
+      } else {
+        grid.dataset.columns = columns.value;
+      }
+    }
+
+    columns.addEventListener("change", () => {
+      preferredWidth = columns.value;
+      localStorage.setItem("anamnesis-columns", preferredWidth);
+      updateColumns();
+    });
+    for (const query of widths) query.addEventListener("change", updateColumns);
+    updateColumns();
+  }
+
   /* Accessible Book Detail Modal */
   const backdrop = document.getElementById("modal-backdrop");
   const closeBtn = document.getElementById("modal-close");

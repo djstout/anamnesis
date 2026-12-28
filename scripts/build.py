@@ -36,13 +36,13 @@ LOCAL_COVER_SOURCES = {
 
 
 # Why the library exists. The quotations are checked against our own editions; the pages are the printed ones.
-PHILOSOPHY_SECTION = """    <section id="philosophy" class="philosophy-section" aria-labelledby="philosophy-title">
+PHILOSOPHY_SECTION = """    <section id="philosophy" class="editorial-section philosophy-section" aria-labelledby="philosophy-title">
       <div class="container">
-        <div class="about-layout">
-          <div class="about-intro">
-            <h2 id="philosophy-title">Why Anamnesis</h2>
-            <p>The word is Greek for recollection. In Plato it names the idea that learning is a kind of remembering.</p>
-          </div>
+        <header class="editorial-heading">
+          <h2 id="philosophy-title">Why Anamnesis</h2>
+          <p>The word is Greek for recollection. In Plato it names the idea that learning is a kind of remembering.</p>
+        </header>
+        <div class="philosophy-layout">
           <div class="philosophy-text">
             <h3>The name</h3>
             <p>In Plato’s <cite>Meno</cite>, Socrates questions an enslaved boy who has never been taught geometry, until the boy sees for himself how to double a square. Plato’s explanation is that the boy has recollected something his soul already knew. He calls this <em>anamnesis</em>.</p>
@@ -52,32 +52,30 @@ PHILOSOPHY_SECTION = """    <section id="philosophy" class="philosophy-section" 
             <p>Most of these books were published in the first three decades of the twentieth century, when philosophers, psychologists and scholars of religion were still working on the same large questions: what mind is, what time is, and whether anything of a person outlasts the body. Whitehead, Bergson, Underhill and Jung are here, along with Plotinus, Kant and Hegel in English translations of the period.</p>
             <p>So are the psychical researchers, and they did not agree with one another. Frederic Myers argued that personality survives death. Frank Podmore, who wrote <a href="#phantasms-of-the-living" data-open-book="phantasms-of-the-living"><cite>Phantasms of the Living</cite></a> with him, went on to write a <a href="#modern-spiritualism" data-open-book="modern-spiritualism">sceptical history of the mediums</a>. Publishing a book here is not an endorsement of it. It means the argument deserves to be read whole, in its author’s own words.</p>
             <p>The one family history, <a href="#stout-and-allied-families" data-open-book="stout-and-allied-families"><cite>Stout &amp; Allied Families</cite></a>, is recollection in the everyday sense.</p>
-
-            <h3>The editions</h3>
-            <p>Many of these books could be had free only as page scans with uncorrected machine-read text, or cut down to an abridgment. A book in that state is preserved, but it is hard to read. An Anamnesis Edition names the printing it follows and keeps its notes and page numbers, so that you can read it on a phone and still cite it.</p>
-            <p>We try not to come between you and the author. The original scan is linked from every book, and the places where the printed book itself is wrong are listed, so you can check our work. If you find a mistake, report it on the book’s GitHub page.</p>
-            <p>The editions are free, and there is nothing to sign up for. Copyright differs from country to country, so each book’s notes say where it is in the public domain.</p>
           </div>
-        </div>
-
-        <h3 class="recollection-heading">Recollection, in the library’s own books</h3>
-        <div class="recollection-grid">
-          <figure class="recollection">
-            <blockquote>… we see at once that the memory here indicated is another kind; it is a memory outside of time.</blockquote>
-            <figcaption>Plotinus, <a href="#the-enneads" data-open-book="the-enneads"><cite>The Enneads</cite></a>, IV. 3. 25</figcaption>
-          </figure>
-          <figure class="recollection">
-            <blockquote>… constrained laboriously to recall, by a process of reminiscence (which is named philosophy), the old ideas, now very much obscured.</blockquote>
-            <figcaption>Kant, describing Plato’s view of human reason, <a href="#critique-of-pure-reason" data-open-book="critique-of-pure-reason"><cite>Critique of Pure Reason</cite></a>, p.&nbsp;310</figcaption>
-          </figure>
-          <figure class="recollection">
-            <blockquote>… a recollection of something that was a familiar possession in the obscurity of feeling even before the moment of insight.</blockquote>
-            <figcaption>Rudolf Otto, <a href="#the-idea-of-the-holy" data-open-book="the-idea-of-the-holy"><cite>The Idea of the Holy</cite></a>, p.&nbsp;201</figcaption>
-          </figure>
-          <figure class="recollection">
-            <blockquote>Whenever there is consciousness there is some element of recollection. It recalls earlier phases from the dim recesses of the unconscious.</blockquote>
-            <figcaption>Alfred North Whitehead, <a href="#process-and-reality" data-open-book="process-and-reality"><cite>Process and Reality</cite></a>, p.&nbsp;370</figcaption>
-          </figure>
+          <aside class="recollection-shelf" aria-labelledby="recollection-title">
+            <h3 id="recollection-title">Recollection in the catalogue</h3>
+            <figure class="recollection">
+              <img class="recollection-cover" src="covers/the-enneads.jpg" alt="" width="60" height="90" loading="lazy" decoding="async">
+              <blockquote>… we see at once that the memory here indicated is another kind; it is a memory outside of time.</blockquote>
+              <figcaption>Plotinus, <a href="#the-enneads" data-open-book="the-enneads"><cite>The Enneads</cite></a>, IV. 3. 25</figcaption>
+            </figure>
+            <figure class="recollection">
+              <img class="recollection-cover" src="covers/critique-of-pure-reason.jpg" alt="" width="60" height="90" loading="lazy" decoding="async">
+              <blockquote>… constrained laboriously to recall, by a process of reminiscence (which is named philosophy), the old ideas, now very much obscured.</blockquote>
+              <figcaption>Kant, describing Plato’s view of human reason, <a href="#critique-of-pure-reason" data-open-book="critique-of-pure-reason"><cite>Critique of Pure Reason</cite></a>, p.&nbsp;310</figcaption>
+            </figure>
+            <figure class="recollection">
+              <img class="recollection-cover" src="covers/the-idea-of-the-holy.jpg" alt="" width="60" height="90" loading="lazy" decoding="async">
+              <blockquote>… a recollection of something that was a familiar possession in the obscurity of feeling even before the moment of insight.</blockquote>
+              <figcaption>Rudolf Otto, <a href="#the-idea-of-the-holy" data-open-book="the-idea-of-the-holy"><cite>The Idea of the Holy</cite></a>, p.&nbsp;201</figcaption>
+            </figure>
+            <figure class="recollection">
+              <img class="recollection-cover" src="covers/process-and-reality.jpg" alt="" width="60" height="90" loading="lazy" decoding="async">
+              <blockquote>Whenever there is consciousness there is some element of recollection. It recalls earlier phases from the dim recesses of the unconscious.</blockquote>
+              <figcaption>Alfred North Whitehead, <a href="#process-and-reality" data-open-book="process-and-reality"><cite>Process and Reality</cite></a>, p.&nbsp;370</figcaption>
+            </figure>
+          </aside>
         </div>
       </div>
     </section>"""
@@ -188,27 +186,22 @@ def render_upcoming_card(book: dict) -> str:
     scan_link = ""
     if book.get("originalScanUrl"):
         scan_link = (
-            f'<a href="{esc(book["originalScanUrl"])}" target="_blank" rel="noopener">'
-            f'{esc(book.get("originalScanLabel", "Original Scan"))} ↗</a>'
+            f'<a class="action-chip" href="{esc(book["originalScanUrl"])}" target="_blank" rel="noopener">'
+            f'{esc(book.get("originalScanLabel") or "Original scan")} ↗</a>'
         )
+    cover = ""
     if book.get("cover"):
-        thumb_html = (
-            f'<div class="upcoming-cover">'
-            f'<img src="{esc(book["cover"])}" alt="Cover of {esc(book["title"])} ({esc(book["year"])} Anamnesis Edition)" width="600" height="900" loading="lazy">'
-            f"</div>"
+        cover = (
+            f'<img class="upcoming-cover" src="{esc(book["cover"])}" alt="" '
+            'width="600" height="900" loading="lazy" decoding="async">'
         )
-    else:
-        thumb_html = (
-            f'<div class="upcoming-placeholder" aria-hidden="true">'
-            f'{esc(book["title"])}'
-            f"</div>"
-        )
+    summary = f'<p class="upcoming-summary">{esc(book["summary"])}</p>' if book.get("summary") else ""
     return f"""        <article class="upcoming-card">
-          {thumb_html}
-          <div>
+          {cover}
+          <div class="upcoming-info">
             <h3>{esc(book["title"])}</h3>
             <p class="book-byline">{esc(book["author"])} · {esc(book["year"])}</p>
-            <p>{esc(book["summary"])}</p>
+            {summary}
             {scan_link}
           </div>
         </article>"""
@@ -236,9 +229,11 @@ def build_html(data: dict) -> str:
     if upcoming:
         upcoming_cards = "\n".join(render_upcoming_card(b) for b in upcoming)
         upcoming_section = f"""
-    <section id="in-preparation" class="upcoming-section">
+    <section id="in-preparation" class="editorial-section upcoming-section" aria-labelledby="upcoming-title">
       <div class="container">
-        <h2 class="upcoming-heading">In Preparation</h2>
+        <header class="editorial-heading">
+          <h2 id="upcoming-title">In Preparation</h2>
+        </header>
         <div class="upcoming-grid">
 {upcoming_cards}
         </div>
@@ -323,14 +318,24 @@ def build_html(data: dict) -> str:
               </svg>
               <input type="search" id="book-search" class="search-input" placeholder="Search title, author, year…">
             </span>
-            <label for="book-sort" class="sr-only">Sort books</label>
-            <select id="book-sort" class="sort-select">
-              <option value="featured">Featured</option>
-              <option value="year-asc">Oldest first</option>
-              <option value="year-desc">Newest first</option>
-              <option value="title">Title A–Z</option>
-              <option value="author">Author A–Z</option>
-            </select>
+            <div class="catalog-selects">
+              <label for="book-sort" class="sr-only">Sort books</label>
+              <select id="book-sort" class="sort-select">
+                <option value="featured">Featured</option>
+                <option value="year-asc">Oldest first</option>
+                <option value="year-desc">Newest first</option>
+                <option value="title">Title A–Z</option>
+                <option value="author">Author A–Z</option>
+              </select>
+              <label for="book-columns" class="sr-only">Books per row</label>
+              <select id="book-columns" class="sort-select">
+                <option value="auto">Auto width</option>
+                <option value="1">1 column</option>
+                <option value="2">2 columns</option>
+                <option value="3">3 columns</option>
+                <option value="4">4 columns</option>
+              </select>
+            </div>
           </div>
         </div>
       </div>
@@ -350,33 +355,37 @@ def build_html(data: dict) -> str:
 
 {PHILOSOPHY_SECTION}
 
-    <section id="about" class="about-section">
+    <section id="about" class="editorial-section about-section" aria-labelledby="about-title">
       <div class="container">
-        <div class="about-layout">
-          <div class="about-intro">
-            <h2>How Every Edition Is Made</h2>
+        <div class="craft-panel">
+          <header class="editorial-heading">
+            <h2 id="about-title">How Every Edition Is Made</h2>
             <p>Each volume is rebuilt non-destructively from original historical scans—preserving the printed book's typography, notes, plates, and pagination for modern readers.</p>
-          </div>
+          </header>
           <div class="principles-list">
             <div class="principle">
-              <span class="principle-num">01</span>
               <h3>Scan-Verified Proofreading</h3>
               <p>Every page is read several times over, from the main scan and from other surviving copies of the book, by independent OCR engines; the readings are compared word by word, and every place where they disagree is settled by eye against the scan. Original spellings stay intact, and the few obvious misprints corrected are listed.</p>
             </div>
             <div class="principle">
-              <span class="principle-num">02</span>
               <h3>Typography &amp; Plates Restored</h3>
               <p>Italics are recovered via glyph-slant analysis, small-print blocks by line pitch, footnotes linked bidirectionally, and plates cropped at full resolution in colour where printed.</p>
             </div>
             <div class="principle">
-              <span class="principle-num">03</span>
               <h3>Built for Real E-Readers</h3>
               <p>Every EPUB 3.4 passes W3C EPUBCheck with zero errors, includes original Roman and Arabic page anchors for citation, and adapts cleanly to phones, Kobo, Apple Books, and KOReader. A MOBI of each edition downloads straight to a Kindle from its browser.</p>
             </div>
             <div class="principle">
-              <span class="principle-num">04</span>
               <h3>Open &amp; Reproducible</h3>
               <p>Original scans remain untouched, every correction lives in open build scripts on GitHub, and finished EPUB and 6 × 9″ PDF editions are archived freely on Archive.org.</p>
+            </div>
+          </div>
+          <div class="edition-use">
+            <h3>Using the editions</h3>
+            <div class="edition-use-columns">
+              <p>Many of these books could be had free only as page scans with uncorrected machine-read text, or cut down to an abridgment. A book in that state is preserved, but it is hard to read. An Anamnesis Edition names the printing it follows and keeps its notes and page numbers, so that you can read it on a phone and still cite it.</p>
+              <p>We try not to come between you and the author. The original scan is linked from every book, and the places where the printed book itself is wrong are listed, so you can check our work. If you find a mistake, report it on the book’s GitHub page.</p>
+              <p>The editions are free, and there is nothing to sign up for. Copyright differs from country to country, so each book’s notes say where it is in the public domain.</p>
             </div>
           </div>
         </div>
@@ -395,13 +404,13 @@ def build_html(data: dict) -> str:
           <path class="emblem-gold-fill" d="M32 21.6 L33.5 27.6 L39.5 29.5 L33.5 31.4 L32 37.4 L30.5 31.4 L24.5 29.5 L30.5 27.6 Z"/>
           <line class="emblem-primary-stroke" x1="18" y1="58" x2="46" y2="58" stroke-width="2.6" stroke-linecap="round"/>
         </svg>
-        <span>{esc(site["title"])} · Free public-domain editions</span>
+        <span>{esc(site["title"])}</span>
       </div>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Footer">
         <a href="https://github.com/{esc(site["githubUser"])}" target="_blank" rel="noopener">GitHub</a>
         <a href="{esc(site["archiveOrgSearch"])}" target="_blank" rel="noopener">Archive.org</a>
-        <a href="#top">Top ↑</a>
-      </div>
+        <a href="#catalog">Back to catalogue ↑</a>
+      </nav>
     </div>
   </footer>
 
