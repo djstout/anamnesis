@@ -647,35 +647,28 @@ select {
   font-size: 1.36rem;
 }
 
-/* Back matter */
+/* Editorial sections follow the catalogue's rules, gutters and typography. */
 .editorial-section {
-  padding-bottom: clamp(3rem, 6vw, 5rem);
-}
-
-.editorial-section > .container::before {
-  content: "";
-  display: block;
-  border-top: 1px solid var(--rule-strong);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
 .editorial-heading {
-  padding: clamp(1.85rem, 4.5vw, 3.1rem) 0 1.8rem;
+  padding: 1.25rem 0 1.4rem;
+  border-top: 3px double var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
 }
 
 .editorial-heading h2 {
   margin: 0;
-  color: var(--accent);
-  font: 500 clamp(2.25rem, 4vw, 3.35rem)/1.04 var(--font-serif);
-  letter-spacing: -0.025em;
-  text-wrap: balance;
+  color: var(--ink);
+  font: 500 clamp(1.85rem, 3vw, 2.5rem)/1.12 var(--font-serif);
 }
 
 .editorial-heading > p {
   max-width: 57ch;
-  margin: 0.75rem 0 0;
+  margin: 0.4rem 0 0;
   color: var(--ink-muted);
-  font-size: 0.96rem;
-  line-height: 1.6;
+  font: italic 1.19rem/1.4 var(--font-serif);
 }
 
 .upcoming-grid {
@@ -718,16 +711,17 @@ select {
 
 .philosophy-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.23fr) minmax(0, 0.9fr);
-  gap: clamp(2rem, 6vw, 5.25rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 3rem;
+  padding-top: 1.6rem;
   align-items: start;
 }
 
 .philosophy-text {
   max-width: 65ch;
   color: var(--ink-muted);
-  font-size: 0.96rem;
-  line-height: 1.65;
+  font-size: 0.89rem;
+  line-height: 1.58;
 }
 
 .philosophy-text h3 {
@@ -760,92 +754,77 @@ select {
   text-decoration-color: currentColor;
 }
 
-.recollection-shelf {
-  padding: 1.15rem clamp(1.05rem, 2vw, 1.5rem) 0.15rem;
-  background: var(--bg-tint);
-  border-top: 2px solid var(--rule-strong);
-}
-
 .recollection-shelf > h3 {
   margin: 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
   color: var(--gold);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .recollection {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr);
+  grid-template-columns: 60px minmax(0, 1fr);
   grid-template-rows: auto 1fr;
-  grid-template-areas: "cover quote" "cover credit";
+  grid-template-areas: "cover credit" "cover quote";
   align-items: start;
-  gap: 0.35rem 0.9rem;
+  gap: 0.25rem 1.1rem;
   margin: 0;
-  padding: 1rem 0;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
-.recollection + .recollection {
-  border-top: 1px solid var(--rule-strong);
-}
-
-.recollection-cover {
+.recollection-jacket {
   grid-area: cover;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 2 / 3;
-  border-radius: 2px;
-  box-shadow: var(--shadow-cover);
+}
+
+.recollection figcaption {
+  grid-area: credit;
+  min-width: 0;
+}
+
+.recollection .recollection-title {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.recollection-title cite {
+  font-style: normal;
+}
+
+.recollection .book-byline {
+  margin-bottom: 0;
 }
 
 .recollection blockquote {
   grid-area: quote;
   margin: 0;
-  font: italic 1.19rem/1.29 var(--font-serif);
-}
-
-.recollection figcaption {
-  grid-area: credit;
-  font-size: 0.75rem;
-  line-height: 1.5;
   color: var(--ink-muted);
-}
-
-.craft-panel {
-  display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.6fr);
-  gap: clamp(2rem, 5vw, 4rem);
-  padding: clamp(1.25rem, 3vw, 2.6rem);
-  margin-top: clamp(2rem, 4vw, 3rem);
-  background: var(--bg-tint);
-}
-
-.craft-panel .editorial-heading {
-  padding: 0;
-}
-
-.craft-panel .editorial-heading h2 {
-  font-size: clamp(2rem, 3.55vw, 2.83rem);
+  font: italic 1.09rem/1.4 var(--font-serif);
 }
 
 .principles-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.6rem 1.8rem;
+  gap: 0 3rem;
 }
 
 .principle {
-  padding-top: 0.7rem;
-  border-top: 1px solid var(--rule-strong);
+  padding: 1.3rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
-.principle h3 {
+.principle h3,
+.edition-use h3 {
   margin: 0 0 0.42rem;
-  font: 500 1.4rem/1.18 var(--font-serif);
+  font: 500 1.52rem/1.16 var(--font-serif);
 }
 
-.principle p {
+.principle p,
+.edition-use p {
   margin: 0;
   font-size: 0.89rem;
   line-height: 1.58;
@@ -853,32 +832,17 @@ select {
 }
 
 .edition-use {
-  grid-column: 1 / -1;
-  padding-top: 1.15rem;
-  border-top: 1px solid var(--rule-strong);
-}
-
-.edition-use h3 {
-  margin: 0 0 0.65rem;
-  font: 500 1.4rem/1.18 var(--font-serif);
+  padding: 1.35rem 0 0;
 }
 
 .edition-use-columns {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.85rem 1.8rem;
-}
-
-.edition-use p {
-  margin: 0;
-  color: var(--ink-muted);
-  font-size: 0.89rem;
-  line-height: 1.58;
+  gap: 0.68rem 1.8rem;
 }
 
 .site-footer {
-  padding: 1.35rem 0 2rem;
-  border-top: 1px solid var(--rule);
+  padding: 0 0 1.6rem;
   color: var(--ink-muted);
 }
 
@@ -890,13 +854,23 @@ select {
 }
 
 .footer-inner {
+  position: relative;
   justify-content: space-between;
   gap: 1rem;
+  padding-top: 1rem;
 }
+
+.footer-inner::before {
+  content: "";
+  position: absolute;
+  inset: 0 2rem auto;
+  border-top: 1px solid var(--rule);
+}
+
 
 .footer-brand {
   gap: 0.52rem;
-  color: var(--accent);
+  color: var(--ink);
   font: 500 1.24rem/1.2 var(--font-serif);
 }
 
@@ -1165,10 +1139,6 @@ select {
     grid-template-columns: 1fr;
     column-gap: 0;
   }
-
-  .craft-panel {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 720px) {
@@ -1286,7 +1256,10 @@ select {
   .principles-list,
   .edition-use-columns {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
+  }
+
+  .footer-inner::before {
+    inset-inline: 1.1rem;
   }
 
   .footer-inner {
