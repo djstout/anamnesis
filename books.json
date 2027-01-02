@@ -1847,6 +1847,50 @@
       },
       "archiveUrl": "https://archive.org/details/scotch-rite-masonry-illustrated-vol-2-1905-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/scotch-rite-masonry-illustrated-vol-2"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from up to eight free readings of four copies (Internet Archive OCR and Apple Vision), with the Greek read by two engines made for Greek and the open passages decided on the scan.",
+      "slug": "themis",
+      "title": "Themis",
+      "subtitle": "A Study of the Social Origins of Greek Religion",
+      "author": "Jane Ellen Harrison",
+      "authorSort": "Harrison, Jane Ellen",
+      "contributors": "With an excursus by Gilbert Murray and a chapter by F. M. Cornford",
+      "year": 1927,
+      "originalEdition": "Second Edition, revised (Cambridge University Press, 1927)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "U.S. Public Domain",
+      "rightsScope": "us",
+      "rightsDetail": "Published in 1927, so in the public domain in the United States. Harrison died in 1928 and Cornford in 1943. Gilbert Murray died in 1957, so his excursus and verse translations remain in copyright in the UK and EU through 2027.",
+      "summary": "Jane Harrison's study of how Greek religion grew out of the rites of the group: the Hymn of the Kouretes, magic and mana, sacrifice, the year-daimon, hero-cult and the coming of the Olympians.",
+      "why": "I found no edition in Project Gutenberg's catalogue, on Wikisource, at Standard Ebooks or at Faded Page; the free copies are scans with raw OCR, which garbles the Greek. This edition rebuilds the 1927 book with its Greek, pictures, notes and four indexes.",
+      "cover": "covers/themis.jpg",
+      "originalScanUrl": "https://archive.org/details/themis0000jane_r1z3",
+      "originalScanLabel": "1927 Scan (Archive.org)",
+      "highlights": [
+        "All eleven chapters, Murray's excursus on Greek tragedy, Cornford's chapter on the Olympic Games, and the 1927 preface and supplementary notes",
+        "1,537 two-way notes, and four indexes with 3,663 links to pages and 1,069 to notes",
+        "153 pictures, each described in words",
+        "The Greek set as text, and the 1927 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/themis/releases/latest/download/Themis.epub",
+        "size": "24.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/themis/releases/latest/download/Themis.pdf",
+        "size": "25.5 MB",
+        "pages": 732
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/themis/releases/latest/download/Themis.mobi",
+        "size": "27.0 MB"
+      },
+      "githubUrl": "https://github.com/djstout/themis",
+      "archiveUrl": "https://archive.org/details/themis-1927-anamnesis-edition"
     }
   ]
 }
