@@ -1757,6 +1757,50 @@
       },
       "githubUrl": "https://github.com/djstout/the-world-as-imagination",
       "archiveUrl": "https://archive.org/details/the-world-as-imagination-1916-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "The English read from two scans of the 1924 edition by the Internet Archive’s OCR, Apple Vision and Tesseract, voted word by word, and gone over by eye against the scan. The Sanskrit read by eye and compared with machine readings. The book’s obvious misprints corrected and listed.",
+      "slug": "the-serpent-power",
+      "title": "The Serpent Power",
+      "subtitle": "being the Shat-Chakra-Nirūpana and Pādukā-Panchaka: Two Works on Laya Yoga",
+      "author": "Arthur Avalon (Sir John Woodroffe)",
+      "authorSort": "Woodroffe, John",
+      "contributors": "Translated from the Sanskrit, with Introduction and Commentary (1924)",
+      "year": 1924,
+      "originalEdition": "Second, Revised Edition (Madras: Ganesh & Co., 1924)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1924, so in the public domain in the United States since January 1, 2020. Sir John Woodroffe died in 1936, so it is also in the public domain in life-plus-70 countries.",
+      "summary": "The book that made the Chakras and Kundalinī known in the West: two Sanskrit works on Laya Yoga, translated with Kālīcharana’s commentary after a long introduction on the Tantrik doctrine behind them.",
+      "why": "Not on Project Gutenberg, Standard Ebooks or Faded Page: the free copies are retyped from later editions, without the Sanskrit or the page numbers, or are scans with raw OCR. This edition rebuilds the 1924 book with its Sanskrit text, plates and notes.",
+      "cover": "covers/the-serpent-power.jpg",
+      "originalScanUrl": "https://archive.org/details/in.ernet.dli.2015.283748",
+      "originalScanLabel": "1924 Scan (Archive.org)",
+      "highlights": [
+        "The whole 1924 second edition: the Introduction, both works in translation with the commentary, and the Sanskrit text",
+        "The 153 pages of Sanskrit as real Devanagari text, not pictures",
+        "The seventeen plates, in black and white as in the scans, each described with the colours the text gives it",
+        "All 1,537 notes linked both ways, each giving its printed page",
+        "Every chapter and verse in the Contents, the long marks and italics restored, and the 1924 page numbers kept for citing"
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/the-serpent-power/releases/latest/download/The.Serpent.Power.epub",
+        "size": "9.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-serpent-power/releases/latest/download/The.Serpent.Power.pdf",
+        "size": "9.3 MB",
+        "pages": 636
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-serpent-power/releases/latest/download/The.Serpent.Power.mobi",
+        "size": "11.5 MB"
+      },
+      "githubUrl": "https://github.com/djstout/the-serpent-power"
     }
   ]
 }
