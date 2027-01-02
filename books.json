@@ -1802,6 +1802,51 @@
       },
       "archiveUrl": "https://archive.org/details/the-serpent-power-1924-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/the-serpent-power"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from readings of three copies (Internet Archive OCR, Apple Vision and Tesseract), with the disputed passages checked on the scan. The book's obvious misprints corrected and listed.",
+      "slug": "scotch-rite-masonry-illustrated-vol-2",
+      "title": "Scotch Rite Masonry Illustrated, Vol. II",
+      "subtitle": "Nineteenth to Thirty-Third Degree Inclusive",
+      "author": "Jonathan Blanchard",
+      "authorSort": "Blanchard, Jonathan",
+      "contributors": "Ritual by “a Sovereign Grand Commander, 33°”",
+      "year": 1905,
+      "originalEdition": "Chicago: Ezra A. Cook, 1905",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1905, so in the public domain in the United States. Jonathan Blanchard died in 1892, so his text is also in the public domain in life-plus-70 countries.",
+      "summary": "The ritual of the Scottish Rite from the nineteenth to the thirty-third degree, printed as an exposure: the ceremonies, oaths, signs and words, notes from Masonic authorities, and a hostile analysis of each degree by the first president of Wheaton College.",
+      "why": "Not on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page: there are only scans with raw OCR. This edition rebuilds the 1905 second volume from the scan with its figures, notes and Contents linked.",
+      "originalScanUrl": "https://archive.org/details/scotchritemasonr02blan",
+      "originalScanLabel": "1905 Scan (Archive.org)",
+      "highlights": [
+        "All 31 chapters of the second volume, with the 405 entries of the printed Contents linked",
+        "The 260 figures of signs, grips, emblems and regalia, from the scan, each described in words",
+        "The 208 notes from Mackey, Macoy, Morris and others with two-way links, under the book's own numbers",
+        "The last chapter's signs and words of all thirty-three degrees, each picture beside its text",
+        "Slant-recovered italics, and the 1905 page numbers kept for citing"
+      ],
+      "cover": "covers/scotch-rite-masonry-illustrated-vol-2.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/scotch-rite-masonry-illustrated-vol-2/releases/latest/download/Scotch.Rite.Masonry.Illustrated.Vol.II.epub",
+        "size": "22.4 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/scotch-rite-masonry-illustrated-vol-2/releases/latest/download/Scotch.Rite.Masonry.Illustrated.Vol.II.pdf",
+        "size": "21.6 MB",
+        "pages": 622
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/scotch-rite-masonry-illustrated-vol-2/releases/latest/download/Scotch.Rite.Masonry.Illustrated.Vol.II.mobi",
+        "size": "23.3 MB"
+      },
+      "archiveUrl": "https://archive.org/details/scotch-rite-masonry-illustrated-vol-2-1905-anamnesis-edition",
+      "githubUrl": "https://github.com/djstout/scotch-rite-masonry-illustrated-vol-2"
     }
   ]
 }
