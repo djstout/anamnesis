@@ -1584,6 +1584,179 @@
       },
       "githubUrl": "https://github.com/djstout/six-theosophic-points",
       "archiveUrl": "https://archive.org/details/six-theosophic-points-1919-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from seven free readings of three copies printed from the same plates (Internet Archive OCR, Apple Vision and Tesseract), with the open passages decided on the scan.",
+      "slug": "the-theory-of-mind-as-pure-act",
+      "title": "The Theory of Mind as Pure Act",
+      "author": "Giovanni Gentile",
+      "authorSort": "Gentile, Giovanni",
+      "contributors": "Translated by H. Wildon Carr",
+      "year": 1922,
+      "originalEdition": "First Edition of Carr's translation, from the third Italian edition (London: Macmillan and Co., 1922)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1922, so in the public domain in the United States. Gentile died in 1944 and Carr in 1931, so it is in the public domain too in life-plus-70 countries.",
+      "summary": "Giovanni Gentile's statement of actual idealism: thinking is an act, never a thing already made, and all reality lives within it. He was also a leading Fascist, Mussolini's minister of public instruction from 1922 to 1924.",
+      "why": "I found no edition of Carr's translation on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page; the free copies are scans with raw OCR. This edition rebuilds the 1922 book, with its section titles, notes and Greek.",
+      "cover": "covers/the-theory-of-mind-as-pure-act.jpg",
+      "originalScanUrl": "https://archive.org/details/thetheoryofminda00gentuoft",
+      "originalScanLabel": "1922 Scan (Archive.org)",
+      "highlights": [
+        "All 268 section titles, cut into the side of the printed page, set as headings and linked from the contents",
+        "65 two-way notes, and 217 linked references in the Index of Names",
+        "The Greek reset from the scan, and the Italian and Latin quotations kept with their verse",
+        "The italics recovered from the scan, and the 1922 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/the-theory-of-mind-as-pure-act/releases/latest/download/The.Theory.of.Mind.as.Pure.Act.epub",
+        "size": "0.6 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-theory-of-mind-as-pure-act/releases/latest/download/The.Theory.of.Mind.as.Pure.Act.pdf",
+        "size": "0.8 MB",
+        "pages": 267
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-theory-of-mind-as-pure-act/releases/latest/download/The.Theory.of.Mind.as.Pure.Act.mobi",
+        "size": "1.1 MB"
+      },
+      "githubUrl": "https://github.com/djstout/the-theory-of-mind-as-pure-act",
+      "archiveUrl": "https://archive.org/details/the-theory-of-mind-as-pure-act-1922-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from seven free readings of three copies printed from the same plates (Internet Archive OCR, Apple Vision and Tesseract), with the open passages decided on the scan.",
+      "slug": "the-dissociation-of-a-personality",
+      "title": "The Dissociation of a Personality",
+      "subtitle": "A Biographical Study in Abnormal Psychology",
+      "author": "Morton Prince",
+      "authorSort": "Prince, Morton",
+      "year": 1908,
+      "originalEdition": "Second Edition (New York: Longmans, Green, and Co., 1908)",
+      "category": "Psychical & Time",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1908, so in the public domain in the United States. Prince died in 1929, so it is in the public domain too in life-plus-70 countries.",
+      "summary": "The Boston physician Morton Prince's account of \"Miss Beauchamp\" and the several personalities who shared her life, among them the mischievous Sally, and of his long effort to find the real one.",
+      "why": "I found no edition on Project Gutenberg, Standard Ebooks, Wikisource or Faded Page; the free copies are scans with raw OCR. This edition rebuilds the second edition of 1908, with its notes, appendices, diagrams and index.",
+      "cover": "covers/the-dissociation-of-a-personality.jpg",
+      "originalScanUrl": "https://archive.org/details/dissociationofpe00prinuoft",
+      "originalScanLabel": "1908 Scan (Archive.org)",
+      "highlights": [
+        "All 32 chapters in two parts, the two prefaces and 18 appendices",
+        "251 two-way notes, and the index with 752 linked page references",
+        "The diagrams of the personalities and the facsimile of Sally's writing, cut from the scan and described in words",
+        "The table comparing B I and B IV, set side by side, and the 1908 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/the-dissociation-of-a-personality/releases/latest/download/The.Dissociation.of.a.Personality.epub",
+        "size": "2.2 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-dissociation-of-a-personality/releases/latest/download/The.Dissociation.of.a.Personality.pdf",
+        "size": "2.3 MB",
+        "pages": 519
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-dissociation-of-a-personality/releases/latest/download/The.Dissociation.of.a.Personality.mobi",
+        "size": "3.3 MB"
+      },
+      "githubUrl": "https://github.com/djstout/the-dissociation-of-a-personality",
+      "archiveUrl": "https://archive.org/details/the-dissociation-of-a-personality-1908-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from eight free readings of three copies printed from the same plates (Internet Archive OCR, Apple Vision and Tesseract), with the open passages decided on the scan.",
+      "slug": "the-philosophy-of-as-if",
+      "title": "The Philosophy of ‘As if’",
+      "subtitle": "A System of the Theoretical, Practical and Religious Fictions of Mankind",
+      "author": "Hans Vaihinger",
+      "authorSort": "Vaihinger, Hans",
+      "contributors": "Translated by C. K. Ogden",
+      "year": 1924,
+      "originalEdition": "First Edition of Ogden's translation (London: Kegan Paul, Trench, Trubner; New York: Harcourt, Brace, 1924)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "U.S. Public Domain",
+      "rightsScope": "us",
+      "rightsDetail": "Published in 1924, so in the public domain in the United States. Vaihinger died in 1933 and Ogden in 1957, so the translation remains in copyright in the UK and EU through 2027.",
+      "summary": "Hans Vaihinger's argument that we think and live by useful fictions: ideas we know to be false, in mathematics, science, law, ethics and religion, yet act on as if they were true.",
+      "why": "I found no edition in Project Gutenberg's catalogue, on Wikisource or at Standard Ebooks; the free copies are scans with raw OCR. This edition rebuilds the 1924 book, with its Analytical Contents, notes, equations and both indexes.",
+      "cover": "covers/the-philosophy-of-as-if.jpg",
+      "originalScanUrl": "https://archive.org/details/philosophyofasif00vaih_0",
+      "originalScanLabel": "1924 Scan (Archive.org)",
+      "highlights": [
+        "The preface, Vaihinger's account of his own life and work, and all three Parts, with the Analytical Contents",
+        "230 two-way notes, and two indexes with 1,626 linked page references",
+        "The equations set as text, and the four geometrical figures described in words",
+        "The italics recovered from the scan, and the 1924 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/the-philosophy-of-as-if/releases/latest/download/The.Philosophy.of.As.If.epub",
+        "size": "1.1 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-philosophy-of-as-if/releases/latest/download/The.Philosophy.of.As.If.pdf",
+        "size": "1.7 MB",
+        "pages": 514
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-philosophy-of-as-if/releases/latest/download/The.Philosophy.of.As.If.mobi",
+        "size": "2.1 MB"
+      },
+      "githubUrl": "https://github.com/djstout/the-philosophy-of-as-if",
+      "archiveUrl": "https://archive.org/details/the-philosophy-of-as-if-1924-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-01",
+      "accuracy": "Settled from nine free readings of three copies printed from the same plates (Internet Archive OCR, Apple Vision and Tesseract), with the open passages decided on the scan.",
+      "slug": "the-world-as-imagination",
+      "title": "The World as Imagination",
+      "subtitle": "Series I",
+      "author": "Edward Douglas Fawcett",
+      "authorSort": "Fawcett, Edward Douglas",
+      "year": 1916,
+      "originalEdition": "First Edition (London: Macmillan and Co., 1916)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "U.S. Public Domain",
+      "rightsScope": "us",
+      "rightsDetail": "Published in 1916, so in the public domain in the United States. Fawcett died in 1960, so it remains in copyright in the UK and EU through 2030.",
+      "summary": "E. D. Fawcett's metaphysics of a world made by imagination: not reason or will but a Cosmic Imagining lies at the ground of nature, conscious lives and their evolution.",
+      "why": "I found no edition in Project Gutenberg's catalogue, on Wikisource or at Standard Ebooks; the free copies are scans with raw OCR. This edition rebuilds the 1916 first edition, with the notes in its margins and its glossary.",
+      "cover": "covers/the-world-as-imagination.jpg",
+      "originalScanUrl": "https://archive.org/details/worldasimaginati00fawcuoft",
+      "originalScanLabel": "1916 Scan (Archive.org)",
+      "highlights": [
+        "The full printed Contents, 961 lines, every one a link",
+        "All 861 notes in the margin, each set over the paragraph it belongs to",
+        "358 two-way footnotes, and 211 linked references to other parts of the book",
+        "The Explanatory Glossary, and the 1916 page numbers for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/the-world-as-imagination/releases/latest/download/The.World.as.Imagination.epub",
+        "size": "0.9 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/the-world-as-imagination/releases/latest/download/The.World.as.Imagination.pdf",
+        "size": "2.0 MB",
+        "pages": 564
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/the-world-as-imagination/releases/latest/download/The.World.as.Imagination.mobi",
+        "size": "2.2 MB"
+      },
+      "githubUrl": "https://github.com/djstout/the-world-as-imagination",
+      "archiveUrl": "https://archive.org/details/the-world-as-imagination-1916-anamnesis-edition"
     }
   ]
 }
