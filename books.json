@@ -1891,6 +1891,49 @@
       },
       "githubUrl": "https://github.com/djstout/themis",
       "archiveUrl": "https://archive.org/details/themis-1927-anamnesis-edition"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-02",
+      "accuracy": "Settled from readings of three copies (Internet Archive OCR, Apple Vision and Tesseract), with the disputed passages checked on the scan. The book's obvious misprints corrected and listed.",
+      "slug": "the-book-of-the-ancient-and-accepted-scottish-rite",
+      "title": "The Book of the Ancient and Accepted Scottish Rite",
+      "subtitle": "Of Freemasonry",
+      "author": "Charles T. McClenachan",
+      "authorSort": "McClenachan, Charles T.",
+      "year": 1867,
+      "originalEdition": "New York: Masonic Publishing and Manufacturing Company, 1867",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1867, so in the public domain in the United States. Charles T. McClenachan died in 1896, so his text is also in the public domain in life-plus-70 countries.",
+      "summary": "A working manual of the Scottish Rite from Secret Master to Sovereign Grand Inspector-General: the decorations, dress, officers and ceremonies of each degree, with hymns and their music, installations, Masonic baptism, banquets, a lodge of sorrow and a Hebrew calendar.",
+      "why": "This edition rebuilds the 1867 printing from the scan, with its figures, music, Contents and index linked, so that it can be read on a phone or an e-reader and still be cited by the printed page.",
+      "originalScanUrl": "https://archive.org/details/bookofancientacc00mccl",
+      "originalScanLabel": "1867 Scan (Archive.org)",
+      "highlights": [
+        "The thirty degrees, with the 67 entries of the printed Contents linked",
+        "The 197 engravings, signs and pieces of music, from the scan, each described in words",
+        "The index, with 364 page numbers linked",
+        "The tables, verse, Hebrew and italics of the printed page, and the 1867 page numbers kept for citing"
+      ],
+      "cover": "covers/the-book-of-the-ancient-and-accepted-scottish-rite.jpg",
+      "epub": {
+        "url": "https://github.com/djstout/book-of-the-ancient-and-accepted-scottish-rite/releases/latest/download/The.Book.of.the.Ancient.and.Accepted.Scottish.Rite.epub",
+        "size": "32.5 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/book-of-the-ancient-and-accepted-scottish-rite/releases/latest/download/The.Book.of.the.Ancient.and.Accepted.Scottish.Rite.pdf",
+        "size": "30.0 MB",
+        "pages": 559
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/book-of-the-ancient-and-accepted-scottish-rite/releases/latest/download/The.Book.of.the.Ancient.and.Accepted.Scottish.Rite.mobi",
+        "size": "33.2 MB"
+      },
+      "archiveUrl": "https://archive.org/details/book-of-the-ancient-and-accepted-scottish-rite-1867-anamnesis-edition",
+      "githubUrl": "https://github.com/djstout/book-of-the-ancient-and-accepted-scottish-rite"
     }
   ]
 }
