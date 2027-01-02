@@ -1884,6 +1884,49 @@
       },
       "archiveUrl": "https://archive.org/details/book-of-the-ancient-and-accepted-scottish-rite-1867-anamnesis-edition",
       "githubUrl": "https://github.com/djstout/book-of-the-ancient-and-accepted-scottish-rite"
+    },
+    {
+      "status": "published",
+      "edition": "1.0",
+      "releaseDate": "2027-01-02",
+      "accuracy": "Compared word by word across machine readings of three copies of each volume, with the Greek read by further engines made for Greek, and the differences settled on the scan.",
+      "slug": "thrice-greatest-hermes",
+      "title": "Thrice-Greatest Hermes",
+      "subtitle": "Studies in Hellenistic Theosophy and Gnosis",
+      "author": "G. R. S. Mead",
+      "authorSort": "Mead, G. R. S.",
+      "year": 1906,
+      "originalEdition": "First Edition, three volumes (The Theosophical Publishing Society, 1906)",
+      "category": "Esoteric & Philosophy",
+      "rightsShort": "Public Domain Worldwide",
+      "rightsScope": "worldwide",
+      "rightsDetail": "Published in 1906, so in the public domain in the United States. Mead died in 1933, so it is also free in countries with a life-plus-70 term.",
+      "summary": "Mead's translation of the Trismegistic writings, with his commentaries: the Pœmandres and the other sermons of the Corpus Hermeticum, the Perfect Sermon or Asclepius, and the excerpts and fragments, after a volume of studies on their background.",
+      "why": "I found no edition in Project Gutenberg's catalogue, on Wikisource, at Standard Ebooks or at Faded Page; the free texts online are plain transcriptions. This edition puts the three volumes of 1906 into one book, with the Greek, the notes and the index.",
+      "cover": "covers/thrice-greatest-hermes.jpg",
+      "originalScanUrl": "https://archive.org/details/thricegreatesthe01hermuoft",
+      "originalScanLabel": "1906 Scan (Archive.org)",
+      "highlights": [
+        "All three volumes in one book: the Prolegomena, the Sermons, and the Excerpts and Fragments",
+        "3,293 two-way notes, and an index with 7,165 links to pages",
+        "The Greek set as text",
+        "The 1906 page numbers, named by volume, for \"go to page\""
+      ],
+      "epub": {
+        "url": "https://github.com/djstout/thrice-greatest-hermes/releases/latest/download/Thrice-Greatest-Hermes.epub",
+        "size": "1.5 MB"
+      },
+      "pdf": {
+        "url": "https://github.com/djstout/thrice-greatest-hermes/releases/latest/download/Thrice-Greatest-Hermes.pdf",
+        "size": "4.0 MB",
+        "pages": 1114
+      },
+      "mobi": {
+        "url": "https://github.com/djstout/thrice-greatest-hermes/releases/latest/download/Thrice-Greatest-Hermes.mobi",
+        "size": "4.8 MB"
+      },
+      "githubUrl": "https://github.com/djstout/thrice-greatest-hermes",
+      "archiveUrl": "https://archive.org/details/thrice-greatest-hermes-1906-anamnesis-edition"
     }
   ]
 }
