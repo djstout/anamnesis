@@ -1095,8 +1095,8 @@
     },
     {
       "status": "published",
-      "edition": "1.0",
-      "releaseDate": "2026-12-25",
+      "edition": "1.1",
+      "releaseDate": "2027-01-02",
       "accuracy": "Settled from several free readings of each page (Internet Archive OCR and Apple Vision of three copies of each volume from the same plates), with every disagreement, every Greek passage and every footnote mark checked on the scan. The book's few obvious misprints corrected, all listed.",
       "slug": "the-philosophy-of-plotinus",
       "title": "The Philosophy of Plotinus",
@@ -1119,7 +1119,7 @@
         "Both 1918 volumes in one book: the Dedication and Preface, both Syllabuses, the twenty-two lectures, the Addenda and both indexes",
         "Every lecture's side headings in the Contents, each linked to its page",
         "All 999 footnotes with two-way pop-up links, each giving its printed page",
-        "The Greek, garbled by every OCR, set again from the scan with accents and breathings",
+        "The Greek, garbled by every OCR, set again from the scan as printed",
         "Both indexes with all 1,690 page numbers linked into the right volume, the 26 Addenda linked to their pages, slant-recovered italics, and page anchors labelled as the indexes cite them (i.185, ii.143)"
       ],
       "epub": {
@@ -1129,7 +1129,7 @@
       "pdf": {
         "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.pdf",
         "size": "1.8 MB",
-        "pages": 555
+        "pages": 556
       },
       "mobi": {
         "url": "https://github.com/djstout/philosophy-of-plotinus/releases/latest/download/The.Philosophy.of.Plotinus.mobi",
