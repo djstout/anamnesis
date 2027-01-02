@@ -279,56 +279,6 @@
       "originalScanLabel": "Original 1929 Scan (Archive.org)"
     },
     {
-      "slug": "stout-and-allied-families",
-      "status": "published",
-      "title": "Stout & Allied Families",
-      "subtitle": "Volume One (1951)",
-      "author": "Capt. Herald F. Stout, USN",
-      "authorSort": "Stout, Herald F.",
-      "contributors": "Includes full 13,172-person GEDCOM family tree export",
-      "year": 1951,
-      "originalEdition": "Volume One (Dover, Ohio: The Eagle Press, 1951)",
-      "category": "Genealogy",
-      "edition": "1.7",
-      "releaseDate": "2026-12-23",
-      "cover": "covers/stout-and-allied-families.jpg",
-      "rightsShort": "U.S. Public Domain",
-      "rightsScope": "us",
-      "rightsDetail": "Published in the United States in 1951 with no copyright renewal filed in its 28th year (verified in U.S. Copyright Office / Stanford Copyright Renewal records), placing Volume One in the U.S. public domain.",
-      "summary": "Traces the descendants of Richard and Penelope Stout of Middletown, New Jersey, and the German Staudt families of Pennsylvania across ~800 dense pages of genealogical shorthand, codes, and lineage tables.",
-      "why": "Transforms a notoriously dense reference volume into a tap-navigable ebook and structured family database\u2014with clickable parent/child/ancestry-line links, expanded plain-English abbreviations, and a complete GEDCOM file ready for Gramps or RootsMagic.",
-      "highlights": [
-        "Navigable person cards with clickable \u2191 Parent, Child \u2192, and ancestry-line links across generations",
-        "A\u2013Z Index of People (12,709 entries) plus 16,451 linked page references in the original indexes",
-        "Full GEDCOM export (13,172 individuals, 6,154 families) for Gramps, RootsMagic, and genealogy apps",
-        "All 20 historical maps, portraits, and coats of arms restored from the 1951 scan",
-        "Plain-English expanded abbreviations alongside faithful 1951 page anchors"
-      ],
-      "accuracy": "Rebuilt from AI OCR and systematically cross-checked against the 1951 Internet Archive scan, resolving thousands of genealogy code/date OCR corruptions.",
-      "epub": {
-        "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.epub",
-        "size": "6.5 MB"
-      },
-      "pdf": {
-        "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.pdf",
-        "size": "24 MB",
-        "pages": 1677
-      },
-      "mobi": {
-        "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.mobi",
-        "size": "20.6 MB"
-      },
-      "extra": {
-        "label": "GEDCOM Tree",
-        "url": "https://github.com/djstout/stout-and-allied-families/releases/latest/download/Stout.Allied.Families.ged",
-        "size": "3.5 MB"
-      },
-      "archiveUrl": "https://archive.org/details/stout-and-allied-families-1951-readers-edition",
-      "githubUrl": "https://github.com/djstout/stout-and-allied-families",
-      "originalScanUrl": "https://archive.org/details/stoutalliedfamil00stou",
-      "originalScanLabel": "Original 1951 Scan (Archive.org)"
-    },
-    {
       "slug": "cosmic-consciousness",
       "status": "published",
       "title": "Cosmic Consciousness",

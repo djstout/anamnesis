@@ -27,7 +27,6 @@ LOCAL_COVER_SOURCES = {
     "tertium-organum.jpg": Path.home() / "Projects/Anamnesis Editions/Ouspensky - Tertium Organum (1922)/artwork/cover.jpg",
     "an-experiment-with-time.jpg": Path.home() / "Projects/Anamnesis Editions/Dunne - An Experiment with Time (1929)/artwork/cover.jpg",
     "the-projection-of-the-astral-body.jpg": Path.home() / "Projects/Anamnesis Editions/Muldoon & Carrington - The Projection of the Astral Body (1929)/artwork/cover.jpg",
-    "stout-and-allied-families.jpg": Path.home() / "Projects/Anamnesis Editions/Stout - Stout & Allied Families (1951)/artwork/cover.jpg",
     "the-idea-of-the-holy.jpg": Path.home() / "Projects/Anamnesis Editions/Otto - The Idea of the Holy (1923)/artwork/cover.jpg",
     "matter-and-memory.jpg": Path.home() / "Projects/Anamnesis Editions/Bergson - Matter and Memory (1911)/artwork/cover.jpg",
     "thirty-years-of-psychical-research.jpg": Path.home() / "Projects/Anamnesis Editions/Richet - Thirty Years of Psychical Research (1923)/artwork/cover.jpg",
@@ -51,7 +50,6 @@ PHILOSOPHY_SECTION = """    <section id="philosophy" class="editorial-section ph
             <h3>The books</h3>
             <p>Most of these books were published in the first three decades of the twentieth century, when philosophers, psychologists and scholars of religion were still working on the same large questions: what mind is, what time is, and whether anything of a person outlasts the body. Whitehead, Bergson, Underhill and Jung are here, along with Plotinus, Kant and Hegel in English translations of the period.</p>
             <p>So are the psychical researchers, and they did not agree with one another. Frederic Myers argued that personality survives death. Frank Podmore, who wrote <a href="#phantasms-of-the-living" data-open-book="phantasms-of-the-living"><cite>Phantasms of the Living</cite></a> with him, went on to write a <a href="#modern-spiritualism" data-open-book="modern-spiritualism">sceptical history of the mediums</a>. Publishing a book here is not an endorsement of it. It means the argument deserves to be read whole, in its author’s own words.</p>
-            <p>The one family history, <a href="#stout-and-allied-families" data-open-book="stout-and-allied-families"><cite>Stout &amp; Allied Families</cite></a>, is recollection in the everyday sense.</p>
           </div>
           <aside class="recollection-shelf" aria-labelledby="recollection-title">
             <h3 id="recollection-title">Passages on recollection</h3>
